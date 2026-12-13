@@ -1,21 +1,47 @@
-name: Discover recruitment notices for review
+name: Discover recruitment notices
 on:
   workflow_dispatch:
   schedule:
     - cron: '15 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - '.github/workflows/discover.yml'
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: recruitment-discovery
+  cancel-in-progress: false
 jobs:
   discover:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s tests
       - run: python scripts/discover.py
+      - run: python scripts/extract_notices.py
       - uses: actions/upload-artifact@v4
         with:
           name: recruitment-review-queue
-          path: data/review-queue.json
+          path: |
+            data/review-queue.json
+            data/discovered.json
+          retention-days: 7
+      - name: Publish separate discovery snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/discovered.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update unreviewed recruitment discovery feed"
+          git push origin HEAD:main
