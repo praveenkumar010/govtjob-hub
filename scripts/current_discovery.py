@@ -25,7 +25,16 @@ SOURCES={
 "DRDO":["https://drdo.gov.in/drdo/offerings/vacancies","https://www.drdo.gov.in/drdo/offerings/vacancies"],
 "IBPS":["https://www.ibps.in/index.php/crp-updates/","https://ibps.in/"],
 "IndiaPost":["https://www.indiapost.gov.in/"]}
+SOURCES["DRDO"].append("https://rac.gov.in/")
+SOURCES["IBPS"].insert(0,"https://www.ibps.in/recruitment/")
+SOURCES["IBPS"].append("https://www.ibps.in/crp-updates/")
+directory=json.loads((ROOT/"data/sources.json").read_text(encoding="utf-8"))
+monitored_regions={"Tamil Nadu","Kerala","Bihar","Karnataka","Maharashtra","Uttar Pradesh","Rajasthan"}
+for entry in directory["sources"]:
+    if entry["scope"]=="State" and entry["state"]!="All India" and entry["state"] not in monitored_regions:
+        SOURCES.setdefault(entry["name"],[entry["url"]])
 HOSTS={urlsplit(u).hostname for urls in SOURCES.values() for u in urls}
+HOSTS.add("cdnbbsr.s3waas.gov.in")
 HOSTS|={h[4:] if h.startswith("www.") else "www."+h for h in list(HOSTS)}
 RELEVANT=re.compile(r"recruit|vacanc|advertis|notification|gazette|applications? invited|invites? applications?|employment|भर्ती|विज्ञापन|noti[-_]",re.I)
 NOISE=re.compile(r"admit card|call letter|answer key|rank(?:ed)? list|merit list|result|shortlist|short.list|syllabus|interview schedule|exam schedule|question paper|mock test|fraudulent|provisional allotment|distribution of vacancies|recruitment requisition|pending litigations|representation on|schedule for recruitment|reprint",re.I)
@@ -55,11 +64,11 @@ class Parser(HTMLParser):
             self.row=None;self.rowlinks=[]
 def classify(title,url,context,year):
     p=urlsplit(url);text=title+" "+p.path
-    if NOISE.search(title) or not RELEVANT.search(text+" "+context):return None
+    if NOISE.search(title) or re.search(r"draft recruitment rules|inviting comments|tender notice",title,re.I) or not RELEVANT.search(text+" "+context):return None
     if title.lower().strip() in {"advertisement","advertisements","recruitment","notification","notifications","vacancies","apply","click here","read more","view","download","pdf"} and not context and not p.path.lower().endswith(".pdf"):return None
     explicit=YEAR.findall(text)
     contextual=YEAR.findall(context)
-    if explicit and max(map(int,explicit))<year:return None
+    if explicit and max(map(int,explicit))<year and not (contextual and max(map(int,contextual))>=year):return None
     if not explicit and contextual and max(map(int,contextual))<year:return None
     if AMEND.search(text):return "amendment"
     if explicit or contextual:return "current-year reference"
@@ -74,7 +83,8 @@ def candidates(html,base,name,year):
         except ValueError:continue
         kind=classify(title,url,context,year)
         if not kind:continue
-        if title.lower() in {"notification","advertisement","click here","view","download","pdf"} and context:title=context[:250]
+        if (title.lower() in {"notification","advertisement","click here","view","download","pdf",".pdf"} or re.match(r"^(view|download|accessible version|pdf)\b",title,re.I)) and context:title=context[:250]
+        if len(title)<10 and context:title=context[:250]
         if len(title)<10:continue
         rows.setdefault(url,{"id":hashlib.sha256(url.encode()).hexdigest()[:20],"title":title[:250],"url":url,"organization":name,"status":"unreviewed","freshness":kind,"context":context[:300]})
     return list(rows.values())
@@ -114,6 +124,8 @@ def extract(row):
                 if proc.returncode==0:
                     fields.update({k:v for k,v in evidence(proc.stdout.decode("utf-8","replace").split("\f")).items() if k not in fields})
         row["evidence"]=fields
+        from scripts.deadlines import deadline_hint
+        row["deadlineHint"]=deadline_hint(fields.get("deadline",{}).get("excerpt",""))
         row["extraction"]="extracted" if fields else "no evidence found"
     except Exception as exc:row["extraction"]="unavailable: "+type(exc).__name__
 def choose_pdfs(rows,limit=36):
@@ -127,7 +139,7 @@ def choose_pdfs(rows,limit=36):
     return selected
 def main():
     now=datetime.now(timezone.utc)
-    with ThreadPoolExecutor(max_workers=5) as pool:scans=list(pool.map(lambda item:scan(item,now.year),SOURCES.items()))
+    with ThreadPoolExecutor(max_workers=8) as pool:scans=list(pool.map(lambda item:scan(item,now.year),SOURCES.items()))
     rows=list({r["url"]:r for s in scans for r in s["candidates"]}.values())
     rows.sort(key=lambda r:{"current-year reference":0,"amendment":1,"date unknown":2}[r["freshness"]])
     with ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(extract,choose_pdfs(rows)))
