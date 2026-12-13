@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13T08:26:53.867053+00:00",
+  "checked": "2026-12-13T08:30:20.053202+00:00",
   "noticeCount": 195,
   "sources": [
     {
@@ -403,34 +403,7 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "6 05/2026 COMBINED CIVIL SERVICES EXAMINATION – I (GROUP I SERVICES) APPLY ONLINE ADDENDUM (5A/2026) ADDENDUM (5B/2026) ADDENDUM (5C/2026) Download Hall Ticket 30/06/2026 29/07/2026 27/09/2026",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "lication 30.06.2026 Last date and time for submission of online application 29.07.2026 11.59 P.M Application correction window period 02.08.2026 12.01 A.M to 04.08.2026 11.59 P.M. Date and time of preliminary "
-        },
-        "vacancies": {
-          "page": 2,
-          "excerpt": "Name of the Service Number of vacancies Level of pay 1. Deputy Collector 1001 Tamil Nadu Civil Service 12# Level 22 2. Assistant Commissioner (Commercial Taxes) 1003 Tamil Nadu Commercial Taxes Service 2 3. Deputy Regis"
-        },
-        "age": {
-          "page": 3,
-          "excerpt": "ty Conditions: 4.1. Age Limit: (as on 01.07.2026) The candidates should have completed the minimum age of 21 years for all posts. The category wise maximum age limit and age concession details are given below."
-        },
-        "eligibility": {
-          "page": 4,
-          "excerpt": "r due process. 4.2. Educational Qualification: S. No. Name of the Post Post Code Qualification 1. Deputy Collector 1001 Candidates must possess a degree of any of the Universities incorporated by an Act of the Central or Stat"
-        },
-        "selection": {
-          "page": 11,
-          "excerpt": "m Notification till selection process, No information / clarification on the selection particulars / details will be furnished to any petitions / representations including petitions received under Right to Information"
-        },
-        "fee": {
-          "page": 12,
-          "excerpt": " paying Rs.150/- as registration fee. Successfully registered One Time Registration is valid for five years from the date of registration. 2.2. During One Time Registration, the candidates should keep ready the scann"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "0f5992b59e65b8aa1136",
@@ -440,22 +413,7 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "8 01/2026 RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JANUARY-2027 TERM) APPLY ONLINE Download Hall Ticket 13/02/2026 05/04/2026 07/06/2026",
-      "evidence": {
-        "eligibility": {
-          "page": 2,
-          "excerpt": "r any condition. 6. Educational Qualification :- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in age and should not have attained the age of 13 years as on 1st"
-        },
-        "age": {
-          "page": 2,
-          "excerpt": "5. No relaxation of age limit will be allowed. The candidates should either be studying in Class VII or passed Class VII from any recognised school, at the time of admission to the Rashtriya Indian Military Co"
-        },
-        "fee": {
-          "page": 2,
-          "excerpt": "5) No refund of the application fee will be done under any condition. 6. Educational Qualification :- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "ecf554e3f750f9f4cbb0",
@@ -465,22 +423,7 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "13 12/2025 RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JULY-2026 TERM) APPLY ONLINE Download Hall Ticket 25/08/2025 15/10/2025 07/12/2025 (F.N & A.N)",
-      "evidence": {
-        "eligibility": {
-          "page": 2,
-          "excerpt": "r any condition. 6. Educational Qualification:- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in age and should not have attained the age of 13 years as on 1st "
-        },
-        "age": {
-          "page": 2,
-          "excerpt": " . No relaxation of age limit will be allowed. The candidates should either be studying in Class VII or passed Class VII from any recognised School, at the time of admission to the Rashtriya Indian Military Co"
-        },
-        "fee": {
-          "page": 2,
-          "excerpt": "5. No refund of the application fee will be done under any condition. 6. Educational Qualification:- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in "
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "1de84468f86c72d71fab",
@@ -490,22 +433,7 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "21 01/2025 RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JAN-2026 TERM) APPLY ONLINE Download Hall Ticket 21/01/2025 15/04/2025 01/06/2025",
-      "evidence": {
-        "eligibility": {
-          "page": 2,
-          "excerpt": "r any condition. 6. Educational Qualification:- Those candidates seeking admission to the College should not be less than 11 ½ years in age and should not have attained the age of 13 years as on 1st Jan 2026, i.e. they should"
-        },
-        "age": {
-          "page": 2,
-          "excerpt": " . No relaxation of age limit will be allowed. The candidates should either be studying in Class VII or passed Class VII from any recognised School, at the time of admission to the Rashtriya Indian Military Co"
-        },
-        "fee": {
-          "page": 2,
-          "excerpt": "5. No refund of the application fee will be done under any condition. 6. Educational Qualification:- Those candidates seeking admission to the College should not be less than 11 ½ years in age and should not have at"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "fd7470a13b1fb3c38d20",
@@ -515,9 +443,7 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "82 07/2022 COMBINED CIVIL SERVICES EXAMINATION-IV (GROUP-IV SERVICES) APPLY ONLINE ADDENDUM_7A ADDENDUM_07B ADDENDUM_07D JUNIOR_ASSISTANT_ (REVISED DISTRIBUTION OF VACANCIES) BILL COLLECTOR/FIED ASSISTANT/STORE KEEPER - DISTRIBUTION OF VACANCIES VAO - DISTRIBUTION OF VACANCIES ANNOUNCEMENT_7H ANNOUN",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "cb1b6a1741c1d66d975e",
