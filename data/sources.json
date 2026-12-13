@@ -313,6 +313,42 @@
       "state": "Uttarakhand",
       "scope": "State",
       "directoryOnly": true
+    },
+    {
+      "name": "Andaman and Nicobar Administration",
+      "url": "https://andamannicobar.gov.in/vacancy_all",
+      "state": "Andaman and Nicobar Islands",
+      "scope": "State"
+    },
+    {
+      "name": "Chandigarh Administration",
+      "url": "https://www.chandigarh.gov.in/recruitment",
+      "state": "Chandigarh",
+      "scope": "State"
+    },
+    {
+      "name": "DNH and DD Administration",
+      "url": "https://ddd.gov.in/notice-category/recruitments/",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "scope": "State"
+    },
+    {
+      "name": "Ladakh Administration",
+      "url": "https://ladakh.gov.in/",
+      "state": "Ladakh",
+      "scope": "State"
+    },
+    {
+      "name": "Lakshadweep Administration",
+      "url": "https://lakshadweep.gov.in/notices/",
+      "state": "Lakshadweep",
+      "scope": "State"
+    },
+    {
+      "name": "Puducherry Administration",
+      "url": "https://www.py.gov.in/recruitment",
+      "state": "Puducherry",
+      "scope": "State"
     }
   ]
 }
