@@ -1,732 +1,1056 @@
 {
-  "checked": "2026-12-13T08:21:38.326073+00:00",
-  "noticeCount": 73,
+  "checked": "2026-12-13T08:23:11.038094+00:00",
+  "noticeCount": 75,
   "sources": [
     {
       "name": "UPSC",
+      "url": "https://www.upsc.gov.in/exam-notification/",
       "status": "review required",
-      "count": 31
+      "count": 6,
+      "errors": []
     },
     {
       "name": "TNPSC",
+      "url": "https://www.tnpsc.gov.in/English/Notification1.aspx",
       "status": "review required",
-      "count": 640
+      "count": 5,
+      "errors": []
     },
     {
       "name": "ICMR",
+      "url": "https://www.icmr.gov.in/employment-opportunities",
       "status": "review required",
-      "count": 24
+      "count": 16,
+      "errors": []
     },
     {
       "name": "SSC",
+      "url": "https://ssc.gov.in/home/notice-board",
       "status": "no candidates; check manually",
-      "count": 0
+      "count": 0,
+      "errors": []
     },
     {
       "name": "KeralaPSC",
-      "status": "fetch failed",
-      "count": 0
+      "url": "https://keralapsc.gov.in/index.php/notifications",
+      "status": "review required",
+      "count": 14,
+      "errors": []
     },
     {
       "name": "UKSSSC",
-      "status": "review required",
-      "count": 22
+      "url": "https://sssc.uk.gov.in/recruitment-notification/",
+      "status": "no candidates; check manually",
+      "count": 0,
+      "errors": []
     },
     {
       "name": "BPSC",
-      "status": "review required",
-      "count": 12
+      "url": "https://bpsc.bihar.gov.in/",
+      "status": "no candidates; check manually",
+      "count": 0,
+      "errors": []
     },
     {
       "name": "KarnatakaPSC",
+      "url": "https://kpsc.karnataka.gov.in/",
       "status": "fetch failed",
-      "count": 0
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
+      ]
     },
     {
       "name": "MaharashtraPSC",
+      "url": "https://mpsc.gov.in/advertisements",
       "status": "no candidates; check manually",
-      "count": 0
+      "count": 0,
+      "errors": []
     },
     {
       "name": "UPPSC",
+      "url": "https://uppsc.up.nic.in/",
       "status": "review required",
-      "count": 13
+      "count": 9,
+      "errors": []
     },
     {
       "name": "RPSC",
-      "status": "fetch failed",
-      "count": 0
+      "url": "https://recruitment.rajasthan.gov.in/",
+      "status": "review required",
+      "count": 5,
+      "errors": []
     },
     {
       "name": "ISRO",
+      "url": "https://www.isro.gov.in/Careers.html",
       "status": "review required",
-      "count": 17
+      "count": 16,
+      "errors": []
     },
     {
       "name": "DRDO",
+      "url": "https://drdo.gov.in/drdo/offerings/vacancies",
       "status": "fetch failed",
-      "count": 0
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 111] Connection refused>",
+        "URLError: <urlopen error [Errno 111] Connection refused>",
+        "URLError: <urlopen error [Errno 111] Connection refused>",
+        "URLError: <urlopen error [Errno 111] Connection refused>"
+      ]
     },
     {
       "name": "IBPS",
+      "url": "https://www.ibps.in/index.php/crp-updates/",
       "status": "fetch failed",
-      "count": 0
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+        "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      ]
     },
     {
       "name": "IndiaPost",
+      "url": "https://www.indiapost.gov.in/",
       "status": "review required",
-      "count": 5
+      "count": 4,
+      "errors": []
     }
   ],
   "notices": [
     {
-      "id": "57f34db379daadd2aecb",
-      "title": "Advertisements",
-      "url": "https://www.upsc.gov.in/advertisements/",
-      "organization": "UPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "0a28848b3e78cdc7b325",
-      "title": "Recruitment Cases kept on hold on account of Pending Litigations",
-      "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
-      "organization": "UPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "978e4fef77681485f0ba",
-      "title": "Schedule for Recruitment Tests and Interviews",
-      "url": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
-      "organization": "UPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "acdb89a6abc3663e0984",
-      "title": "Recruitment Representation on Question Papers",
-      "url": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
-      "organization": "UPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "01e6f952d15be10e92e1",
-      "title": "Notifications",
-      "url": "https://www.tnpsc.gov.in/English/Notification.aspx",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "ea37e508e819d68380f1",
-      "title": "Notification",
-      "url": "https://www.tnpsc.gov.in/English/DNotification.aspx",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "443d263e8a5dc8f3b5ec",
-      "title": "Notification",
-      "url": "https://www.tnpsc.gov.in/English/AISONotification.aspx",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "d07ce4aee7456bb5235b",
-      "title": "Notification",
-      "url": "https://www.tnpsc.gov.in/static_pdf/halfyearly/PROFI_NOTN_OCT_2025.pdf",
+      "id": "dcfaeb2cdc5ba3ad046b",
+      "title": "COMBINED CIVIL SERVICES EXAMINATION – I (GROUP I SERVICES)",
+      "url": "https://www.tnpsc.gov.in/Document/english/Group%20I%20Notification%202026_E.pdf",
       "organization": "TNPSC",
       "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "12a335e4cb83e8123c45",
-      "title": "Recruitment Requisition",
-      "url": "https://www.tnpsc.gov.in/Hod/RecruitmentRequisition.aspx",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "13780682cd23510762e4",
-      "title": "Addendum for Notification No.10/2025 (10A/2025)",
-      "url": "https://www.tnpsc.gov.in/Document/English/Addendum_10A_2025_English.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "4613a6c3f3943f91350e",
-      "title": "Addendum for Notification No.09/2025 (9B/2025)",
-      "url": "https://www.tnpsc.gov.in/Document/English/09_2025_CTSE_NON_OT_Addendum _9B_2025.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "extraction": "unavailable: InvalidURL"
-    },
-    {
-      "id": "f6e43f5e94b4bbf69aef",
-      "title": "Addendum for Notification No.07/2025 (7B/2025)",
-      "url": "https://www.tnpsc.gov.in/Document/English/Addendum_7B_English.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {
-        "vacancies": {
-          "page": 1,
-          "excerpt": "ted 25.04.2025, the number of vacancies for the following posts are revised as follows: S. No. Name of the Post Post Code Name of the Service / Organization Vacancies (Revised) 1. Village Administrative Officer 2025 Tam"
-        },
-        "eligibility": {
-          "page": 2,
-          "excerpt": "dates who possess a Educational Qualification which is higher than the Minimum General Educational Qualification. 3.2. BC (OBCM)s, BCMs, MBCs/DCs, SCs, SC(A)s and STs: S. No. Name of the Post Post Code Minimum Age (Should hav"
-        },
-        "age": {
-          "page": 2,
-          "excerpt": "’ Provident Fund 3. Age Limit: (as on 01.07.2025) 3.1. Others (Candidates not belonging to SCs, SC(A)s, STs, MBCs/DCs, BC(OBCM)s and BCMs) S. No. Name of the Post Post Code Minimum Age (Should have completed) "
-        }
-      },
-      "extraction": "extracted"
-    },
-    {
-      "id": "3772c0815ffcb74f9c0c",
-      "title": "Addendum for Notification No.04/2025 (4D/2025)",
-      "url": "https://www.tnpsc.gov.in/Document/English/Addendum 4D 2025_English.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "extraction": "unavailable: InvalidURL"
-    },
-    {
-      "id": "2ac2495bb5540fe8244c",
-      "title": "Addendum for Notification No.04/2025 (4C/2025)",
-      "url": "https://www.tnpsc.gov.in/Document/English/Addendum_4C_2025_ENGLISH.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "32e457c726ded3e6d7eb",
-      "title": "Addendum for Notification No.04/2025 (4B/2025)",
-      "url": "https://www.tnpsc.gov.in/Document/English/Addendum_4B_ENGLISH.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {
-        "vacancies": {
-          "page": 1,
-          "excerpt": "ed 01.04.2025, t he number of vacancies for the following post is revised as follows: Name of the Post Post Code Name of the Service No. of Vacancies (Revised) Assistant Director of Rural Development 1006 Tamil Nadu Pan"
-        }
-      },
-      "extraction": "extracted"
-    },
-    {
-      "id": "784d76b23caaf622cc59",
-      "title": "HOSTEL SUPERINTENDENT CUM PHYSICAL TRAINING OFFICER (TAMIL NADU EMPLOYMENT AND TRAINING SUBORDINATE SERVICES)",
-      "url": "https://www.tnpsc.gov.in/Document/english/24_2023_HS_ENG_.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "6 05/2026 COMBINED CIVIL SERVICES EXAMINATION – I (GROUP I SERVICES) APPLY ONLINE ADDENDUM (5A/2026) ADDENDUM (5B/2026) ADDENDUM (5C/2026) Download Hall Ticket 30/06/2026 29/07/2026 27/09/2026",
       "evidence": {
         "deadline": {
           "page": 1,
-          "excerpt": "l well ahead of the last date for submission of online application. Candidates should follow the instructions given in the online application also. Advertisement No. 673 Notification No. 24/2023 DATED: 18.10.2"
-        },
-        "fee": {
-          "page": 2,
-          "excerpt": "Fifty only) towards registration fee and then they should apply online for this recruitment. [The one-time registration will be valid for five years from the date of registration. Thereafter, the registration should "
+          "excerpt": "lication 30.06.2026 Last date and time for submission of online application 29.07.2026 11.59 P.M Application correction window period 02.08.2026 12.01 A.M to 04.08.2026 11.59 P.M. Date and time of preliminary "
         },
         "vacancies": {
           "page": 2,
-          "excerpt": "wise specified, the number of vacancies notified is approximate and is liable to modification as indicated in para 11-A of ‘Instructions to Applicants’. 3. DISTRIBUTION OF VACANCIES: The rule of reservation of appointme"
+          "excerpt": "Name of the Service Number of vacancies Level of pay 1. Deputy Collector 1001 Tamil Nadu Civil Service 12# Level 22 2. Assistant Commissioner (Commercial Taxes) 1003 Tamil Nadu Commercial Taxes Service 2 3. Deputy Regis"
         },
         "age": {
           "page": 3,
-          "excerpt": " QUALIFICATIONS: (A)AGE LIMIT (as on 01.07.2023): Sl. No. Category of Applicants Minimum Age Maximum Age 1. SCs, SC(A)s, STs, MBCs/DCs, BC(OBCM)s, BCMs and Destitute Widows of All Categories 18 years No maximu"
+          "excerpt": "ty Conditions: 4.1. Age Limit: (as on 01.07.2026) The candidates should have completed the minimum age of 21 years for all posts. The category wise maximum age limit and age concession details are given below."
         },
         "eligibility": {
           "page": 4,
-          "excerpt": "ce) Act, 2016). (B) EDUCATIONAL QUALIFICATION (as on 18.10.2023) Applicants should possess the following or its equivalent qualification awarded by any University or Institution recognized by the University Grants Commission:"
+          "excerpt": "r due process. 4.2. Educational Qualification: S. No. Name of the Post Post Code Qualification 1. Deputy Collector 1001 Candidates must possess a degree of any of the Universities incorporated by an Act of the Central or Stat"
         },
         "selection": {
-          "page": 6,
-          "excerpt": "at any stage of the selection process. (iii) In case an applicant who makes a false claim for exemption from payment of application fee by suppressing information regarding his previous application(s) his candidature "
+          "page": 11,
+          "excerpt": "m Notification till selection process, No information / clarification on the selection particulars / details will be furnished to any petitions / representations including petitions received under Right to Information"
+        },
+        "fee": {
+          "page": 12,
+          "excerpt": " paying Rs.150/- as registration fee. Successfully registered One Time Registration is valid for five years from the date of registration. 2.2. During One Time Registration, the candidates should keep ready the scann"
         }
       },
       "extraction": "extracted"
     },
     {
-      "id": "f7b2d8952cd26166842e",
-      "title": "ASSISTANT TRAINING OFFICER (STENOGRAPHY- ENGLISH) & JUNIOR TECHNICAL ASSISTANT (TEXTILE DEPARTMENT) (TAMIL NADU EMPLOYMENT TRAINING SUBORDINATE SERVICE & TAMIL NADU GENERAL SUBORDINATE SERVICE)",
-      "url": "https://www.tnpsc.gov.in/Document/english/14_2023_English.pdf",
+      "id": "0f5992b59e65b8aa1136",
+      "title": "RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JANUARY-2027 TERM)",
+      "url": "https://www.tnpsc.gov.in/Document/english/NOTIFICATION-RIMC-English.pdf",
       "organization": "TNPSC",
       "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "8 01/2026 RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JANUARY-2027 TERM) APPLY ONLINE Download Hall Ticket 13/02/2026 05/04/2026 07/06/2026",
       "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "l well ahead of the last date for submission of online application. Candidates should follow the instructions given in the online application also. 1. ONE TIME REGISTRATION: It is mandatory for applicants to r"
-        },
-        "fee": {
-          "page": 1,
-          "excerpt": "Fifty only) towards registration fee and then they should apply online for this recruitment. [The one-time registration will be valid for five years from the date of Advertisement No.663 Notification No.14/2023 DATED"
-        },
-        "vacancies": {
+        "eligibility": {
           "page": 2,
-          "excerpt": "wise specified, the number of vacancies notified is approximate and is liable to modification as indicated in para 11-A of ‘Instructions to Applicants’. 3. IMPORTANT DATES AND TIME: Date of Notification 18.07.2023 Last "
+          "excerpt": "r any condition. 6. Educational Qualification :- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in age and should not have attained the age of 13 years as on 1st"
         },
         "age": {
-          "page": 3,
-          "excerpt": "QUALIFICATIONS: (A) AGE LIMIT (as on 01.07.2023): (i) FOR THE POST OF ASSISTANT TRAINING OFFICER Sl. No. Category of Applicants Minimum Age Maximum Age 1. SCs, SC(A)s, STs, MBCs/DCs, BC(OBCM)s, BCMs and Destit"
+          "page": 2,
+          "excerpt": "5. No relaxation of age limit will be allowed. The candidates should either be studying in Class VII or passed Class VII from any recognised school, at the time of admission to the Rashtriya Indian Military Co"
         },
-        "eligibility": {
-          "page": 4,
-          "excerpt": "ice) Act, 2016. (B) EDUCATIONAL QUALIFICATION (as on 18.07.2023) Applicants should possess the following or its equivalent qualification. S.No Name of the Post Educational Qualification 01. Assistant Training Officer (Stenogr"
-        },
-        "selection": {
-          "page": 6,
-          "excerpt": "at any stage of the selection process. (iii) In case an applicant who makes a false claim for exemption from payment of application fee by suppressing information regarding his / her previous application(s) his/ her c"
+        "fee": {
+          "page": 2,
+          "excerpt": "5) No refund of the application fee will be done under any condition. 6. Educational Qualification :- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in"
         }
       },
       "extraction": "extracted"
     },
     {
-      "id": "64dee93f1dfa2939770c",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/Vacancy_Distribution_CESSE.pdf",
+      "id": "ecf554e3f750f9f4cbb0",
+      "title": "RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JULY-2026 TERM)",
+      "url": "https://www.tnpsc.gov.in/Document/english/1942-RIMC-noti-English_.pdf",
       "organization": "TNPSC",
       "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "5891fcddbec4bc1baecd",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/RI_DOV.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "d05a30fe74a9908a4b6d",
-      "title": "ADDENDUM_26A (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2022_26A_CCSE_III_Addendum.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "6916d8e8083dd12dc76a",
-      "title": "Group-V.A Posts of Assistant Section Officer / Assistant in Secretariat-Recruitment by Transfer (Tamil Nadu Secretariat Service)",
-      "url": "https://www.tnpsc.gov.in/Document/english/21_2022_Group_V_A_Notfn_Eng.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "13 12/2025 RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JULY-2026 TERM) APPLY ONLINE Download Hall Ticket 25/08/2025 15/10/2025 07/12/2025 (F.N & A.N)",
       "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "l well ahead of the last date for submission of online application. Candidates should follow the instructions given in the online application also. 1. ONE TIME REGISTRATION: It is mandatory for applicants to r"
-        },
-        "fee": {
-          "page": 1,
-          "excerpt": "fifty only) towards registration fee and then they should apply only through online for this recruitment. The One Time Registration will be valid for five years from the date of registration. Thereafter, the registra"
-        },
-        "vacancies": {
+        "eligibility": {
           "page": 2,
-          "excerpt": ": 3237) 9 Note: The number of vacancies notified is approximate and is liable to modification as indicated in Para. 11-A of ‘Instructions to Applicants’. 3. DISTRIBUTION OF VACANCIES: The rule of reservation of appointm"
+          "excerpt": "r any condition. 6. Educational Qualification:- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in age and should not have attained the age of 13 years as on 1st "
         },
         "age": {
-          "page": 3,
-          "excerpt": "QUALIFICATIONS: (A) AGE LIMIT (as on 01.07.2022): For the posts of Assistant Section Officer in Secretariat (Other than Law and Finance Department) and Assistant Section Officer in Secretariat (Finance Departm"
+          "page": 2,
+          "excerpt": " . No relaxation of age limit will be allowed. The candidates should either be studying in Class VII or passed Class VII from any recognised School, at the time of admission to the Rashtriya Indian Military Co"
         },
-        "eligibility": {
-          "page": 4,
-          "excerpt": "is recruitment. (B) EDUCATIONAL QUALIFICATION (as on 23.08.2022) and SERVICE QUALIFICATION (as on 01.08.2022) Applicants should possess the following or its equivalent qualification: Sl. No. Name of the Post Educational and S"
-        },
-        "selection": {
-          "page": 7,
-          "excerpt": "at any stage of the selection process. (iii) In case an applicant who makes a false claim for exemption from payment of application fee by suppressing information regarding his/her previous application(s) his/her cand"
+        "fee": {
+          "page": 2,
+          "excerpt": "5. No refund of the application fee will be done under any condition. 6. Educational Qualification:- Those candidates seeking admission to the Rashtriya Indian Military College should not be less than 11 ½ years in "
         }
       },
       "extraction": "extracted"
     },
     {
-      "id": "a9e97e353a639fb17416",
-      "title": "ADDENDUM_18B (REVISED DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/18B_2022_FS & DM.pdf",
+      "id": "1de84468f86c72d71fab",
+      "title": "RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JAN-2026 TERM)",
+      "url": "https://www.tnpsc.gov.in/Document/english/2025_01_Notification_English_.pdf",
       "organization": "TNPSC",
       "status": "unreviewed",
-      "extraction": "unavailable: InvalidURL"
+      "freshness": "current-year reference",
+      "context": "21 01/2025 RASHTRIYA INDIAN MILITARY COLLEGE, DEHRADUN (JAN-2026 TERM) APPLY ONLINE Download Hall Ticket 21/01/2025 15/04/2025 01/06/2025",
+      "evidence": {
+        "eligibility": {
+          "page": 2,
+          "excerpt": "r any condition. 6. Educational Qualification:- Those candidates seeking admission to the College should not be less than 11 ½ years in age and should not have attained the age of 13 years as on 1st Jan 2026, i.e. they should"
+        },
+        "age": {
+          "page": 2,
+          "excerpt": " . No relaxation of age limit will be allowed. The candidates should either be studying in Class VII or passed Class VII from any recognised School, at the time of admission to the Rashtriya Indian Military Co"
+        },
+        "fee": {
+          "page": 2,
+          "excerpt": "5. No refund of the application fee will be done under any condition. 6. Educational Qualification:- Those candidates seeking admission to the College should not be less than 11 ½ years in age and should not have at"
+        }
+      },
+      "extraction": "extracted"
     },
     {
-      "id": "d825f73069b891e8c3da",
-      "title": "ADDENDUM_18A (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/18A_2022_ADDENDUM.pdf",
+      "id": "fd7470a13b1fb3c38d20",
+      "title": "ANNOUNCEMENT_7E",
+      "url": "https://www.tnpsc.gov.in/Document/English/ANNOUNCEMENT_7E%20-%2030.06.2023.pdf",
       "organization": "TNPSC",
       "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "82 07/2022 COMBINED CIVIL SERVICES EXAMINATION-IV (GROUP-IV SERVICES) APPLY ONLINE ADDENDUM_7A ADDENDUM_07B ADDENDUM_07D JUNIOR_ASSISTANT_ (REVISED DISTRIBUTION OF VACANCIES) BILL COLLECTOR/FIED ASSISTANT/STORE KEEPER - DISTRIBUTION OF VACANCIES VAO - DISTRIBUTION OF VACANCIES ANNOUNCEMENT_7H ANNOUN",
       "evidence": {},
       "extraction": "no evidence found"
     },
     {
-      "id": "d71cf8ccd8579700f8c9",
-      "title": "JUNIOR_ASSISTANT_ (REVISED DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/JA_Vacancy_Distribution_30_6_2023.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "dee13e3249f1a23534cd",
-      "title": "BILL COLLECTOR/FIED ASSISTANT/STORE KEEPER - DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/BILL_FA_2022.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "808dfe76f0afdeb8981b",
-      "title": "VAO - DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/VAO_2022.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "7db1672900adf1b2e16f",
-      "title": "TYPIST_ (REVISED DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/TYP_Vacancy_Distribution_30_06_23.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "7351f04841cd716c87f3",
-      "title": "STENO_TYPIST (REVISED DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/steno_31_07_2023_.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "83c23ad0cd668a23629d",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/Vacancy_Distribution_Gr-II.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "a1a1e202fd7fcb9d06e4",
-      "title": "ADDENDUM (REVISED VACANCIES -DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2022_01A_EO_GR_I_Addendum.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "efbb17c373cbebe58fb3",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2021_17A_RAEAR_ADDENDUM.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "6037bceecdf625b0fc8c",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2021_16A_CSSSE_ADDENDUM.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed",
-      "evidence": {},
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "63ef916dde5e786a7d0b",
-      "title": "ADDENDUM(REVISED DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/BHS Addendum.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "5ff5f1bea282f8028331",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2021_13A_ARCH ASST_PLAN ASST_ADDENDUM.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "ca3ea22700c59bdb6b07",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2021_12_CGSSE_ ADDENDUM.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "9fe31bb83ff5ba0e1b4d",
-      "title": "PRINCIPAL, INDUSTRIAL TRAINING INSTITUTE /ASSISTANT DIRECTOR OF TRAINING (TAMIL NADU EMPLOYMENT AND TRAINING SERVICE)",
-      "url": "https://www.tnpsc.gov.in/Document/english/11_2021_PRINCIPAL_ITI_AD_ENG.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "2c00b11970f7df85e5e3",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2021_11_PRINCIPAL ITI_ADDENDUM.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "c1c5ae33717c855c59d5",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2021_10_APP_ ADDENDUM.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "b1d39d06f25188dd8f2a",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2020_01A_Group_I_Addendum.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "c66afbcecf57a1737e95",
-      "title": "SUPPLEMENTAL NOTIFICATION NO. 25A/2019,DATED 22.10.2019",
-      "url": "https://www.tnpsc.gov.in/Document/English/2019_25_Civil_Judge_Sup_notyfn.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "22468e45b356f995acf5",
-      "title": "ADDENDUM (DISTRIBUTION OF VACANCIES)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2019_25_CJ_DIST_VACANCIES.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "93b0d7e80d993c3a1271",
-      "title": "ADDENDUM (Revised Distribution of Vacancies)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2019_20B_JSO_Addendum.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "32320533bd5711103f21",
-      "title": "Assistant Training Officer - Stenography-English & Secretarial Practice (The Tamil Nadu Employment and Training Subordinate Service (2014-19))",
-      "url": "https://www.tnpsc.gov.in/Document/english/2019_14_notification_ato.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "ef5bba472b888ff0a542",
-      "title": "ACCOUNTS OFFICER, CLASS III [SHORTFALL VACANCIES] (The Tamil Nadu Treasuries and Accounts Service)",
-      "url": "https://www.tnpsc.gov.in/Document/english/2019_07_notifyn_accountofficer_class_III.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "bb713691e1e20261a8ef",
-      "title": "Curator in Museum Department (The Tamil Nadu General Subordinate Service[Shortfall Vacancies])",
-      "url": "https://www.tnpsc.gov.in/Document/english/2019_06_Notifyn_Curator.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "d8ac01ea19e79416895d",
-      "title": "Hostel Superintendent - cum- Physical Training Officer (The Tamil Nadu Employment and Training Subordinate Service (2017-2018))",
-      "url": "https://www.tnpsc.gov.in/Document/english/2019_02_notifyn_Hostel_Superintendent.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "2d6cd18784d3fcf48efb",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_39_AAO_distribution_vacancies.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "d408bc47db86bf928a08",
-      "title": "REVISED DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/Final_distribution_of_vacancies_as_on_09_01_2020.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "da96b6643c6d566d82b7",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_10_AHO_dist_vacancies.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "b85e4824eeb83f9bec09",
-      "title": "SUPPLEMENTAL NOTIFICATION NO.09A/2018",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_09A_AO_Extension.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "69d1b9ce7caaf4b8e39d",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_09_09A_AGRI_EXTEN_DISRIBUTION.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "3d6369414ab7e2cf68b9",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_05_CESE_distributionofvacancies.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "88e8885bcf6b2cbf42bd",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_03_MVI_Dist_vacancies.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "145e8eb92e68db85edb9",
-      "title": "DISTRIBUTION OF VACANCIES (REVISED)",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_03_MVI-GR II_Revised Distribution of Vacancies.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "c82b829491333676fe09",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_02_distribution_Lab_asst.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "852c3e126dd33b9b6ce1",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2018_01_acl_distribution_vacancy.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "17054eb1ae2712ec8f5b",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2017_26_CESE_DISTB_VAC.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "e60c8eb835b596d111ad",
-      "title": "DISTRIBUTION OF VACANCIES",
-      "url": "https://www.tnpsc.gov.in/Document/English/2017_10_gr_iia_vacancies_revised.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "a514113e544702723f77",
-      "title": "Hostel Superintendent cum Physical Training Officer (The Tamil Nadu Employment and Training Subordinate Service (2013-2016))",
-      "url": "https://www.tnpsc.gov.in/Document/english/2017_02_not_eng_suptd_cum_pto_2017.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "e5b781d37197b3f08e30",
-      "title": "SUPPLEMENT TO THE COMMISSION’S NOTIFICATION NO. 17/2015 (CCSE GROUP II A SERVICES)",
-      "url": "https://www.tnpsc.gov.in/Document/english/18_2015_not_eng_ccs_ii(g2a)_2015_suppliment.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "02c74453e1f5308ad57f",
-      "title": "SUPPLEMENTAL NOTIFICATION",
-      "url": "https://www.tnpsc.gov.in/Document/English/38A_2012_not_eng_psychologist_supp.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "368b402efe6038a9cccb",
-      "title": "Group-V-A Assistant in Secretariat - recruitment by Transfer (Tamil Nadu Secretariat Service )",
-      "url": "https://www.tnpsc.gov.in/Document/english/19E_2012_not_eng_GrpV-A.pdf",
-      "organization": "TNPSC",
-      "status": "unreviewed"
-    },
-    {
-      "id": "3b4822531a384e697de9",
-      "title": "Notification: Shortlisted candidates for PhD Interviews under AcSIR ICMR Faculty of Medical Research January 2027 Session",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf",
+      "id": "cb1b6a1741c1d66d975e",
+      "title": "Advertisement (English) ( 537.80 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
       "organization": "ICMR",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "1 | P a g e LAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM) For Website INDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI No.ICMR/Rectt/CHAMP/01/2026-RPCell RECRUITMENT NOTICE FOR SCIENTIF"
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "ts No. of Vacancies Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) 01 MBBS or equivalent degree recognised by MCI/NMC 4 Years DQ"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "o. Name of the Post Pay Level 1 Scientist-C Level-11 (Rs. 67700-208700) Name of Posts No. of Vacancies Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C ("
+        },
+        "age": {
+          "page": 3,
+          "excerpt": "3 | P a g e 2. Age limit: S.No. Name of the Post Age Limit * 1 Scientist-C 40 years *Note: In addition to the existing Government of India instructions on age relaxation, the prescribed age limit may be r"
+        },
+        "fee": {
+          "page": 3,
+          "excerpt": " Authority. 4. Fee: Application Fee (non-refundable) of Rs.1500/ - (Rupees one thousand five hundred only) is required. SC/ST/Women/PwBD/EWS candidates are exempted from application fee. Application Fee is to be pai"
+        },
+        "selection": {
+          "page": 5,
+          "excerpt": "ubsequent stages of selection process. i. The photograph on the Application form should be unattested. ii. Candidate should not wear cap, goggles etc. Spectacles are allowed. 01/Keylong/2026 I/47810/2026"
+        }
+      },
+      "extraction": "extracted"
     },
     {
-      "id": "94dd4975f1433908fd06",
-      "title": "Advertisements",
-      "url": "https://bpsc.bihar.gov.in/advertisement/",
-      "organization": "BPSC",
-      "status": "unreviewed"
+      "id": "72f73f82bd731ab879c3",
+      "title": "Advertisement (Hindi) ( 940.01 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
+      "evidence": {},
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "f9b85de2b8ad15dbcc22",
+      "title": "Advertisement & Application Form (English) ( 661.48 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796104018_advertisementforypiandypii.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "2 Advertisement (Advt. No. Central Procurement Cell/Staff/YP/2025-26) for the project position of Young Professional-l (Admin) & II (F&A) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 17, 2026 Advertisement & Application Form (English) ( 661.48 KB) View Download Advertisement",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": "s One (01) One (01) Essential Qualification Graduate in any discipline with a minimum of 55% marks from a recognized University/ College. M.Com/MBA with a minimum of 55% marks from a recognized University/College OR CA (Int"
+        },
+        "age": {
+          "page": 1,
+          "excerpt": "d, Division of CPC. Age Limit up to 30 years up to 35 years Emoluments ₹35,000/- per month (Consolidated) ₹42,000/- per month (Consolidated) Tenure Initially for a period of one year, extendable as per ICMR gu"
+        },
+        "deadline": {
+          "page": 2,
+          "excerpt": " received after the last date shall be summarily rejected. ICMR/CPC/GeMPaymentRelated/2026-27/14 I/47688/2026"
+        },
+        "selection": {
+          "page": 3,
+          "excerpt": "at any stage of the selection process. 6. The qualifications and experience must be in the relevant discipline/field as prescribed for the respective Young Professional position. 7. The Competent Authority reserves th"
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "2a975ced72c68d5e0c59",
+      "title": "Advertisement & Application Form (Hindi) ( 1.21 MB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796802146_youngprofessional-ladminiifawithapplicationform-hindi.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "2 Advertisement (Advt. No. Central Procurement Cell/Staff/YP/2025-26) for the project position of Young Professional-l (Admin) & II (F&A) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 17, 2026 Advertisement & Application Form (English) ( 661.48 KB) View Download Advertisement",
+      "evidence": {
+        "deadline": {
+          "page": 4,
+          "excerpt": "..... Age as on the last date of receipt of application……………………………………………………………..………… 6. ᳲलग (पुᱧष/मिहला)/Gender(Male/Female)......................................................................... ..........."
+        },
+        "eligibility": {
+          "page": 5,
+          "excerpt": "garding age limits, educational qualifications and experience etc, prescribed to the post on contractual appointment. ii. यह भी घोषणा करता/करती ᱠँ ᳰक इस आवेदन मᱶ ᳰदए गए सभी िववरण मेरी जानकारी और िव ᳡ास क े अनुसार स᭜य, पूणᭅ और "
+        },
+        "age": {
+          "page": 5,
+          "excerpt": "igibility regarding age limits, educational qualifications and experience etc, prescribed to the post on contractual appointment. ii. यह भी घोषणा करता/करती ᱠँ ᳰक इस आवेदन मᱶ ᳰदए गए सभी िववरण मेरी जानकारी और िव"
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "9aecc3f6c074bab4e2bb",
+      "title": "Advertisement (English) ( 175.18 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796037651_advertisement_consultantmipppunit_30nov2026emailupdate_v3.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "3 Advertisement for Consultants Positions under \"Medical Innovation Public Private Partnership (MI-PPP) Unit at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 14, 2026 Advertisement (English) ( 175.18 KB) View Download Advertisement (Hindi) ( 662.52 KB) View Download Application ",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": "n- Medical) Two (2) Essential Qualifications/ Experience: Senior Consultant Professionals having proven competency and success in their area of specialization, with at least 10 years of post-qualification experience and shou"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "were in the regular Pay Level 10 and above, having at least 10 years of relevant experience in the required specialization. No. of positions: 2 Desirable Skills / Experience: 1. Experience in MedTech/Biomedica"
+        },
+        "age": {
+          "page": 2,
+          "excerpt": "xecutive documents. Age Limit : 35 to 70 Years Note: 1. PhD will be considered as 4 years’ experience (irrespective of the duration taken to complete the degree). 2. MD/MS or equivalent to be considered as 3 y"
+        },
+        "deadline": {
+          "page": 4,
+          "excerpt": "out waiting for the last date for submission of applications. ICMR will not be responsible if candidate fails to submit their application within time for any reason. Applications received within the stipulated"
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "ebca44718057d6a19aef",
+      "title": "Advertisement (Hindi) ( 662.52 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796295685_advertisementforconsultantsmi-ppp-hindiversionpdf1.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "3 Advertisement for Consultants Positions under \"Medical Innovation Public Private Partnership (MI-PPP) Unit at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 14, 2026 Advertisement (English) ( 175.18 KB) View Download Advertisement (Hindi) ( 662.52 KB) View Download Application ",
+      "evidence": {},
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "839c53471bc3247c07e7",
+      "title": "Application Form (English) ( 33.78 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796023756_1795148359_applicationform_english.docx",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "3 Advertisement for Consultants Positions under \"Medical Innovation Public Private Partnership (MI-PPP) Unit at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 14, 2026 Advertisement (English) ( 175.18 KB) View Download Advertisement (Hindi) ( 662.52 KB) View Download Application "
+    },
+    {
+      "id": "ba875cb0d10c4dff457a",
+      "title": "Advertisement (English & Hindi) ( 614.10 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795759431_notificationhindienglishforwebsitenov.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "4 Applications (Advt. No.: ICMR-CCP/Sr.Resident/2026-2027/933) are invited for one post ofSenior Resident (Pathology) at the ICMR-Center for Cancer Pathology (formerly ICMR-National Institute of Pathology), Safdarjang Hospital Campus, New Delhi ICMR-CCP, New Delhi Open Temporary Posts Dec. 15, 2026 ",
+      "evidence": {
+        "deadline": {
+          "page": 2,
+          "excerpt": "cell@gmail.com. The last date for submission of the application is 15-12-2026. The Interview date will be notified by email only to the shortlisted candidates New Delhi No.: ICM R-CC P/S r.Resident/2026-202'71"
+        },
+        "pay": {
+          "page": 2,
+          "excerpt": "ssible on the above pay scale. Tenure of Senior Resident is tenable for 3 (Three) years. However. it is renewable on yearly basis. Candidates who have already done Senior Residency will not be eligible to appl"
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "5dc07518913014accfaa",
+      "title": "Application Form (English & Hindi) ( 1003.89 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795759431_applicationforminhindiandenglish.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "4 Applications (Advt. No.: ICMR-CCP/Sr.Resident/2026-2027/933) are invited for one post ofSenior Resident (Pathology) at the ICMR-Center for Cancer Pathology (formerly ICMR-National Institute of Pathology), Safdarjang Hospital Campus, New Delhi ICMR-CCP, New Delhi Open Temporary Posts Dec. 15, 2026 ",
+      "evidence": {
+        "pay": {
+          "page": 3,
+          "excerpt": "ed or being perform salary (excluding allowances) last drawn & scal€ of pay"
+        },
+        "deadline": {
+          "page": 4,
+          "excerpt": " received after the closing date for whatever reason is liable to be rejected. r. fi T6 ara ffi rfr serr rra dar t f6:nfia qr * ?rd-d qE-dr fi 16 t qr Effi Et-d1ot qrfir s'r Bcrqr rrqr t d d-6ifu4 ak fi tql sfrrw"
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "31475b55c8a8ff886acc",
+      "title": "Advertisement (English) ( 630.77 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795775013_advfor18thdecember2026.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "5 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": " meet the essential eligibility criteria. Only those who fulfilling the required eligibility criteria – pertaining to qualific ations, age, experience, etc. and after verification of original documents by ICMR will be el"
+        },
+        "age": {
+          "page": 1,
+          "excerpt": "olidated Emoluments Age limit 1 Content Development & Dissemination Young Professional-II (Technical/Scientific) (General) 02 Rs. 42,000/- Max. 35 years Candidates are invited t o attend a walk -in interview o"
+        },
+        "selection": {
+          "page": 2,
+          "excerpt": "ll be debarred from selection process xiii. The DG, ICMR reserves the right to prepare/frame a panel of waitlist candidates which shall be valid for one year. xiv. Candidates already in regular service under any Centr"
+        },
+        "deadline": {
+          "page": 3,
+          "excerpt": "rs of age as on the last date of the advertisement. Remuneration Rs. 42,000/- per month; No House Rent Allowance (HRA) will be paid Essential qualification Post-Graduate qualification in J ournalism & Mass Com"
+        },
+        "pay": {
+          "page": 3,
+          "excerpt": " the advertisement. Remuneration Rs. 42,000/- per month; No House Rent Allowance (HRA) will be paid Essential qualification Post-Graduate qualification in J ournalism & Mass Communication/Corporate Communication "
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "6a66325ec63719260623",
+      "title": "Advertisement (Hindi) ( 292.55 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795774980_youngprofessional-hindi.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "5 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D",
+      "evidence": {},
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "a582702a2fa8f20b8767",
+      "title": "Application Form (English) ( 68.00 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795774999_applicationform.doc",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "5 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
+    },
+    {
+      "id": "0deece27be5c825e15e9",
+      "title": "Advertisement (English) ( 526.44 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "6 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "1 | P a g e LAST DATE FOR RECEIPT OF APPLICATIONS: 31.12.2026 For Website INDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI Adv.No.ICMR/Rectt/Sc-D/02/2026-RPCell RECRUITMENT NOTICE FOR SCIENTIST-D POSITION"
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "am No. of Vacancies Essential Qualifications Essential Experience* Desirable Qualification (DQ) AND Desirable Experience (DE) Scientist-D (Non- Medical) 01 Masters from a recognised university in a subject related to Biomedi"
+        },
+        "age": {
+          "page": 2,
+          "excerpt": "ards experience. 2. Age limit: Upper age limit is 45 years. (relaxable in accordance to GOI instructions). 3. Selection Procedure:  The Selection would be made based on computer-based test (MCQs) or interview"
+        },
+        "fee": {
+          "page": 2,
+          "excerpt": " Authority. 5. Fee: Application Fee (non-refundable) of Rs.1500/ - (Rupees one thousand five hundred only) is required. SC/ST/Women/PWD/EWS candidates are exempted from application fee. Application Fee is to be paid"
+        },
+        "selection": {
+          "page": 4,
+          "excerpt": "ubsequent stages of selection process. i. The photograph on the Application form should be unattested. ii. Candidate should not wear cap, goggles etc. Spectacles are allowed. iii. Application not complying with these "
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "9fe1ac35efc4a02350f8",
+      "title": "Advertisement (Hindi) ( 378.68 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795607733_advertisementrpcellscientist-dnon-medical-hindi.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "6 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad",
+      "evidence": {},
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "85b4e1bd8554d46f0539",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/11/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30112026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/11/2026 CAT.NO.193/2026 TO CAT.NO.220/2026 30-12-2026"
+    },
+    {
+      "id": "ce07ff6268f70f556df5",
+      "title": "EXTRA ORDINARY GAZETTE DATE 16/11/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-16112026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 16/11/2026 CAT.NO.175/2026 TO CAT.NO.192/2026 16-12-2026"
+    },
+    {
+      "id": "f5ce66ae466f92d62382",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/10/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30102026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/10/2026 CAT.NO.162/2026 TO 173/2026 02-12-2026"
+    },
+    {
+      "id": "50e7832ebb14ce393c37",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/09/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30092026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/09/2026 CAT.NO.151/2026 TO CAT.NO.161/2026 04-11-2026"
+    },
+    {
+      "id": "aa4e105e07b666682e2a",
+      "title": "EXTRA ORDINARY GAZETTE DATE 31/08/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-31082026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 31/08/2026 CAT.NO : 130/2026 TO CAT.NO : 150/2026 07-10-2026"
+    },
+    {
+      "id": "2b9889b1e13a7bd48f39",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/07/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30072026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/07/2026 CAT.NO : 73/2026 TO CAT.NO : 128/2026 02-09-2026"
+    },
+    {
+      "id": "1b000e18a0dbe3e14a48",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/06/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30062026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/06/2026 CAT.NO : 39/2026 TO CAT.NO : 72/2026 05-08-2026"
+    },
+    {
+      "id": "38dd46d3ea9d903264a0",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/05/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30052026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/05/2026 CAT.NO : 23/2026 TO CAT.NO : 38/2026 01-07-2026"
+    },
+    {
+      "id": "8c3dd2565db37b0a76d8",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/04/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30042026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/04/2026 CAT.NO : 19/2026 TO CAT.NO : 22/2026 03-06-2026"
+    },
+    {
+      "id": "971b5e742a933f7511e8",
+      "title": "EXTRA ORDINARY GAZETTE DATE 31/03/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-31032026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 31/03/2026 CAT.NO : 13/2026 TO CAT.NO : 18/2026 29-04-2026"
+    },
+    {
+      "id": "74173136d34b077063cb",
+      "title": "EXTRA ORDINARY GAZETTE DATE 28/02/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-28022026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 28/02/2026 CAT.NO : 02/2026 TO CAT.NO : 12/2026 01-04-2026"
+    },
+    {
+      "id": "e93212c3d7119b8dd3e2",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2026, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": ""
+    },
+    {
+      "id": "027e6b845c47a84bfdef",
+      "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
+      "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More"
+    },
+    {
+      "id": "3ab90b393ed540066119",
+      "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More",
+      "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More"
     },
     {
       "id": "b4c9d6ecdc9c30a44bcc",
-      "title": "Selection Panel for the post of Medical Officer- 'SC' against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
+      "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
       "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
       "organization": "ISRO",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More"
+    },
+    {
+      "id": "b233fa4b732636391bc8",
+      "title": "Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Selection Panel for the post of Scientist/Engineer 'SC' (Electronics) Read More",
+      "url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Selection Panel for the post of Scientist/Engineer 'SC' (Electronics) Read More"
     },
     {
       "id": "49ea6cc13a2dfc22a9e5",
-      "title": "CORRIGENDUM 2: ADVT. NO. ISRO:ICRB:01(A-JPA):2026 dated 27-07-2026 - Recruitment to the post of Assistants, Junior Personal Assistants, Upper Division Clerk and Stenographers Read More",
+      "title": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received Read More",
       "url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
       "organization": "ISRO",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received Read More"
     },
     {
       "id": "4a2e67c7caece951c29a",
       "title": "ADVT NO. SDSC SHAR/RMT/03/2026 Dated 19.10.2026 Recruitment to the post of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’/Draughtsman ‘B’, Fireman ‘A’, LVD ‘A’ & HVD ‘A’, Multi-Tasking Staff in SDSC SHAR. ",
       "url": "https://www.isro.gov.in/SDSCRecruitment26.html",
       "organization": "ISRO",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "ADVT NO. SDSC SHAR/RMT/03/2026 Dated 19.10.2026 Recruitment to the post of Technical Assistant, Scientific Assistant, Library Assistant ‘A’, Nurse ‘B’, Technician ‘B’/Draughtsman ‘B’, Fireman ‘A’, LVD ‘A’ & HVD ‘A’, Multi-Tasking Staff in SDSC SHAR. Read More"
+    },
+    {
+      "id": "d71bfb8a36812a928af3",
+      "title": "Revised: Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director. Read More",
+      "url": "https://www.isro.gov.in/NESACRecruitment24.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Revised: Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director. Read More"
     },
     {
       "id": "7cde764c4aade2986db5",
       "title": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More",
       "url": "https://www.isro.gov.in/LPSCRecruitment14.html",
       "organization": "ISRO",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More"
+    },
+    {
+      "id": "4c7b38e56c098b8b99f8",
+      "title": "Advt No. SAC:02:2026 dated 10.09.2026 - Inviting online applications for the posts of Junior Research Fellows, Research Associate and Project Scientist-I. Read More",
+      "url": "https://www.isro.gov.in/SACRecruitment21.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No. SAC:02:2026 dated 10.09.2026 - Inviting online applications for the posts of Junior Research Fellows, Research Associate and Project Scientist-I. Read More"
+    },
+    {
+      "id": "d18b8d371dbb2346b6e1",
+      "title": "Advt No. DS_IX-14011/1/2024-Section_9-DOS dated 21.08.2026 - Inviting applications for the post of Chairman-cum-Managing Director in NSIL on Deputation/Contract Basis Read More",
+      "url": "https://www.isro.gov.in/NSILRecruitment2.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No. DS_IX-14011/1/2024-Section_9-DOS dated 21.08.2026 - Inviting applications for the post of Chairman-cum-Managing Director in NSIL on Deputation/Contract Basis Read More"
     },
     {
       "id": "f4121771caa69a3953d6",
       "title": "Advt No. LPSC/02/2026 dated 15.08.2026 Recruitment to the post of Technical Assistant, Technician 'B', Draughtsman 'B' and Fireman 'A' in LPSC. Read More",
       "url": "https://www.isro.gov.in/LPSCRecruitment13.html",
       "organization": "ISRO",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No. LPSC/02/2026 dated 15.08.2026 Recruitment to the post of Technical Assistant, Technician 'B', Draughtsman 'B' and Fireman 'A' in LPSC. Read More"
     },
     {
-      "id": "5eaa15ee3fff82dde017",
-      "title": "VacanciesVacancies",
-      "url": "https://www.indiapost.gov.in/vacancies",
-      "organization": "IndiaPost",
-      "status": "unreviewed"
+      "id": "d4b9ea192914534b126b",
+      "title": "Corrigendum",
+      "url": "https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/corrigendum/",
+      "organization": "UPSC",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": ""
     },
     {
-      "id": "b4d5ce3e5595ee351027",
-      "title": "Gazette NotificationsGazette Notifications",
-      "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
-      "organization": "IndiaPost",
-      "status": "unreviewed"
+      "id": "6fdd3ce7a2a37b971214",
+      "title": "Corrigendum",
+      "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/corrigendum/",
+      "organization": "UPSC",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": ""
     },
     {
-      "id": "51e99996ef2ff18d5db5",
-      "title": "Recruitment RulesRecruitment Rules",
-      "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
-      "organization": "IndiaPost",
-      "status": "unreviewed"
+      "id": "31e1c7a197f213a79c3e",
+      "title": "Extension of time for receipt of applications to the post of Accounts Officer (Finance) - Advt No. A.26012/1/2023-I (Vol.II) Dated 26.10.2026 Read More",
+      "url": "https://www.isro.gov.in/DOSRecruitment11.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": "Extension of time for receipt of applications to the post of Accounts Officer (Finance) - Advt No. A.26012/1/2023-I (Vol.II) Dated 26.10.2026 Read More"
+    },
+    {
+      "id": "251ddb05b1002658f424",
+      "title": "Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM). Read More",
+      "url": "https://www.isro.gov.in/URSCRecruitment13.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": "Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM). Read More"
+    },
+    {
+      "id": "2e5a86c03fc4f73aba38",
+      "title": "Extension of time for receipt of applications to the post of Group-A and Group-B in DOS Secretariat, Bengaluru, on deputation basis - Advertisement No : A.26011/1/2025-I (Vol.II) dated 09.10.2026 Read More",
+      "url": "https://www.isro.gov.in/DOSRecruitment10.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": "Extension of time for receipt of applications to the post of Group-A and Group-B in DOS Secretariat, Bengaluru, on deputation basis - Advertisement No : A.26011/1/2025-I (Vol.II) dated 09.10.2026 Read More"
+    },
+    {
+      "id": "6638ad895cae42b61a1d",
+      "title": "Extension of time for receipt of applications to the post of Medical Officer 'SD' - HSFC Advt. No.HSFC:02:RMT:2026 dated 09.10.2026 Read More",
+      "url": "https://www.isro.gov.in/HSFCRecruitment2026_2.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": "Extension of time for receipt of applications to the post of Medical Officer 'SD' - HSFC Advt. No.HSFC:02:RMT:2026 dated 09.10.2026 Read More"
+    },
+    {
+      "id": "d75d46432e3a654e73e2",
+      "title": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who a",
+      "url": "https://www.isro.gov.in/IPRCRecruitment4.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and cou"
     },
     {
       "id": "c7f53dcf050c6dfb16ca",
       "title": "Notification regarding extension of Dhai Akhar letter writing competition 2026-27 (opens in a new tab)",
       "url": "https://www.indiapost.gov.in/api/documents/file/103oj5x2hxq90k5cp3juh207i863cva60s5le3k9qj0ab6a08hnf01ff600gzm",
       "organization": "IndiaPost",
-      "status": "unreviewed"
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": ""
+    },
+    {
+      "id": "e49736b0a6d3e27e4aaa",
+      "title": "Applicants' List",
+      "url": "https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/applicants-list/",
+      "organization": "UPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "cb62f0432ec32d8f5588",
+      "title": "Applicants' List",
+      "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/applicants-list/",
+      "organization": "UPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "10b44bbff6553da93b77",
+      "title": "Cut-off Marks",
+      "url": "https://www.upsc.gov.in/recruitment-tests/cut-off-marks/",
+      "organization": "UPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "c43b0dd4de295fd5b949",
+      "title": "Archives arrow_right_alt",
+      "url": "https://www.upsc.gov.in/exam-notification/archives/",
+      "organization": "UPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "750defb7b69bff9d5d43",
+      "title": "Advertisement & Application Form (English) ( 1.68 MB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1792669555_advertisementforadgaondeputationbasis.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "7 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "rs of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Director General (Admin) are enclosed at Annexure-I. "
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "cil. (iv) The other eligibility criteria will be regulated as per ICMR Recruitment Rules & DoPT instructions issued from time to time, as applicable. (v) The Cadre Controlling Authority shall forward the application comp"
+        },
+        "age": {
+          "page": 1,
+          "excerpt": "e for promotion. 3. Age limit: Not exceeding 56 years of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Di"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "or General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters - Reg. ******* Indian Council of Medical Research (ICMR), an autonomous organization under Department "
+        },
+        "selection": {
+          "page": 3,
+          "excerpt": " Recruitment Rules, selection processes and appointment of candidates in accordance with prescribed procedures. 4. Promotion and Cadre Management: Supervision of promotion and assessment cases, DPC proceedings, senior"
+        }
+      },
+      "extraction": "extracted"
+    },
+    {
+      "id": "094e84224a5b7536e70c",
+      "title": "Advertisement & Application Form (Hindi) ( 819.24 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1792755237_recruitmentofassistantdirectorgeneraladmin-hindipdf.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "7 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View",
+      "evidence": {},
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "0f368fbdb46ef02ece61",
+      "title": "Current page 1",
+      "url": "https://keralapsc.gov.in/index.php/notifications?tid=All&page=0",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "096a3bb5413a52de9e8d",
+      "title": "Next page ››",
+      "url": "https://keralapsc.gov.in/index.php/notifications?tid=All&page=1",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "abe079db4286e149f045",
+      "title": "Last page Last »",
+      "url": "https://keralapsc.gov.in/index.php/notifications?tid=All&page=10",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "2ca41b3dc963c6200563",
+      "title": "{{'OnlineNotifications_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "519936d07334ada10f4c",
+      "title": "{{'InterviewOnly_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=IO",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "1b370092b3faa91ca7b5",
+      "title": "{{'ScreeningTestInt_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=SI",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "2804b706c240ad916618",
+      "title": "{{'ExaminationOnly_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EO",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "0cf2394e8bd82b4a5292",
+      "title": "{{'ExaminationAndInterviewOnly_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EI",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "ef37c34b90d3551dd435",
+      "title": "{{'PreExamMainExamInt_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/PublicPages/Recruitment_Details.aspx?ID=EIM",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "a9f87c5eb39a8f07fb2b",
+      "title": "{{'DwldAdminCard_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "1f79f8698e4f7badab01",
+      "title": "{{'DwldInterviewLetterDirect_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/CandidatePages/IntLtr/Interview_DetailsShowByAdvertisement_New.aspx",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "656a90c800a1ade77167",
+      "title": "Please click here to read the Frequently Asked Question about Recruitment portal.",
+      "url": "https://recruitment.rajasthan.gov.in/frequentlyaskedquestions",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "16a4495b9af2e478e9d9",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=ogNyB0Eus7l3Y4lvBCIFrw%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "d0c7983fe063cf27937d",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=JJL9G29GUtsjxupy3bgnnQ%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "584e8928d61cb533db0e",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=VdZmi65lDdEtn%2BvYKVNGkw%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "68676e520777d5364847",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=iL088UmNk8t9Jbsvh9cy8w%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "5eaa15ee3fff82dde017",
+      "title": "Vacancies Vacancies",
+      "url": "https://www.indiapost.gov.in/vacancies",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "b4d5ce3e5595ee351027",
+      "title": "Gazette Notifications Gazette Notifications",
+      "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "51e99996ef2ff18d5db5",
+      "title": "Recruitment Rules Recruitment Rules",
+      "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
     }
   ]
 }
