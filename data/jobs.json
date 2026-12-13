@@ -665,16 +665,17 @@
       "state": "All India",
       "category": "Research",
       "qualification": [
+        "Professional",
         "See notification"
       ],
       "start": null,
       "exam": null,
-      "notice": null,
+      "notice": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
       "source": "https://www.icmr.gov.in/employment-opportunities",
       "verified": "2026-12-13",
-      "age": "See official advertisement.",
-      "fee": "See official advertisement.",
-      "eligibility": "Exact qualifications and experience have not yet been reviewed; refer to the official advertisement.",
+      "age": "Upper age limit 40 years; official relaxation rules apply.",
+      "fee": "₹1,500; SC/ST/Women/PwBD/EWS candidates exempt, as specified in the notice.",
+      "eligibility": "Medical post: MBBS or equivalent recognised by MCI/NMC and four years of essential experience. Non-medical posts have separate requirements; read the official PDF.",
       "selection": "As specified in the official advertisement.",
       "steps": [
         "Open the ICMR employment opportunities page.",
@@ -686,10 +687,10 @@
       "tentative": false,
       "id": "icmr-champ-scientist-c-2026",
       "title": "Scientist-C — ICMR CHAMP, Keylong",
-      "end": "2027-01-04T23:59:59+05:30",
+      "end": "2027-01-04T17:30:00+05:30",
       "confirmedOpen": true,
       "description": "Three permanent posts: one medical and two non-medical. Official employment page marks this open. Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell.",
-      "pay": "Three posts; pay details in advertisement."
+      "pay": "Three posts; pay level 11, ₹67,700–2,08,700."
     },
     {
       "organization": "Indian Council of Medical Research",
