@@ -28,8 +28,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -s tests
-      - run: python scripts/discover.py
-      - run: python scripts/extract_notices.py
+      - run: python -m scripts.current_discovery
       - uses: actions/upload-artifact@v4
         with:
           name: recruitment-review-queue
