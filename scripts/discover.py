@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from datetime import datetime, timezone
 ROOT=Path(__file__).resolve().parents[1]
-TARGETS={'UPSC':'https://www.upsc.gov.in/exam-notification/','TNPSC':'https://www.tnpsc.gov.in/English/Notification1.aspx','ICMR':'https://www.icmr.gov.in/employment-opportunities'}
+TARGETS={"UPSC":"https://www.upsc.gov.in/exam-notification/","TNPSC":"https://www.tnpsc.gov.in/English/Notification1.aspx","ICMR":"https://www.icmr.gov.in/employment-opportunities","SSC":"https://ssc.gov.in/","KeralaPSC":"https://www.keralapsc.gov.in/notifications","UKSSSC":"https://sssc.uk.gov.in/recruitment-notification/","BPSC":"https://bpsc.bihar.gov.in/","KarnatakaPSC":"https://kpsc.karnataka.gov.in/","MaharashtraPSC":"https://mpsc.gov.in/","UPPSC":"https://uppsc.up.nic.in/","RPSC":"https://rpsc.rajasthan.gov.in/","ISRO":"https://www.isro.gov.in/Careers.html","DRDO":"https://www.drdo.gov.in/","IBPS":"https://www.ibps.in/","IndiaPost":"https://www.indiapost.gov.in/"}
 class Links(HTMLParser):
  def __init__(self): super().__init__(); self.current=None; self.links=[]
  def handle_starttag(self,tag,attrs):
