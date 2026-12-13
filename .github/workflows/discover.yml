@@ -25,6 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -43,7 +44,21 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/discovered.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Update unreviewed recruitment discovery feed"
-          git push origin HEAD:main
+          cp data/discovered.json "$RUNNER_TEMP/discovered-new.json"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            # A newer completed scan must never be overwritten.
+            if python -c 'import json,sys; from datetime import datetime; a=json.load(open(sys.argv[1])).get("checked"); b=json.load(open(sys.argv[2])).get("checked"); sys.exit(0 if a and b and datetime.fromisoformat(a)>=datetime.fromisoformat(b) else 1)' data/discovered.json "$RUNNER_TEMP/discovered-new.json"; then
+              echo "Remote already has an equal or newer scan."
+              exit 0
+            fi
+            cp "$RUNNER_TEMP/discovered-new.json" data/discovered.json
+            git add data/discovered.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Update unreviewed recruitment discovery feed"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep "$((attempt * 3))"
+          done
+          echo "::error::Unable to publish after five safe retries; artifact remains available."
+          exit 1
