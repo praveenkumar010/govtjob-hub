@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://praveenkumar010.github.io/govtjob-hub/sitemap.xml
