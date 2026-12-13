@@ -143,6 +143,10 @@ def main():
     rows=list({r["url"]:r for s in scans for r in s["candidates"]}.values())
     rows.sort(key=lambda r:{"current-year reference":0,"amendment":1,"date unknown":2}[r["freshness"]])
     with ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(extract,choose_pdfs(rows)))
+    from scripts.source_signal import source_signal
+    for row in rows:
+        match=source_signal(row,now.date())
+        if match:row["sourceSignal"]=match
     snapshot={"checked":now.isoformat(),"noticeCount":len(rows),"sources":[{k:v for k,v in s.items() if k!="candidates"} for s in scans],"notices":rows[:300]}
     (ROOT/"data/review-queue.json").write_text(json.dumps({"checked":now.isoformat(),"sources":scans},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (ROOT/"data/discovered.json").write_text(json.dumps(snapshot,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
