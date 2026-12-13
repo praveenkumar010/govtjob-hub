@@ -145,6 +145,174 @@
       "url": "https://rpsc.rajasthan.gov.in/",
       "state": "Rajasthan",
       "scope": "State"
+    },
+    {
+      "name": "Andhra Pradesh PSC",
+      "url": "https://psc.ap.gov.in/",
+      "state": "Andhra Pradesh",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Arunachal Pradesh PSC",
+      "url": "https://appsc.gov.in/",
+      "state": "Arunachal Pradesh",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Assam PSC",
+      "url": "https://apsc.nic.in/",
+      "state": "Assam",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Chhattisgarh PSC",
+      "url": "https://psc.cg.gov.in/",
+      "state": "Chhattisgarh",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Goa PSC",
+      "url": "https://gpsc.goa.gov.in/",
+      "state": "Goa",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Gujarat PSC",
+      "url": "https://gpsc.gujarat.gov.in/",
+      "state": "Gujarat",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Haryana PSC",
+      "url": "https://hpsc.gov.in/",
+      "state": "Haryana",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Himachal Pradesh PSC",
+      "url": "https://www.hppsc.hp.gov.in/",
+      "state": "Himachal Pradesh",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Jharkhand PSC",
+      "url": "https://www.jpsc.gov.in/",
+      "state": "Jharkhand",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Madhya Pradesh PSC",
+      "url": "https://mppsc.mp.gov.in/",
+      "state": "Madhya Pradesh",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Manipur PSC",
+      "url": "https://mpscmanipur.gov.in/",
+      "state": "Manipur",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Meghalaya PSC",
+      "url": "https://mpsc.nic.in/",
+      "state": "Meghalaya",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Mizoram PSC",
+      "url": "https://mpsc.mizoram.gov.in/",
+      "state": "Mizoram",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Nagaland PSC",
+      "url": "https://npsc.nagaland.gov.in/",
+      "state": "Nagaland",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Odisha PSC",
+      "url": "https://www.opsc.gov.in/",
+      "state": "Odisha",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Punjab PSC",
+      "url": "https://ppsc.gov.in/",
+      "state": "Punjab",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Sikkim PSC",
+      "url": "https://spsc.sikkim.gov.in/",
+      "state": "Sikkim",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Telangana PSC",
+      "url": "https://www.tspsc.gov.in/",
+      "state": "Telangana",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Tripura PSC",
+      "url": "https://tpsc.tripura.gov.in/",
+      "state": "Tripura",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Uttarakhand PSC",
+      "url": "https://psc.uk.gov.in/",
+      "state": "Uttarakhand",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "West Bengal PSC",
+      "url": "https://psc.wb.gov.in/",
+      "state": "West Bengal",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Jammu and Kashmir PSC",
+      "url": "https://jkpsc.nic.in/",
+      "state": "Jammu and Kashmir",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Delhi DSSSB",
+      "url": "https://dsssb.delhi.gov.in/",
+      "state": "Delhi",
+      "scope": "State",
+      "directoryOnly": true
+    },
+    {
+      "name": "Uttarakhand SSSC",
+      "url": "https://sssc.uk.gov.in/recruitment-notification/",
+      "state": "Uttarakhand",
+      "scope": "State",
+      "directoryOnly": true
     }
   ]
 }
