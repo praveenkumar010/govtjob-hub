@@ -1,0 +1,150 @@
+{
+  "states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Punjab",
+    "Rajasthan",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal",
+    "Andaman and Nicobar Islands",
+    "Chandigarh",
+    "Dadra and Nagar Haveli and Daman and Diu",
+    "Delhi",
+    "Jammu and Kashmir",
+    "Ladakh",
+    "Lakshadweep",
+    "Puducherry"
+  ],
+  "sources": [
+    {
+      "name": "UPSC",
+      "url": "https://www.upsc.gov.in/exam-notification/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "SSC",
+      "url": "https://ssc.gov.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "Railway Recruitment Boards",
+      "url": "https://indianrailways.gov.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "National Career Service",
+      "url": "https://www.ncs.gov.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "Employment News",
+      "url": "https://employmentnews.gov.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "IBPS",
+      "url": "https://www.ibps.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "ICMR",
+      "url": "https://www.icmr.gov.in/employment-opportunities",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "ISRO",
+      "url": "https://www.isro.gov.in/Careers.html",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "DRDO",
+      "url": "https://www.drdo.gov.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "India Post",
+      "url": "https://www.indiapost.gov.in/",
+      "state": "All India",
+      "scope": "Central"
+    },
+    {
+      "name": "UPSC state PSC directory",
+      "url": "https://cms.upsc.gov.in/state-public-service-commissions/",
+      "state": "All India",
+      "scope": "State"
+    },
+    {
+      "name": "Karnataka PSC",
+      "url": "https://kpsc.karnataka.gov.in/",
+      "state": "Karnataka",
+      "scope": "State"
+    },
+    {
+      "name": "Tamil Nadu PSC",
+      "url": "https://www.tnpsc.gov.in/English/Notification1.aspx",
+      "state": "Tamil Nadu",
+      "scope": "State"
+    },
+    {
+      "name": "Kerala PSC",
+      "url": "https://www.keralapsc.gov.in/",
+      "state": "Kerala",
+      "scope": "State"
+    },
+    {
+      "name": "Maharashtra PSC",
+      "url": "https://mpsc.gov.in/",
+      "state": "Maharashtra",
+      "scope": "State"
+    },
+    {
+      "name": "Uttar Pradesh PSC",
+      "url": "https://uppsc.up.nic.in/",
+      "state": "Uttar Pradesh",
+      "scope": "State"
+    },
+    {
+      "name": "Bihar PSC",
+      "url": "https://bpsc.bihar.gov.in/",
+      "state": "Bihar",
+      "scope": "State"
+    },
+    {
+      "name": "Rajasthan PSC",
+      "url": "https://rpsc.rajasthan.gov.in/",
+      "state": "Rajasthan",
+      "scope": "State"
+    }
+  ]
+}

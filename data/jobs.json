@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "verified": "2026-12-13",
+  "jobs": [
+    {
+      "organization": "UPSC",
+      "scope": "Central",
+      "state": "All India",
+      "category": "Defence",
+      "verified": "2026-12-13",
+      "tentative": false,
+      "start": "2026-12-02T00:00:00+05:30",
+      "end": "2026-12-22T18:00:00+05:30",
+      "exam": "2027-04-11",
+      "apply": "https://upsconline.nic.in/",
+      "steps": [
+        "Read the official notification and check conditions for your chosen entry.",
+        "Create or sign in to your account and complete universal registration.",
+        "Complete the exam-specific application, upload documents and pay any applicable fee.",
+        "Retain the confirmation."
+      ],
+      "id": "upsc-nda-2027-1",
+      "title": "NDA & Naval Academy Examination (I), 2027",
+      "qualification": [
+        "12th"
+      ],
+      "source": "https://www.upsc.gov.in/active-examinations/national-defence-academy-and-naval-academy-examination-i-2027/",
+      "description": "Officer training entrance examination for the Army, Navy and Air Force.",
+      "eligibility": "12th pass or appearing. Navy and Air Force entries require Physics, Chemistry and Mathematics.",
+      "age": "Date-of-birth, unmarried status and medical conditions are specified in the notice.",
+      "fee": "₹100; specified exemptions apply.",
+      "selection": "Written exam, SSB assessment and medical fitness."
+    },
+    {
+      "organization": "UPSC",
+      "scope": "Central",
+      "state": "All India",
+      "category": "Defence",
+      "verified": "2026-12-13",
+      "tentative": false,
+      "start": "2026-12-02T00:00:00+05:30",
+      "end": "2026-12-22T18:00:00+05:30",
+      "exam": "2027-04-11",
+      "apply": "https://upsconline.nic.in/",
+      "steps": [
+        "Read the official notification and check conditions for your chosen entry.",
+        "Create or sign in to your account and complete universal registration.",
+        "Complete the exam-specific application, upload documents and pay any applicable fee.",
+        "Retain the confirmation."
+      ],
+      "id": "upsc-cds-2027-1",
+      "title": "Combined Defence Services Examination (I), 2027",
+      "qualification": [
+        "Graduate",
+        "Engineering"
+      ],
+      "source": "https://www.upsc.gov.in/active-examinations/combined-defence-services-examination-i-2027/",
+      "description": "Officer-entry examination for military academies.",
+      "eligibility": "Degree requirements depend on the academy; naval entry requires an engineering degree.",
+      "age": "Academy-specific age, marital and medical conditions; see notice.",
+      "fee": "See notice for fees and exemptions.",
+      "selection": "Written exam, SSB and medical assessment."
+    },
+    {
+      "id": "tnpsc-cts-14-2026",
+      "title": "Combined Technical Services — Non-Interview Posts II",
+      "organization": "TNPSC",
+      "scope": "State",
+      "state": "Tamil Nadu",
+      "category": "Technical",
+      "qualification": [
+        "Graduate",
+        "Engineering",
+        "Postgraduate",
+        "Professional"
+      ],
+      "start": "2026-12-08T00:00:00+05:30",
+      "end": "2027-01-06T23:59:00+05:30",
+      "exam": null,
+      "source": "https://tnpsc.gov.in/web/examdashboard/index.aspx?notid=bc161223-6373-4e3d-96d7-ef9a5aa3d25a",
+      "apply": "https://apply.tnpscexams.in/",
+      "notice": "https://www.tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+      "description": "Direct recruitment to technical posts across Tamil Nadu departments. Notification 14/2026.",
+      "eligibility": "Post-specific degrees in listed disciplines such as civil, electrical, mechanical engineering, chemistry or geology. Check exact post codes.",
+      "age": "Post and category specific; consult notice.",
+      "fee": "See notice for fees and exemptions.",
+      "selection": "Written examination, certificate verification and counselling as applicable.",
+      "steps": [
+        "Complete TNPSC one-time registration.",
+        "Select notification 14/2026 and relevant post.",
+        "Submit online and save confirmation.",
+        "Correction window: 10–12 January 2027."
+      ],
+      "verified": "2026-12-13",
+      "tentative": false
+    },
+    {
+      "organization": "UPSC",
+      "scope": "Central",
+      "state": "All India",
+      "category": "Civil services",
+      "verified": "2026-12-13",
+      "tentative": true,
+      "start": "2027-01-13T00:00:00+05:30",
+      "end": null,
+      "exam": "2027-05-23",
+      "apply": null,
+      "steps": [
+        "Check the official calendar.",
+        "Return when the detailed notification is released."
+      ],
+      "source": "https://cms.upsc.gov.in/examination-calendar/",
+      "notice": null,
+      "description": "Listed in the UPSC examination calendar. The notification date is tentative.",
+      "age": "Await notification.",
+      "fee": "Await notification.",
+      "selection": "Await notification.",
+      "id": "upsc-cse-2027",
+      "title": "Civil Services Preliminary Examination, 2027",
+      "qualification": [
+        "Graduate"
+      ],
+      "eligibility": "A degree is generally required; 2027 eligibility will be confirmed by notification."
+    },
+    {
+      "organization": "UPSC",
+      "scope": "Central",
+      "state": "All India",
+      "category": "Civil services",
+      "verified": "2026-12-13",
+      "tentative": true,
+      "start": "2027-01-13T00:00:00+05:30",
+      "end": null,
+      "exam": "2027-05-23",
+      "apply": null,
+      "steps": [
+        "Check the official calendar.",
+        "Return when the detailed notification is released."
+      ],
+      "source": "https://cms.upsc.gov.in/examination-calendar/",
+      "notice": null,
+      "description": "Listed in the UPSC examination calendar. The notification date is tentative.",
+      "age": "Await notification.",
+      "fee": "Await notification.",
+      "selection": "Await notification.",
+      "id": "upsc-ifs-2027",
+      "title": "Indian Forest Service Preliminary Examination, 2027",
+      "qualification": [
+        "Graduate",
+        "Engineering"
+      ],
+      "eligibility": "Specified science, agriculture, forestry or engineering qualifications generally apply; await notice."
+    },
+    {
+      "organization": "UPSC",
+      "scope": "Central",
+      "state": "All India",
+      "category": "Civil services",
+      "verified": "2026-12-13",
+      "tentative": true,
+      "start": "2026-12-16T00:00:00+05:30",
+      "end": null,
+      "exam": "2027-02-27",
+      "apply": null,
+      "steps": [
+        "Check the official calendar.",
+        "Return when the detailed notification is released."
+      ],
+      "source": "https://cms.upsc.gov.in/examination-calendar/",
+      "notice": null,
+      "description": "Listed in the UPSC examination calendar. The notification date is tentative.",
+      "age": "Await notification.",
+      "fee": "Await notification.",
+      "selection": "Await notification.",
+      "id": "upsc-cbi-dsp-ldce",
+      "title": "CBI DSP Limited Departmental Competitive Examination",
+      "qualification": [
+        "Departmental"
+      ],
+      "eligibility": "Restricted departmental examination, not general public recruitment. Exact service requirements pending."
+    }
+  ]
+}
