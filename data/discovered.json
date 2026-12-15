@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-14T17:16:33.459284+00:00",
-  "noticeCount": 192,
+  "checked": "2026-12-15T21:35:07.530069+00:00",
+  "noticeCount": 186,
   "sources": [
     {
       "name": "UPSC",
@@ -20,7 +20,7 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities",
       "status": "review required",
-      "count": 16,
+      "count": 12,
       "errors": []
     },
     {
@@ -132,8 +132,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -202,8 +202,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
       ]
     },
     {
@@ -376,7 +376,7 @@
       "name": "Ladakh Administration",
       "url": "https://ladakh.gov.in/",
       "status": "review required",
-      "count": 10,
+      "count": 8,
       "errors": []
     },
     {
@@ -520,14 +520,58 @@
       "extraction": "no evidence found"
     },
     {
+      "id": "9c57664d5e3c9e6ed966",
+      "title": "Advertisement (English) ( 3.21 MB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797325383_document435.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Dec. 31, 2026 Advertisement (English) ( 3.21 MB) View Download",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "cb1b6a1741c1d66d975e",
       "title": "Advertisement (English) ( 537.80 KB) View",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
-      "extraction": "unavailable: TimeoutError"
+      "context": "2 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "1 | P a g e LAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM) For Website INDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI No.ICMR/Rectt/CHAMP/01/2026-RPCell RECRUITMENT NOTICE FOR SCIENTIF"
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "ts No. of Vacancies Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) 01 MBBS or equivalent degree recognised by MCI/NMC 4 Years DQ"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "o. Name of the Post Pay Level 1 Scientist-C Level-11 (Rs. 67700-208700) Name of Posts No. of Vacancies Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C ("
+        },
+        "age": {
+          "page": 3,
+          "excerpt": "3 | P a g e 2. Age limit: S.No. Name of the Post Age Limit * 1 Scientist-C 40 years *Note: In addition to the existing Government of India instructions on age relaxation, the prescribed age limit may be r"
+        },
+        "fee": {
+          "page": 3,
+          "excerpt": " Authority. 4. Fee: Application Fee (non-refundable) of Rs.1500/ - (Rupees one thousand five hundred only) is required. SC/ST/Women/PwBD/EWS candidates are exempted from application fee. Application Fee is to be pai"
+        },
+        "selection": {
+          "page": 5,
+          "excerpt": "ubsequent stages of selection process. i. The photograph on the Application form should be unattested. ii. Candidate should not wear cap, goggles etc. Spectacles are allowed. 01/Keylong/2026 I/47810/2026"
+        }
+      },
+      "deadlineHint": "2027-01-04",
+      "extraction": "extracted",
+      "sourceSignal": {
+        "status": "source-marked-open",
+        "deadline": "2027-01-04",
+        "basis": "Official board marked Open; PDF and board dates agree. Detailed eligibility and amendments are not fully reviewed."
+      }
     },
     {
       "id": "72f73f82bd731ab879c3",
@@ -536,7 +580,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
+      "context": "2 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -548,7 +592,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Advertisement (Advt. No. Central Procurement Cell/Staff/YP/2025-26) for the project position of Young Professional-l (Admin) & II (F&A) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 17, 2026 Advertisement & Application Form (English) ( 661.48 KB) View Download Advertisement",
+      "context": "3 Advertisement (Advt. No. Central Procurement Cell/Staff/YP/2025-26) for the project position of Young Professional-l (Admin) & II (F&A) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 17, 2026 Advertisement & Application Form (English) ( 661.48 KB) View Download Advertisement",
       "evidence": {
         "eligibility": {
           "page": 1,
@@ -577,7 +621,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Advertisement (Advt. No. Central Procurement Cell/Staff/YP/2025-26) for the project position of Young Professional-l (Admin) & II (F&A) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 17, 2026 Advertisement & Application Form (English) ( 661.48 KB) View Download Advertisement",
+      "context": "3 Advertisement (Advt. No. Central Procurement Cell/Staff/YP/2025-26) for the project position of Young Professional-l (Admin) & II (F&A) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 17, 2026 Advertisement & Application Form (English) ( 661.48 KB) View Download Advertisement",
       "evidence": {
         "deadline": {
           "page": 4,
@@ -596,78 +640,13 @@
       "extraction": "extracted"
     },
     {
-      "id": "9aecc3f6c074bab4e2bb",
-      "title": "Advertisement (English) ( 175.18 KB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796037651_advertisement_consultantmipppunit_30nov2026emailupdate_v3.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "3 Advertisement for Consultants Positions under \"Medical Innovation Public Private Partnership (MI-PPP) Unit at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 14, 2026 Advertisement (English) ( 175.18 KB) View Download Advertisement (Hindi) ( 662.52 KB) View Download Application ",
-      "evidence": {
-        "eligibility": {
-          "page": 1,
-          "excerpt": "n- Medical) Two (2) Essential Qualifications/ Experience: Senior Consultant Professionals having proven competency and success in their area of specialization, with at least 10 years of post-qualification experience and shou"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "were in the regular Pay Level 10 and above, having at least 10 years of relevant experience in the required specialization. No. of positions: 2 Desirable Skills / Experience: 1. Experience in MedTech/Biomedica"
-        },
-        "age": {
-          "page": 2,
-          "excerpt": "xecutive documents. Age Limit : 35 to 70 Years Note: 1. PhD will be considered as 4 years’ experience (irrespective of the duration taken to complete the degree). 2. MD/MS or equivalent to be considered as 3 y"
-        },
-        "deadline": {
-          "page": 4,
-          "excerpt": "out waiting for the last date for submission of applications. ICMR will not be responsible if candidate fails to submit their application within time for any reason. Applications received within the stipulated"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
-      "id": "ebca44718057d6a19aef",
-      "title": "Advertisement (Hindi) ( 662.52 KB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796295685_advertisementforconsultantsmi-ppp-hindiversionpdf1.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "3 Advertisement for Consultants Positions under \"Medical Innovation Public Private Partnership (MI-PPP) Unit at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 14, 2026 Advertisement (English) ( 175.18 KB) View Download Advertisement (Hindi) ( 662.52 KB) View Download Application "
-    },
-    {
-      "id": "839c53471bc3247c07e7",
-      "title": "Application Form (English) ( 33.78 KB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796023756_1795148359_applicationform_english.docx",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "3 Advertisement for Consultants Positions under \"Medical Innovation Public Private Partnership (MI-PPP) Unit at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 14, 2026 Advertisement (English) ( 175.18 KB) View Download Advertisement (Hindi) ( 662.52 KB) View Download Application "
-    },
-    {
-      "id": "ba875cb0d10c4dff457a",
-      "title": "Advertisement (English & Hindi) ( 614.10 KB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795759431_notificationhindienglishforwebsitenov.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "4 Applications (Advt. No.: ICMR-CCP/Sr.Resident/2026-2027/933) are invited for one post ofSenior Resident (Pathology) at the ICMR-Center for Cancer Pathology (formerly ICMR-National Institute of Pathology), Safdarjang Hospital Campus, New Delhi ICMR-CCP, New Delhi Open Temporary Posts Dec. 15, 2026 "
-    },
-    {
-      "id": "5dc07518913014accfaa",
-      "title": "Application Form (English & Hindi) ( 1003.89 KB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795759431_applicationforminhindiandenglish.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "4 Applications (Advt. No.: ICMR-CCP/Sr.Resident/2026-2027/933) are invited for one post ofSenior Resident (Pathology) at the ICMR-Center for Cancer Pathology (formerly ICMR-National Institute of Pathology), Safdarjang Hospital Campus, New Delhi ICMR-CCP, New Delhi Open Temporary Posts Dec. 15, 2026 "
-    },
-    {
       "id": "31475b55c8a8ff886acc",
       "title": "Advertisement (English) ( 630.77 KB) View",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795775013_advfor18thdecember2026.pdf",
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
+      "context": "4 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
     },
     {
       "id": "6a66325ec63719260623",
@@ -676,7 +655,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
+      "context": "4 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
     },
     {
       "id": "a582702a2fa8f20b8767",
@@ -685,7 +664,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
+      "context": "4 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
     },
     {
       "id": "0deece27be5c825e15e9",
@@ -694,7 +673,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
+      "context": "5 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
     },
     {
       "id": "9fe1ac35efc4a02350f8",
@@ -703,7 +682,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
+      "context": "5 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
     },
     {
       "id": "85b4e1bd8554d46f0539",
@@ -869,12 +848,21 @@
     },
     {
       "id": "e93212c3d7119b8dd3e2",
-      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2026, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
       "organization": "UPPSC",
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": ""
+    },
+    {
+      "id": "3392ce2454f9d47a3e33",
+      "title": "Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More",
+      "url": "https://www.isro.gov.in/NESACRecruitment25.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More"
     },
     {
       "id": "027e6b845c47a84bfdef",
@@ -965,15 +953,6 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "Advt No. DS_IX-14011/1/2024-Section_9-DOS dated 21.08.2026 - Inviting applications for the post of Chairman-cum-Managing Director in NSIL on Deputation/Contract Basis Read More"
-    },
-    {
-      "id": "f4121771caa69a3953d6",
-      "title": "Advt No. LPSC/02/2026 dated 15.08.2026 Recruitment to the post of Technical Assistant, Technician 'B', Draughtsman 'B' and Fireman 'A' in LPSC. Read More",
-      "url": "https://www.isro.gov.in/LPSCRecruitment13.html",
-      "organization": "ISRO",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Advt No. LPSC/02/2026 dated 15.08.2026 Recruitment to the post of Technical Assistant, Technician 'B', Draughtsman 'B' and Fireman 'A' in LPSC. Read More"
     },
     {
       "id": "0643b4ca5330d78948c8",
@@ -1584,6 +1563,30 @@
       "extraction": "no evidence found"
     },
     {
+      "id": "f3e3d93baf9bcbdbd3dc",
+      "title": "Memorandum:-Offer of Appointment against the post of Medical Officers (Group”B” Gazetted), in Health and Medical Education Department of the Administration of UT of Ladakh. 15/12/2026 Accessible Version : View (4 MB)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261215818692047.pdf",
+      "organization": "Ladakh Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Memorandum:-Offer of Appointment against the post of Medical Officers (Group”B” Gazetted), in Health and Medical Education Department of the Administration of UT of Ladakh. 15/12/2026 Accessible Version : View (4 MB)",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "f9257771ce7b974d6ef7",
+      "title": "S.O 316: Amendment Ladakh Secretariat (Subordinate) Service Recruitment Rules, 2022. 15/12/2026 Accessible Version : View (2 MB)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/2026121513252030.pdf",
+      "organization": "Ladakh Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "S.O 316: Amendment Ladakh Secretariat (Subordinate) Service Recruitment Rules, 2022. 15/12/2026 Accessible Version : View (2 MB)",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "0d39ec6e4ba1f7227562",
       "title": "PUBLIC NOTICE No. 57:- Select list of candidates for Graduate & above level posts advertised vide Advertisement Notice No. 01 of 2025. 11/12/2026 Accessible Version : View (593 KB)",
       "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261211510006425.pdf",
@@ -1599,73 +1602,6 @@
       },
       "deadlineHint": null,
       "extraction": "extracted"
-    },
-    {
-      "id": "e6a978317228fb7728e6",
-      "title": "MEMORANDUM:- Offer of Appointment to the post of Junior Assistant (Group “C” Non- Gazetted), in School Education Department. 10/12/2026 Accessible Version : View (4 MB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261211828695037.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "MEMORANDUM:- Offer of Appointment to the post of Junior Assistant (Group “C” Non- Gazetted), in School Education Department. 10/12/2026 Accessible Version : View (4 MB)",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "366f907ffddb651eee0b",
-      "title": "Memorandum:-Offer of Appointment to the post of ‘Junior Assistant’ (Group C, Non-Gazetted), in Excise & State Taxes Department of the Administration of Union territory of Ladakh. 10/12/2026 Accessible Version : View (4 MB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261210832489820.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Memorandum:-Offer of Appointment to the post of ‘Junior Assistant’ (Group C, Non-Gazetted), in Excise & State Taxes Department of the Administration of Union territory of Ladakh. 10/12/2026 Accessible Version : View (4 MB)",
-      "evidence": {
-        "pay": {
-          "page": 1,
-          "excerpt": "it/Reserve List, in pay Level 4 of pay matrix ({ 25,500-81,100). Reference: Select List issued by the Ladakh Subordinate Services Staff Selection Board (LSSSSB) Operation of Wait/Reserve lists under F.No.: M-1"
-        },
-        "eligibility": {
-          "page": 3,
-          "excerpt": "nts supporting your educational qualifications, date of birth, category/caste ce(ificates, etc., for vsrification and other administrative procedures. 15. If you have been selected for multiple posts based on merit in the Sele"
-        },
-        "deadline": {
-          "page": 5,
-          "excerpt": "st on or before the last date indicated therein and abide by all conditions of service. I further undertake that I shall not accept any other offer of appointment / appointment order /other assigrment (in the "
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
-      "id": "a9d9203b078e2e2fda2a",
-      "title": "MEMORANDUM:-Offer of Appointment to the post of ‘Sub-Inspector’ (Group C, Non-Gazetted), in Excise & State Taxes Department of the Administration of Union territory of Ladakh. 10/12/2026 Accessible Version : View (4 MB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/202612101314966858.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "MEMORANDUM:-Offer of Appointment to the post of ‘Sub-Inspector’ (Group C, Non-Gazetted), in Excise & State Taxes Department of the Administration of Union territory of Ladakh. 10/12/2026 Accessible Version : View (4 MB)",
-      "evidence": {
-        "eligibility": {
-          "page": 3,
-          "excerpt": "nts supporting your educational qualifications, date of birth, category/caste certificates, etc., foi verification and other administrative procedures. 15) If you have been selected for multiple posts based on merit in the sel"
-        },
-        "deadline": {
-          "page": 6,
-          "excerpt": "st on or before the last date indicated therein, andabide by all conditions of service. I further undertake that I shall not accept any other offer of appointment / appointment order / other assignment (in the"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
-      "id": "55d05e35849b22b35b08",
-      "title": "NOTIFICATION:-S.O.313.Amendment (Ladakh Civil Services Decentralization and Recruitment Regulation, 2025. 10/12/2026 Accessible Version : View (706 KB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/202612101200523345.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "NOTIFICATION:-S.O.313.Amendment (Ladakh Civil Services Decentralization and Recruitment Regulation, 2025. 10/12/2026 Accessible Version : View (706 KB)"
     },
     {
       "id": "e222507aba91b3aed4ff",
@@ -1812,7 +1748,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "7 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
+      "context": "6 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
     },
     {
       "id": "094e84224a5b7536e70c",
@@ -1821,7 +1757,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "7 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
+      "context": "6 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
     },
     {
       "id": "0f368fbdb46ef02ece61",
@@ -2259,7 +2195,19 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": ""
+      "context": "",
+      "evidence": {
+        "age": {
+          "page": 1,
+          "excerpt": " Eligibility 2. The maximum age limit for engagement shall be 65 years. 4 Experience The applicant shall possess adequate knowledge and experience in Establishment, Accounts and Legal related matters. Should be "
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "electaon procedure, remuneration and other terms and conditions of engagement shall be governed by the provisions of O.M. No.46324|FD/F312O26 dated 27.O8.2O26 of the Finance Department, Puducherry. The selected C"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "654f08be4a0dcb67699c",
