@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-15T21:35:07.530069+00:00",
-  "noticeCount": 186,
+  "checked": "2026-12-16T13:25:36.514850+00:00",
+  "noticeCount": 185,
   "sources": [
     {
       "name": "UPSC",
@@ -132,8 +132,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
       ]
     },
     {
@@ -202,8 +202,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -376,7 +376,7 @@
       "name": "Ladakh Administration",
       "url": "https://ladakh.gov.in/",
       "status": "review required",
-      "count": 8,
+      "count": 7,
       "errors": []
     },
     {
@@ -646,7 +646,31 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D"
+      "context": "4 Advertisement (Advt. No. P&I/Misc.Matters/2023) for the project position of Young Professional- II in Policy and Communication at ICMR-Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Dec. 18, 2026 Advertisement (English) ( 630.77 KB) View Download Advertisement (Hindi) ( 292.55 KB) View D",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": " meet the essential eligibility criteria. Only those who fulfilling the required eligibility criteria – pertaining to qualific ations, age, experience, etc. and after verification of original documents by ICMR will be el"
+        },
+        "age": {
+          "page": 1,
+          "excerpt": "olidated Emoluments Age limit 1 Content Development & Dissemination Young Professional-II (Technical/Scientific) (General) 02 Rs. 42,000/- Max. 35 years Candidates are invited t o attend a walk -in interview o"
+        },
+        "selection": {
+          "page": 2,
+          "excerpt": "ll be debarred from selection process xiii. The DG, ICMR reserves the right to prepare/frame a panel of waitlist candidates which shall be valid for one year. xiv. Candidates already in regular service under any Centr"
+        },
+        "deadline": {
+          "page": 3,
+          "excerpt": "rs of age as on the last date of the advertisement. Remuneration Rs. 42,000/- per month; No House Rent Allowance (HRA) will be paid Essential qualification Post-Graduate qualification in J ournalism & Mass Com"
+        },
+        "pay": {
+          "page": 3,
+          "excerpt": " the advertisement. Remuneration Rs. 42,000/- per month; No House Rent Allowance (HRA) will be paid Essential qualification Post-Graduate qualification in J ournalism & Mass Communication/Corporate Communication "
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "6a66325ec63719260623",
@@ -1563,6 +1587,18 @@
       "extraction": "no evidence found"
     },
     {
+      "id": "e24708f198cfb68107b0",
+      "title": "Order No.806-F of 2026:-Regularization of In-charge Government Cashiers, Group ‘C’ ( Non-Gazetted), in pay Level-4 of the pay Matrix, in the finance Departmnet, Administration of UT of Ladakh. 16/12/2026 Accessible Version : View (948 KB)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/202612162120192532.pdf",
+      "organization": "Ladakh Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Order No.806-F of 2026:-Regularization of In-charge Government Cashiers, Group ‘C’ ( Non-Gazetted), in pay Level-4 of the pay Matrix, in the finance Departmnet, Administration of UT of Ladakh. 16/12/2026 Accessible Version : View (948 KB)",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "f3e3d93baf9bcbdbd3dc",
       "title": "Memorandum:-Offer of Appointment against the post of Medical Officers (Group”B” Gazetted), in Health and Medical Education Department of the Administration of UT of Ladakh. 15/12/2026 Accessible Version : View (4 MB)",
       "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261215818692047.pdf",
@@ -1573,35 +1609,6 @@
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
-    },
-    {
-      "id": "f9257771ce7b974d6ef7",
-      "title": "S.O 316: Amendment Ladakh Secretariat (Subordinate) Service Recruitment Rules, 2022. 15/12/2026 Accessible Version : View (2 MB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/2026121513252030.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "S.O 316: Amendment Ladakh Secretariat (Subordinate) Service Recruitment Rules, 2022. 15/12/2026 Accessible Version : View (2 MB)",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "0d39ec6e4ba1f7227562",
-      "title": "PUBLIC NOTICE No. 57:- Select list of candidates for Graduate & above level posts advertised vide Advertisement Notice No. 01 of 2025. 11/12/2026 Accessible Version : View (593 KB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261211510006425.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "PUBLIC NOTICE No. 57:- Select list of candidates for Graduate & above level posts advertised vide Advertisement Notice No. 01 of 2025. 11/12/2026 Accessible Version : View (593 KB)",
-      "evidence": {
-        "eligibility": {
-          "page": 1,
-          "excerpt": "lfil the prescribed eligibility criteria or has furnished incorrecU false information, his/her candidature shall be liable to be cancelled without any further notice. 8. The recommendations of the selected candidates are"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
     },
     {
       "id": "e222507aba91b3aed4ff",
