@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-16T13:25:36.514850+00:00",
-  "noticeCount": 185,
+  "checked": "2026-12-17T08:21:12.166614+00:00",
+  "noticeCount": 177,
   "sources": [
     {
       "name": "UPSC",
@@ -34,7 +34,7 @@
       "name": "KeralaPSC",
       "url": "https://keralapsc.gov.in/index.php/notifications",
       "status": "review required",
-      "count": 17,
+      "count": 18,
       "errors": []
     },
     {
@@ -86,7 +86,7 @@
       "name": "ISRO",
       "url": "https://www.isro.gov.in/Careers.html",
       "status": "review required",
-      "count": 16,
+      "count": 14,
       "errors": []
     },
     {
@@ -132,8 +132,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -202,8 +202,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
       ]
     },
     {
@@ -375,9 +375,12 @@
     {
       "name": "Ladakh Administration",
       "url": "https://ladakh.gov.in/",
-      "status": "review required",
-      "count": 7,
-      "errors": []
+      "status": "fetch failed",
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+        "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+      ]
     },
     {
       "name": "Lakshadweep Administration",
@@ -709,6 +712,15 @@
       "context": "5 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
     },
     {
+      "id": "4d5ebed7ff014822b144",
+      "title": "EXTRA ORDINARY GAZETTE DATE 16/12/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-16122026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 16/12/2026 CAT.NO.221/2026 TO CAT.NO.253/2026 20-01-2027"
+    },
+    {
       "id": "85b4e1bd8554d46f0539",
       "title": "EXTRA ORDINARY GAZETTE DATE 30/11/2026",
       "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30112026",
@@ -880,6 +892,15 @@
       "context": ""
     },
     {
+      "id": "251ddb05b1002658f424",
+      "title": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More",
+      "url": "https://www.isro.gov.in/URSCRecruitment13.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More"
+    },
+    {
       "id": "3392ce2454f9d47a3e33",
       "title": "Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More",
       "url": "https://www.isro.gov.in/NESACRecruitment25.html",
@@ -959,24 +980,6 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More"
-    },
-    {
-      "id": "4c7b38e56c098b8b99f8",
-      "title": "Advt No. SAC:02:2026 dated 10.09.2026 - Inviting online applications for the posts of Junior Research Fellows, Research Associate and Project Scientist-I. Read More",
-      "url": "https://www.isro.gov.in/SACRecruitment21.html",
-      "organization": "ISRO",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Advt No. SAC:02:2026 dated 10.09.2026 - Inviting online applications for the posts of Junior Research Fellows, Research Associate and Project Scientist-I. Read More"
-    },
-    {
-      "id": "d18b8d371dbb2346b6e1",
-      "title": "Advt No. DS_IX-14011/1/2024-Section_9-DOS dated 21.08.2026 - Inviting applications for the post of Chairman-cum-Managing Director in NSIL on Deputation/Contract Basis Read More",
-      "url": "https://www.isro.gov.in/NSILRecruitment2.html",
-      "organization": "ISRO",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Advt No. DS_IX-14011/1/2024-Section_9-DOS dated 21.08.2026 - Inviting applications for the post of Chairman-cum-Managing Director in NSIL on Deputation/Contract Basis Read More"
     },
     {
       "id": "0643b4ca5330d78948c8",
@@ -1237,7 +1240,35 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 ANIIMS Recruitment to Super Specialty Faculty Posts (Group A) on Contractual/Deputation Basis in Various Departments of ANIIMS, Sri Vijaya Puram as per notice 03-12-2026 .pdf"
+      "context": "6 ANIIMS Recruitment to Super Specialty Faculty Posts (Group A) on Contractual/Deputation Basis in Various Departments of ANIIMS, Sri Vijaya Puram as per notice 03-12-2026 .pdf",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "nth and will be the last date of application for monthly cycle. The Hybrid Interviews are proposed to be conducted on the third Thursday of each month. If the scheduled interview date falls on a Government hol"
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "es must fulfill the eligibility criteria prescribed under the Medical Institutions (Qualifications of Faculty) Regulations, 2025, as on the third Monday of each month for submission of applications. 4. Wherever experienc"
+        },
+        "vacancies": {
+          "page": 1,
+          "excerpt": "ion “Department and number of vacancies) on a contractual or deputation basis, in various departments of ANIIMS, Sri Vijaya Puram. Applications shall be submitted by email to recruitment.aniims@gmail.com. Important Note"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "e Institute. 6. The remuneration payable to retired Government employees appointed on a contractual basis s hall be regulated in accordance with the Government of India, Ministry of Finance, Department of Expendi"
+        },
+        "fee": {
+          "page": 4,
+          "excerpt": "f of payment of the application fee, must be submitted as a single PDF file to recruitment.aniims@gmail.com on or before the applicable closing day of monthly cycle under t his rolling advertisement. The PDF file mu"
+        },
+        "selection": {
+          "page": 5,
+          "excerpt": " the interview. The selection process"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "fdf80f1f07b238a35515",
@@ -1587,39 +1618,6 @@
       "extraction": "no evidence found"
     },
     {
-      "id": "e24708f198cfb68107b0",
-      "title": "Order No.806-F of 2026:-Regularization of In-charge Government Cashiers, Group ‘C’ ( Non-Gazetted), in pay Level-4 of the pay Matrix, in the finance Departmnet, Administration of UT of Ladakh. 16/12/2026 Accessible Version : View (948 KB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/202612162120192532.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Order No.806-F of 2026:-Regularization of In-charge Government Cashiers, Group ‘C’ ( Non-Gazetted), in pay Level-4 of the pay Matrix, in the finance Departmnet, Administration of UT of Ladakh. 16/12/2026 Accessible Version : View (948 KB)",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "f3e3d93baf9bcbdbd3dc",
-      "title": "Memorandum:-Offer of Appointment against the post of Medical Officers (Group”B” Gazetted), in Health and Medical Education Department of the Administration of UT of Ladakh. 15/12/2026 Accessible Version : View (4 MB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/12/20261215818692047.pdf",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Memorandum:-Offer of Appointment against the post of Medical Officers (Group”B” Gazetted), in Health and Medical Education Department of the Administration of UT of Ladakh. 15/12/2026 Accessible Version : View (4 MB)",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
-    },
-    {
-      "id": "e222507aba91b3aed4ff",
-      "title": "Advertisement no 03/2026:-Notice for Direct Recruitment for various post in Ladakh Prison Department.",
-      "url": "https://ladakh.gov.in/notice/advertisement-no-03-2026-notice-for-direct-recruitment-for-various-post-in-ladakh-prison-department/",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": ""
-    },
-    {
       "id": "d4b9ea192914534b126b",
       "title": "Corrigendum",
       "url": "https://www.upsc.gov.in/status-of-lateral-recruitment-cases-advertisement-wise/corrigendum/",
@@ -1645,15 +1643,6 @@
       "status": "unreviewed",
       "freshness": "amendment",
       "context": "Extension of time for receipt of applications to the post of Accounts Officer (Finance) - Advt No. A.26012/1/2023-I (Vol.II) Dated 26.10.2026 Read More"
-    },
-    {
-      "id": "251ddb05b1002658f424",
-      "title": "Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM). Read More",
-      "url": "https://www.isro.gov.in/URSCRecruitment13.html",
-      "organization": "ISRO",
-      "status": "unreviewed",
-      "freshness": "amendment",
-      "context": "Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM). Read More"
     },
     {
       "id": "2e5a86c03fc4f73aba38",
@@ -1968,7 +1957,10 @@
       "organization": "Manipur PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": ""
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
     },
     {
       "id": "8baf1bb7ea59c12caff1",
@@ -2065,42 +2057,6 @@
       "title": "Recruitments",
       "url": "https://dsssb.delhi.gov.in/recruitment",
       "organization": "Delhi DSSSB",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "995c5176d6c35b93bdd9",
-      "title": "Employment Department",
-      "url": "https://ladakh.gov.in/employment/",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "922faafc34dcdb38e73f",
-      "title": "Ladakh Police Recruitment",
-      "url": "https://ladakh.gov.in/ladakh-police-recruitment-board/",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "25242b27a735f446dcb4",
-      "title": "JK Bank Recruitment",
-      "url": "https://ladakh.gov.in/jk-bank-recruitment/",
-      "organization": "Ladakh Administration",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "2e913ffb6257e3f8dc0d",
-      "title": "Advertisement Notice for Direct Recruitment for different Post in Ladakh Fire and Rescue Service UT Ladakh.",
-      "url": "https://ladakh.gov.in/notice/advertisement-notice-for-direct-recruitment-for-different-post-in-ladakh-fire-and-rescue-service-ut-ladakh/",
-      "organization": "Ladakh Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
