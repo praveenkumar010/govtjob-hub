@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-19T07:48:07.389692+00:00",
-  "noticeCount": 169,
+  "checked": "2026-12-20T07:58:39.758590+00:00",
+  "noticeCount": 166,
   "sources": [
     {
       "name": "UPSC",
@@ -55,12 +55,9 @@
     {
       "name": "BPSC",
       "url": "https://bpsc.bihar.gov.in/",
-      "status": "fetch failed",
+      "status": "no candidates; check manually",
       "count": 0,
-      "errors": [
-        "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-        "URLError: <urlopen error [Errno 104] Connection reset by peer>"
-      ]
+      "errors": []
     },
     {
       "name": "KarnatakaPSC",
@@ -119,14 +116,19 @@
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
       "count": 2,
-      "errors": []
+      "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      ]
     },
     {
       "name": "IndiaPost",
       "url": "https://www.indiapost.gov.in/",
-      "status": "review required",
-      "count": 3,
-      "errors": []
+      "status": "fetch failed",
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      ]
     },
     {
       "name": "Andhra Pradesh PSC",
@@ -1738,33 +1740,6 @@
       "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
       "url": "https://www.ibps.in/index.php/services",
       "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "5eaa15ee3fff82dde017",
-      "title": "Vacancies Vacancies",
-      "url": "https://www.indiapost.gov.in/vacancies",
-      "organization": "IndiaPost",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "b4d5ce3e5595ee351027",
-      "title": "Gazette Notifications Gazette Notifications",
-      "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
-      "organization": "IndiaPost",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "51e99996ef2ff18d5db5",
-      "title": "Recruitment Rules Recruitment Rules",
-      "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
-      "organization": "IndiaPost",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
