@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-20T07:58:39.758590+00:00",
-  "noticeCount": 166,
+  "checked": "2026-12-21T08:47:18.613814+00:00",
+  "noticeCount": 170,
   "sources": [
     {
       "name": "UPSC",
@@ -115,8 +115,9 @@
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
-      "count": 2,
+      "count": 6,
       "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>",
         "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
       ]
     },
@@ -385,8 +386,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
-        "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+        "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+        "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
       ]
     },
     {
@@ -446,9 +447,7 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "2 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Dec. 31, 2026 Advertisement (English) ( 3.21 MB) View Download",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "cb1b6a1741c1d66d975e",
@@ -721,15 +720,6 @@
       "extraction": "no evidence found"
     },
     {
-      "id": "e93212c3d7119b8dd3e2",
-      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
-      "organization": "UPPSC",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": ""
-    },
-    {
       "id": "251ddb05b1002658f424",
       "title": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More",
       "url": "https://www.isro.gov.in/URSCRecruitment13.html",
@@ -818,6 +808,72 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More"
+    },
+    {
+      "id": "1ac7930fbb8685e302f2",
+      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "evidence": {
+        "fee": {
+          "page": 1,
+          "excerpt": "-07-2026 Payment of Application Fees/Intimation Charges (Online) 01-07-2026 to 21-07-2026 Edit window for Modification of Application by Candidates (will be notified on Official IBPS website) For 2 days after closin"
+        },
+        "eligibility": {
+          "page": 2,
+          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 5 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
+        },
+        "deadline": {
+          "page": 6,
+          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
+        },
+        "age": {
+          "page": 6,
+          "excerpt": "sive) Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy Layer) 3 years 3 Persons With Benchmark Disabilities as define"
+        },
+        "selection": {
+          "page": 11,
+          "excerpt": "at any stage of the selection process, candidature for C RP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- PO/MT XVI process. If violation of the s"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
+      "id": "afd974ae9bb47333356b",
+      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- SPL-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "evidence": {
+        "fee": {
+          "page": 1,
+          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 Edit window for Modification of Application by Candidates. (will be notified on Official IBPS website) For 2 days after closi"
+        },
+        "eligibility": {
+          "page": 2,
+          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 4 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
+        },
+        "deadline": {
+          "page": 6,
+          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
+        },
+        "age": {
+          "page": 6,
+          "excerpt": "ive). Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years 3 Persons With Benchmark Disability as defined"
+        },
+        "selection": {
+          "page": 11,
+          "excerpt": "at any stage of the selection process, candidature for CRP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- SPL XVI process. If violation of the same"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "0643b4ca5330d78948c8",
@@ -1060,27 +1116,7 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "nth and will be the last date of application for monthly cycle.  Interested eligible candidates should send their application in the prescribed format (available at official website of Andaman & Nicobar Admin"
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "he following posts. Eligibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in"
-        },
-        "fee": {
-          "page": 1,
-          "excerpt": "y a non -refundable application fee of Rs. 500/ - (Rupees Five Hundred Only) Details of online Fee submission Bank: State Bank of India Name of the Department Designation: Senior Residents/ Demonstrator No. of Posts"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "gibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in Medical Instit"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf"
     },
     {
       "id": "62c23f12cdd86cfb8f52",
@@ -1547,31 +1583,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "5 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "rs of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Director General (Admin) are enclosed at Annexure-I. "
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "cil. (iv) The other eligibility criteria will be regulated as per ICMR Recruitment Rules & DoPT instructions issued from time to time, as applicable. (v) The Cadre Controlling Authority shall forward the application comp"
-        },
-        "age": {
-          "page": 1,
-          "excerpt": "e for promotion. 3. Age limit: Not exceeding 56 years of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Di"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "or General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters - Reg. ******* Indian Council of Medical Research (ICMR), an autonomous organization under Department "
-        },
-        "selection": {
-          "page": 3,
-          "excerpt": " Recruitment Rules, selection processes and appointment of candidates in accordance with prescribed procedures. 4. Promotion and Cadre Management: Supervision of promotion and assessment cases, DPC proceedings, senior"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": "5 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
     },
     {
       "id": "094e84224a5b7536e70c",
@@ -1682,6 +1694,15 @@
       "context": ""
     },
     {
+      "id": "e93212c3d7119b8dd3e2",
+      "title": "{{'DownloadExamDistSlip_HM' | translate }}",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
       "id": "656a90c800a1ade77167",
       "title": "Please click here to read the Frequently Asked Question about Recruitment portal.",
       "url": "https://recruitment.rajasthan.gov.in/frequentlyaskedquestions",
@@ -1725,6 +1746,39 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
+    },
+    {
+      "id": "38897f9fb119ab3fa908",
+      "title": "30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": " fulfil the minimum eligibility criteria on the stipulated dates b efore registering online. Candidates must follow the instructions mentioned in each detailed Notification. Mumbai DIRECTOR Date: 01.07.2026 CRP PO/MT-XVI"
+        },
+        "fee": {
+          "page": 1,
+          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 01.07.2026 to 21.07.2026 Edit Window for Candidates to Modify/ Correct Application Form (including online payment for Edit) A"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
+      "id": "d4f4d6c5d7a9b2c815d6",
+      "title": "03 Feb 26 Notification Regarding Revised Advisory and Standard Operating Procedure (SOP) to handle the cases of PwBD",
+      "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
     },
     {
       "id": "94448cd3e4172bdcd43b",
@@ -1787,10 +1841,7 @@
       "organization": "Manipur PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": ""
     },
     {
       "id": "fab0926e6bd08712686c",
@@ -1908,22 +1959,7 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": "",
-      "evidence": {
-        "age": {
-          "page": 2,
-          "excerpt": "xperience Desirable Age Limit The Maximum age limit will be 65 years 7 Fee & Allowances The engagement will be on Full time basis and the fee shall be equal to Last Pay Drawn minus pension. No allowances admis"
-        },
-        "selection": {
-          "page": 2,
-          "excerpt": "lo er without ass i Mode of Selection Application received shall be shortlisted by the Evaluation Committee as per guidelines stipulated in the Memorandum dt. roval of the Government27.087.2026 and sub ect to a Others"
-        },
-        "eligibility": {
-          "page": 3,
-          "excerpt": "PPO to be enclosed) Educational Qualification Details of knowledge in Computer Brief particulars of experience with nature of duties performed (starting from last appointment) Name of the M in istry/Department Period Post hel"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "17e372ca8a4762a7a456",
@@ -1933,18 +1969,7 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": "",
-      "evidence": {
-        "age": {
-          "page": 1,
-          "excerpt": " Puducherry. 2. The Maximum age limit for engagement shall be 65 years. 1. The applicant shall be a r etired Government official who had served in the cadre of Superinte ndent I JAO in th e Government of Puduche"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": " I ctlon procedure, remuneration and other terms and conditions of engagement shall b gov rn d by the provisions of Office Memorandum No.46324/ FD/F3/2026 dat d 27.08.2026 of Fin nc D p rtm nt, Gov rnment of Pudu"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "ade80c2d554b0fb6e4a6",
@@ -1954,14 +1979,7 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": "",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": " 65 years as on the last date fixed for receipt of applications, nor at any time during the period of engagement or extension thereof. 3. i iru iiurl:;i,lt.ri rl will tr,j engage(i on contract basis for a peri"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "extraction": "unavailable: TimeoutError"
     },
     {
       "id": "d6aa463227143604e054",
@@ -2003,15 +2021,7 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {
-        "eligibility": {
-          "page": 3,
-          "excerpt": " to be enclosed) 7. Educational Qualification : 8. Details of knowledge in Computer : 9. Brief Particulars of Experience with : nature of duties performed (starting from last appointment) Sl.No. Name of the Ministry / Dept. P"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": ""
     },
     {
       "id": "80fc84d59bd236906ad9",
