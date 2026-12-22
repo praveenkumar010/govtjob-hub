@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-21T08:47:18.613814+00:00",
-  "noticeCount": 170,
+  "checked": "2026-12-22T08:47:53.266180+00:00",
+  "noticeCount": 164,
   "sources": [
     {
       "name": "UPSC",
@@ -115,21 +115,17 @@
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
-      "count": 6,
+      "count": 2,
       "errors": [
-        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>",
         "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
       ]
     },
     {
       "name": "IndiaPost",
       "url": "https://www.indiapost.gov.in/",
-      "status": "fetch failed",
-      "count": 0,
-      "errors": [
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
-      ]
+      "status": "review required",
+      "count": 3,
+      "errors": []
     },
     {
       "name": "Andhra Pradesh PSC",
@@ -258,9 +254,12 @@
     {
       "name": "Nagaland PSC",
       "url": "https://npsc.nagaland.gov.in/",
-      "status": "review required",
-      "count": 5,
-      "errors": []
+      "status": "fetch failed",
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      ]
     },
     {
       "name": "Odisha PSC",
@@ -447,7 +446,9 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "2 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Dec. 31, 2026 Advertisement (English) ( 3.21 MB) View Download",
-      "extraction": "unavailable: TimeoutError"
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
     },
     {
       "id": "cb1b6a1741c1d66d975e",
@@ -720,6 +721,15 @@
       "extraction": "no evidence found"
     },
     {
+      "id": "b4c9d6ecdc9c30a44bcc",
+      "title": "Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More",
+      "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More"
+    },
+    {
       "id": "251ddb05b1002658f424",
       "title": "Computer Based Test (CBT) for recruitment of Technician B, HVD-A, LVD-A and SCD-A against the advertisement No. URSC:04:2026 dated 24.10.2026 is scheduled on 31 st December 2026 (Thursday). Read More",
       "url": "https://www.isro.gov.in/URSCRecruitment13.html",
@@ -754,15 +764,6 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "Advt No.ISTRAC:02:2026 dated 27.06.2026,Date of conducting the Skill Test: 07-16 December 2026. Read More"
-    },
-    {
-      "id": "b4c9d6ecdc9c30a44bcc",
-      "title": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More",
-      "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
-      "organization": "ISRO",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Schedule of Interview for the post of Sci/ Eng.- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026. Read More"
     },
     {
       "id": "b233fa4b732636391bc8",
@@ -808,72 +809,6 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More"
-    },
-    {
-      "id": "1ac7930fbb8685e302f2",
-      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "",
-      "evidence": {
-        "fee": {
-          "page": 1,
-          "excerpt": "-07-2026 Payment of Application Fees/Intimation Charges (Online) 01-07-2026 to 21-07-2026 Edit window for Modification of Application by Candidates (will be notified on Official IBPS website) For 2 days after closin"
-        },
-        "eligibility": {
-          "page": 2,
-          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 5 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
-        },
-        "deadline": {
-          "page": 6,
-          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
-        },
-        "age": {
-          "page": 6,
-          "excerpt": "sive) Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy Layer) 3 years 3 Persons With Benchmark Disabilities as define"
-        },
-        "selection": {
-          "page": 11,
-          "excerpt": "at any stage of the selection process, candidature for C RP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- PO/MT XVI process. If violation of the s"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
-      "id": "afd974ae9bb47333356b",
-      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- SPL-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "",
-      "evidence": {
-        "fee": {
-          "page": 1,
-          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 Edit window for Modification of Application by Candidates. (will be notified on Official IBPS website) For 2 days after closi"
-        },
-        "eligibility": {
-          "page": 2,
-          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 4 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
-        },
-        "deadline": {
-          "page": 6,
-          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
-        },
-        "age": {
-          "page": 6,
-          "excerpt": "ive). Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years 3 Persons With Benchmark Disability as defined"
-        },
-        "selection": {
-          "page": 11,
-          "excerpt": "at any stage of the selection process, candidature for CRP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- SPL XVI process. If violation of the same"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
     },
     {
       "id": "0643b4ca5330d78948c8",
@@ -1020,15 +955,6 @@
       "extraction": "no evidence found"
     },
     {
-      "id": "8b2bb43fe0de24fd6ee2",
-      "title": "Notification NPSC/EXAM-21 /2023 dt. 27.11.2026 (CESE 2026)",
-      "url": "https://npsc.nagaland.gov.in/notification/179577365138572",
-      "organization": "Nagaland PSC",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": ""
-    },
-    {
       "id": "3503c48dba751d98b5e5",
       "title": "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
       "url": "https://dsssb.delhi.gov.in/dsssb/vacancy-notice-advertisement-no-032026-various-posts-post-code-2126-4526-closing-date-0",
@@ -1116,7 +1042,27 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf"
+      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "nth and will be the last date of application for monthly cycle.  Interested eligible candidates should send their application in the prescribed format (available at official website of Andaman & Nicobar Admin"
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "he following posts. Eligibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in"
+        },
+        "fee": {
+          "page": 1,
+          "excerpt": "y a non -refundable application fee of Rs. 500/ - (Rupees Five Hundred Only) Details of online Fee submission Bank: State Bank of India Name of the Department Designation: Senior Residents/ Demonstrator No. of Posts"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "gibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in Medical Instit"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "62c23f12cdd86cfb8f52",
@@ -1416,45 +1362,46 @@
       "context": "40 Directorate of RD,PRIs,ULBs Applications are invited for the post of Young Professional under DDUGKY Scheme for State level at Directorate under DDUGKY scheme. as per notice 08-09-2026 .pdf"
     },
     {
-      "id": "26cca744bc2bc35bf2f9",
-      "title": "2 DIRECTORATE OF EDUCATION: The Directorate of Education, UT Administration of Dadra & Nagar Haveli and Daman & Diu invites applications from the eligible candidates to engage Primary and Upper Primary School Teachers purely on Short Term Contract (S",
-      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261208338484894.pdf",
+      "id": "86315d4ab82d82b021c5",
+      "title": "1 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261221866264750.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 DIRECTORATE OF EDUCATION: The Directorate of Education, UT Administration of Dadra & Nagar Haveli and Daman & Diu invites applications from the eligible candidates to engage Primary and Upper Primary School Teachers purely on Short Term Contract (STC) Basis under Samagra Shiksha for Government Sch",
+      "context": "1 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "evidence": {
         "eligibility": {
           "page": 1,
-          "excerpt": "ows: - No. of posts Essential Qualification/ Eligibility Criteria Age limit 101 For Primary School Teacher (Classes I to V): - a) Senior Secondary (Class XII pass) with at least 50Yo marks and 2 years Diploma in Elementary "
-        },
-        "age": {
-          "page": 1,
-          "excerpt": "ligibility Criteria Age limit 101 For Primary School Teacher (Classes I to V): - a) Senior Secondary (Class XII pass) with at least 50Yo marks and 2 years Diploma in Elementary Education (by whatever name know"
+          "excerpt": "tested photocopy of educational qualifications and experience in the Office of the Natio I Heatth Mission. 4th Ftoor. B-winq. District Secretariat. (New Sr. No. Name of Post No. ofVacancy ConsolidatedSalary Recruitment rules 1"
         },
         "pay": {
           "page": 1,
-          "excerpt": "onsolidated monthly remuneration of Rs. 23,0001- (Rs. Twenty-Three Thousand Only). The details are as follows: - No. of posts Essential Qualification/ Eligibility Criteria Age limit 101 For Primary School Teacher"
+          "excerpt": "Vacancy ConsolidatedSalary Recruitment rules 1 Bio tt/edical Engineer 01 t 40,0001 per month B.E. in Bio tVledical Engineering from a recognized University/ lnstitute with 3 years experience in the field No"
         },
-        "deadline": {
-          "page": 4,
-          "excerpt": " Birth 7. Age as on last date of application Years Months Days (Tick in the below boxes as applicable) 8. Gender Male I I Female 9. Caste category(Whether SC/ST/OBC) SC ST OBC I Un-reserved 10. Whether belongs"
+        "selection": {
+          "page": 1,
+          "excerpt": "ht to terminate the selection process. 2 3 4 5 Contact No. 0260 - 2992008 Website: www,d nh.oov. in E-mail: nrhmdnh@qmail.com (Chief ko,.r, officer) Dadra & Nagar Haveli"
         }
       },
       "deadlineHint": null,
       "extraction": "extracted"
     },
     {
-      "id": "077b92e8d8f20e60cf3d",
-      "title": "4 Department of Tourism, DNH & DD : APPLICATIONS INVITED FOR THE POST OF MANAGER ON CONTRACT BASIS – SOCIETY FOR PROMOTION OF TOURISM, ART AND CULTURE (SPOTAC), DNH & DD 30/11/2026 21/12/2026 View (301 KB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/11/20261130977947664.pdf",
+      "id": "06c3a1731e3347109728",
+      "title": "2 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612211382091362.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Department of Tourism, DNH & DD : APPLICATIONS INVITED FOR THE POST OF MANAGER ON CONTRACT BASIS – SOCIETY FOR PROMOTION OF TOURISM, ART AND CULTURE (SPOTAC), DNH & DD 30/11/2026 21/12/2026 View (301 KB)",
-      "evidence": {},
+      "context": "2 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "amagra Shiksha. The last date of submission of application is 21 /L212O26 which is extended Up to 3l / 12 12026. ,y(Dr. Sitish Patel) Asstt. State Project Director Samagra Shiksha UT of DNH&DD To: - The Direct"
+        }
+      },
       "deadlineHint": null,
-      "extraction": "no evidence found"
+      "extraction": "extracted"
     },
     {
       "id": "d4b9ea192914534b126b",
@@ -1509,15 +1456,6 @@
       "status": "unreviewed",
       "freshness": "amendment",
       "context": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and cou"
-    },
-    {
-      "id": "01c46136a5f9e361d9ed",
-      "title": "CORRIGENDUM/NOTIFICATION No.NPSC/EXAM-21/2023 dt. 27.11.2026 (CESE 2026)",
-      "url": "https://npsc.nagaland.gov.in/results/179577187228084",
-      "organization": "Nagaland PSC",
-      "status": "unreviewed",
-      "freshness": "amendment",
-      "context": ""
     },
     {
       "id": "9cfeb51e5c2da05faafc",
@@ -1583,7 +1521,31 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "5 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
+      "context": "5 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View",
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": "rs of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Director General (Admin) are enclosed at Annexure-I. "
+        },
+        "eligibility": {
+          "page": 1,
+          "excerpt": "cil. (iv) The other eligibility criteria will be regulated as per ICMR Recruitment Rules & DoPT instructions issued from time to time, as applicable. (v) The Cadre Controlling Authority shall forward the application comp"
+        },
+        "age": {
+          "page": 1,
+          "excerpt": "e for promotion. 3. Age limit: Not exceeding 56 years of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Di"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": "or General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters - Reg. ******* Indian Council of Medical Research (ICMR), an autonomous organization under Department "
+        },
+        "selection": {
+          "page": 3,
+          "excerpt": " Recruitment Rules, selection processes and appointment of candidates in accordance with prescribed procedures. 4. Promotion and Cadre Management: Supervision of promotion and assessment cases, DPC proceedings, senior"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "094e84224a5b7536e70c",
@@ -1748,39 +1710,6 @@
       "context": ""
     },
     {
-      "id": "38897f9fb119ab3fa908",
-      "title": "30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "",
-      "evidence": {
-        "eligibility": {
-          "page": 1,
-          "excerpt": " fulfil the minimum eligibility criteria on the stipulated dates b efore registering online. Candidates must follow the instructions mentioned in each detailed Notification. Mumbai DIRECTOR Date: 01.07.2026 CRP PO/MT-XVI"
-        },
-        "fee": {
-          "page": 1,
-          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 01.07.2026 to 21.07.2026 Edit Window for Candidates to Modify/ Correct Application Form (including online payment for Edit) A"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
-      "id": "d4f4d6c5d7a9b2c815d6",
-      "title": "03 Feb 26 Notification Regarding Revised Advisory and Standard Operating Procedure (SOP) to handle the cases of PwBD",
-      "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
-    },
-    {
       "id": "94448cd3e4172bdcd43b",
       "title": "RECRUITMENT EXAMS",
       "url": "https://www.ibps.in/index.php/recruitment/",
@@ -1794,6 +1723,33 @@
       "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
       "url": "https://www.ibps.in/index.php/services",
       "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "5eaa15ee3fff82dde017",
+      "title": "Vacancies Vacancies",
+      "url": "https://www.indiapost.gov.in/vacancies",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "b4d5ce3e5595ee351027",
+      "title": "Gazette Notifications Gazette Notifications",
+      "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "51e99996ef2ff18d5db5",
+      "title": "Recruitment Rules Recruitment Rules",
+      "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
+      "organization": "IndiaPost",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
@@ -1841,40 +1797,16 @@
       "organization": "Manipur PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": ""
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
     },
     {
       "id": "fab0926e6bd08712686c",
       "title": "Recruitment Advertisements",
       "url": "https://mpscmanipur.gov.in/Recruitment_Advertisement.html",
       "organization": "Manipur PSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "c0f19a4f1a9d3518bf0d",
-      "title": "Advertisments",
-      "url": "https://npsc.nagaland.gov.in/advertisement",
-      "organization": "Nagaland PSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "0236ab9725f21d408930",
-      "title": "Guidelines for Conducting Speed Test for Stenographers",
-      "url": "https://npsc.nagaland.gov.in/notification/179636606193161",
-      "organization": "Nagaland PSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "fd106816a910b3d4ccf5",
-      "title": "Notifications Browse and view all the notifications issued. Open",
-      "url": "https://npsc.nagaland.gov.in/notification",
-      "organization": "Nagaland PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
@@ -1959,7 +1891,22 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": "",
-      "extraction": "unavailable: TimeoutError"
+      "evidence": {
+        "age": {
+          "page": 2,
+          "excerpt": "xperience Desirable Age Limit The Maximum age limit will be 65 years 7 Fee & Allowances The engagement will be on Full time basis and the fee shall be equal to Last Pay Drawn minus pension. No allowances admis"
+        },
+        "selection": {
+          "page": 2,
+          "excerpt": "lo er without ass i Mode of Selection Application received shall be shortlisted by the Evaluation Committee as per guidelines stipulated in the Memorandum dt. roval of the Government27.087.2026 and sub ect to a Others"
+        },
+        "eligibility": {
+          "page": 3,
+          "excerpt": "PPO to be enclosed) Educational Qualification Details of knowledge in Computer Brief particulars of experience with nature of duties performed (starting from last appointment) Name of the M in istry/Department Period Post hel"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "17e372ca8a4762a7a456",
@@ -1969,7 +1916,18 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": "",
-      "extraction": "unavailable: TimeoutError"
+      "evidence": {
+        "age": {
+          "page": 1,
+          "excerpt": " Puducherry. 2. The Maximum age limit for engagement shall be 65 years. 1. The applicant shall be a r etired Government official who had served in the cadre of Superinte ndent I JAO in th e Government of Puduche"
+        },
+        "pay": {
+          "page": 1,
+          "excerpt": " I ctlon procedure, remuneration and other terms and conditions of engagement shall b gov rn d by the provisions of Office Memorandum No.46324/ FD/F3/2026 dat d 27.08.2026 of Fin nc D p rtm nt, Gov rnment of Pudu"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "ade80c2d554b0fb6e4a6",
@@ -1979,7 +1937,14 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": "",
-      "extraction": "unavailable: TimeoutError"
+      "evidence": {
+        "deadline": {
+          "page": 1,
+          "excerpt": " 65 years as on the last date fixed for receipt of applications, nor at any time during the period of engagement or extension thereof. 3. i iru iiurl:;i,lt.ri rl will tr,j engage(i on contract basis for a peri"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "d6aa463227143604e054",
@@ -2021,7 +1986,15 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": ""
+      "context": "",
+      "evidence": {
+        "eligibility": {
+          "page": 3,
+          "excerpt": " to be enclosed) 7. Educational Qualification : 8. Details of knowledge in Computer : 9. Brief Particulars of Experience with : nature of duties performed (starting from last appointment) Sl.No. Name of the Ministry / Dept. P"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "80fc84d59bd236906ad9",
