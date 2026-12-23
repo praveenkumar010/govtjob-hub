@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-22T08:47:53.266180+00:00",
-  "noticeCount": 164,
+  "checked": "2026-12-23T08:43:04.950371+00:00",
+  "noticeCount": 181,
   "sources": [
     {
       "name": "UPSC",
@@ -23,7 +23,7 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities",
       "status": "review required",
-      "count": 8,
+      "count": 12,
       "errors": []
     },
     {
@@ -115,8 +115,9 @@
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
-      "count": 2,
+      "count": 6,
       "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>",
         "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
       ]
     },
@@ -204,7 +205,7 @@
       "count": 0,
       "errors": [
         "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -254,22 +255,16 @@
     {
       "name": "Nagaland PSC",
       "url": "https://npsc.nagaland.gov.in/",
-      "status": "fetch failed",
-      "count": 0,
-      "errors": [
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
-      ]
+      "status": "review required",
+      "count": 5,
+      "errors": []
     },
     {
       "name": "Odisha PSC",
       "url": "https://www.opsc.gov.in/",
-      "status": "fetch failed",
-      "count": 0,
-      "errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
-      ]
+      "status": "review required",
+      "count": 4,
+      "errors": []
     },
     {
       "name": "Punjab PSC",
@@ -406,13 +401,61 @@
   ],
   "notices": [
     {
+      "id": "7ad7c297c7abbfb389bb",
+      "title": "Advertisement (English) ( 4.93 MB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798009757_advertisement_yps_tsa-hybrid_23122026.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "30021b25c5bdc956c8ef",
+      "title": "Advertisement (English) ( 2.02 MB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797933456_advertisement1.PDF",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "2 Advertisement (F.No. 19/12/2025-Estt./281354/3305) for the position of Consultant (Scientific-medical) at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 11, 2027 Advertisement (English) ( 2.02 MB) View Download",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "2fff2dce32b76c74d4a3",
+      "title": "Advertisement (English) ( 965.60 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797934652_advertisement_consultant_pfms-tsa.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "3 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "1418bc87d2460b72e4cf",
+      "title": "Advertisement (English) ( 418.50 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797941519_nirdh_posts1.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "4 Advertisement No NIRDH/15(01)/2026 (eoffice no 286635) for the positions of Consultant (Scientific-Non Medical) and Consultant (Scientific Non Medical) - IT at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 5, 2027 Advertisement (English) ( 418.50 KB) View Download",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "379cb635b9969ed0679f",
       "title": "Advertisement (English) ( 614.46 KB) View",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797572486_revisedadvsrconsit1.pdf",
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Advertisement for the engagement of one Junior Consultant / Consultant / Senior Consultant (Scientific/Technical – Non-Medical) – Information Technology (IT) at ICMR-NIRWoH, Mumbai ICMR-NIRWoH, Mumbai Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 614.46 KB) View Download",
+      "context": "5 Advertisement for the engagement of one Junior Consultant / Consultant / Senior Consultant (Scientific/Technical – Non-Medical) – Information Technology (IT) at ICMR-NIRWoH, Mumbai ICMR-NIRWoH, Mumbai Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 614.46 KB) View Download",
       "evidence": {
         "eligibility": {
           "page": 1,
@@ -445,7 +488,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Dec. 31, 2026 Advertisement (English) ( 3.21 MB) View Download",
+      "context": "6 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Dec. 31, 2026 Advertisement (English) ( 3.21 MB) View Download",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -457,40 +500,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "3 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "1 | P a g e LAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027 (till 5:30 PM) For Website INDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI No.ICMR/Rectt/CHAMP/01/2026-RPCell RECRUITMENT NOTICE FOR SCIENTIF"
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "ts No. of Vacancies Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) 01 MBBS or equivalent degree recognised by MCI/NMC 4 Years DQ"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "o. Name of the Post Pay Level 1 Scientist-C Level-11 (Rs. 67700-208700) Name of Posts No. of Vacancies Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C ("
-        },
-        "age": {
-          "page": 3,
-          "excerpt": "3 | P a g e 2. Age limit: S.No. Name of the Post Age Limit * 1 Scientist-C 40 years *Note: In addition to the existing Government of India instructions on age relaxation, the prescribed age limit may be r"
-        },
-        "fee": {
-          "page": 3,
-          "excerpt": " Authority. 4. Fee: Application Fee (non-refundable) of Rs.1500/ - (Rupees one thousand five hundred only) is required. SC/ST/Women/PwBD/EWS candidates are exempted from application fee. Application Fee is to be pai"
-        },
-        "selection": {
-          "page": 5,
-          "excerpt": "ubsequent stages of selection process. i. The photograph on the Application form should be unattested. ii. Candidate should not wear cap, goggles etc. Spectacles are allowed. 01/Keylong/2026 I/47810/2026"
-        }
-      },
-      "deadlineHint": "2027-01-04",
-      "extraction": "extracted",
-      "sourceSignal": {
-        "status": "source-marked-open",
-        "deadline": "2027-01-04",
-        "basis": "Official board marked Open; PDF and board dates agree. Detailed eligibility and amendments are not fully reviewed."
-      }
+      "context": "7 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan"
     },
     {
       "id": "72f73f82bd731ab879c3",
@@ -499,10 +509,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "3 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "7 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan"
     },
     {
       "id": "0deece27be5c825e15e9",
@@ -511,31 +518,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "1 | P a g e LAST DATE FOR RECEIPT OF APPLICATIONS: 31.12.2026 For Website INDIAN COUNCIL OF MEDICAL RESEARCH, NEW DELHI Adv.No.ICMR/Rectt/Sc-D/02/2026-RPCell RECRUITMENT NOTICE FOR SCIENTIST-D POSITION"
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "am No. of Vacancies Essential Qualifications Essential Experience* Desirable Qualification (DQ) AND Desirable Experience (DE) Scientist-D (Non- Medical) 01 Masters from a recognised university in a subject related to Biomedi"
-        },
-        "age": {
-          "page": 2,
-          "excerpt": "ards experience. 2. Age limit: Upper age limit is 45 years. (relaxable in accordance to GOI instructions). 3. Selection Procedure:  The Selection would be made based on computer-based test (MCQs) or interview"
-        },
-        "fee": {
-          "page": 2,
-          "excerpt": " Authority. 5. Fee: Application Fee (non-refundable) of Rs.1500/ - (Rupees one thousand five hundred only) is required. SC/ST/Women/PWD/EWS candidates are exempted from application fee. Application Fee is to be paid"
-        },
-        "selection": {
-          "page": 4,
-          "excerpt": "ubsequent stages of selection process. i. The photograph on the Application form should be unattested. ii. Candidate should not wear cap, goggles etc. Spectacles are allowed. iii. Application not complying with these "
-        }
-      },
-      "deadlineHint": "2026-12-31",
-      "extraction": "extracted"
+      "context": "8 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
     },
     {
       "id": "9fe1ac35efc4a02350f8",
@@ -544,10 +527,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "8 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
     },
     {
       "id": "4d5ebed7ff014822b144",
@@ -811,6 +791,49 @@
       "context": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More"
     },
     {
+      "id": "1ac7930fbb8685e302f2",
+      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "extraction": "unavailable: URLError"
+    },
+    {
+      "id": "afd974ae9bb47333356b",
+      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- SPL-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "evidence": {
+        "fee": {
+          "page": 1,
+          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 Edit window for Modification of Application by Candidates. (will be notified on Official IBPS website) For 2 days after closi"
+        },
+        "eligibility": {
+          "page": 2,
+          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 4 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
+        },
+        "deadline": {
+          "page": 6,
+          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
+        },
+        "age": {
+          "page": 6,
+          "excerpt": "ive). Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years 3 Persons With Benchmark Disability as defined"
+        },
+        "selection": {
+          "page": 11,
+          "excerpt": "at any stage of the selection process, candidature for CRP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- SPL XVI process. If violation of the same"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
       "id": "0643b4ca5330d78948c8",
       "title": "Press release regarding Recruitment of Forest Range Officer and Assistant Conservator of Forest (Advt.No.-04/2024 and 03/2024) Dtd.10-08-2026",
       "url": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
@@ -955,6 +978,15 @@
       "extraction": "no evidence found"
     },
     {
+      "id": "8b2bb43fe0de24fd6ee2",
+      "title": "Notification NPSC/EXAM-21 /2023 dt. 27.11.2026 (CESE 2026)",
+      "url": "https://npsc.nagaland.gov.in/notification/179577365138572",
+      "organization": "Nagaland PSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": ""
+    },
+    {
       "id": "3503c48dba751d98b5e5",
       "title": "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
       "url": "https://dsssb.delhi.gov.in/dsssb/vacancy-notice-advertisement-no-032026-various-posts-post-code-2126-4526-closing-date-0",
@@ -1042,27 +1074,7 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "nth and will be the last date of application for monthly cycle.  Interested eligible candidates should send their application in the prescribed format (available at official website of Andaman & Nicobar Admin"
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "he following posts. Eligibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in"
-        },
-        "fee": {
-          "page": 1,
-          "excerpt": "y a non -refundable application fee of Rs. 500/ - (Rupees Five Hundred Only) Details of online Fee submission Bank: State Bank of India Name of the Department Designation: Senior Residents/ Demonstrator No. of Posts"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "gibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in Medical Instit"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf"
     },
     {
       "id": "62c23f12cdd86cfb8f52",
@@ -1458,6 +1470,15 @@
       "context": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and cou"
     },
     {
+      "id": "01c46136a5f9e361d9ed",
+      "title": "CORRIGENDUM/NOTIFICATION No.NPSC/EXAM-21/2023 dt. 27.11.2026 (CESE 2026)",
+      "url": "https://npsc.nagaland.gov.in/results/179577187228084",
+      "organization": "Nagaland PSC",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": ""
+    },
+    {
       "id": "9cfeb51e5c2da05faafc",
       "title": "Advertisement / Application - The last date for the submission of application has been extended upto 29.06.2026",
       "url": "https://py.gov.in/sites/default/files/fsl03062026advt-appln.pdf",
@@ -1521,31 +1542,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "5 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "rs of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Director General (Admin) are enclosed at Annexure-I. "
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "cil. (iv) The other eligibility criteria will be regulated as per ICMR Recruitment Rules & DoPT instructions issued from time to time, as applicable. (v) The Cadre Controlling Authority shall forward the application comp"
-        },
-        "age": {
-          "page": 1,
-          "excerpt": "e for promotion. 3. Age limit: Not exceeding 56 years of age as on the last date of receipt of application. 4. General Information & Terms & conditions:- (i) List of duties attached to the post of Assistant Di"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "or General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters - Reg. ******* Indian Council of Medical Research (ICMR), an autonomous organization under Department "
-        },
-        "selection": {
-          "page": 3,
-          "excerpt": " Recruitment Rules, selection processes and appointment of candidates in accordance with prescribed procedures. 4. Promotion and Cadre Management: Supervision of promotion and assessment cases, DPC proceedings, senior"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": "9 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
     },
     {
       "id": "094e84224a5b7536e70c",
@@ -1554,7 +1551,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "5 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
+      "context": "9 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) View"
     },
     {
       "id": "0f368fbdb46ef02ece61",
@@ -1710,6 +1707,39 @@
       "context": ""
     },
     {
+      "id": "38897f9fb119ab3fa908",
+      "title": "30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": " fulfil the minimum eligibility criteria on the stipulated dates b efore registering online. Candidates must follow the instructions mentioned in each detailed Notification. Mumbai DIRECTOR Date: 01.07.2026 CRP PO/MT-XVI"
+        },
+        "fee": {
+          "page": 1,
+          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 01.07.2026 to 21.07.2026 Edit Window for Candidates to Modify/ Correct Application Form (including online payment for Edit) A"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
+      "id": "d4f4d6c5d7a9b2c815d6",
+      "title": "03 Feb 26 Notification Regarding Revised Advisory and Standard Operating Procedure (SOP) to handle the cases of PwBD",
+      "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "94448cd3e4172bdcd43b",
       "title": "RECRUITMENT EXAMS",
       "url": "https://www.ibps.in/index.php/recruitment/",
@@ -1797,16 +1827,76 @@
       "organization": "Manipur PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": ""
     },
     {
       "id": "fab0926e6bd08712686c",
       "title": "Recruitment Advertisements",
       "url": "https://mpscmanipur.gov.in/Recruitment_Advertisement.html",
       "organization": "Manipur PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "c0f19a4f1a9d3518bf0d",
+      "title": "Advertisments",
+      "url": "https://npsc.nagaland.gov.in/advertisement",
+      "organization": "Nagaland PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "0236ab9725f21d408930",
+      "title": "Guidelines for Conducting Speed Test for Stenographers",
+      "url": "https://npsc.nagaland.gov.in/notification/179636606193161",
+      "organization": "Nagaland PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "fd106816a910b3d4ccf5",
+      "title": "Notifications Browse and view all the notifications issued. Open",
+      "url": "https://npsc.nagaland.gov.in/notification",
+      "organization": "Nagaland PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "c7bcafa66ace1d69be81",
+      "title": "Recruitment Calendar",
+      "url": "https://opsc.gov.in/recruitment_calendar/",
+      "organization": "Odisha PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "26deb223c64c2f7c59f8",
+      "title": "campaign Advertisement Check Advertisement chevron_right",
+      "url": "https://opsc.gov.in/advertisement",
+      "organization": "Odisha PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "b4d406ff624365db2b10",
+      "title": "calendar_month Recruitment Calendar View recruitment schedule chevron_right",
+      "url": "https://opsc.gov.in/recruitment_calendar",
+      "organization": "Odisha PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "fc3dc6f3393969972456",
+      "title": "notifications_active Notifications",
+      "url": "https://opsc.gov.in/notifications",
+      "organization": "Odisha PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
@@ -1986,15 +2076,7 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {
-        "eligibility": {
-          "page": 3,
-          "excerpt": " to be enclosed) 7. Educational Qualification : 8. Details of knowledge in Computer : 9. Brief Particulars of Experience with : nature of duties performed (starting from last appointment) Sl.No. Name of the Ministry / Dept. P"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": ""
     },
     {
       "id": "80fc84d59bd236906ad9",
