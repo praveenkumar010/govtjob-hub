@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-24T08:45:14.196148+00:00",
-  "noticeCount": 175,
+  "checked": "2026-12-25T08:56:13.965105+00:00",
+  "noticeCount": 174,
   "sources": [
     {
       "name": "UPSC",
@@ -23,7 +23,7 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities",
       "status": "review required",
-      "count": 15,
+      "count": 16,
       "errors": []
     },
     {
@@ -126,9 +126,12 @@
     {
       "name": "IndiaPost",
       "url": "https://www.indiapost.gov.in/",
-      "status": "review required",
-      "count": 3,
-      "errors": []
+      "status": "fetch failed",
+      "count": 0,
+      "errors": [
+        "HTTPError: HTTP Error 503: Backend fetch failed",
+        "TimeoutError: The read operation timed out"
+      ]
     },
     {
       "name": "Andhra Pradesh PSC",
@@ -373,7 +376,7 @@
       "name": "DNH and DD Administration",
       "url": "https://ddd.gov.in/notice-category/recruitments/",
       "status": "review required",
-      "count": 2,
+      "count": 3,
       "errors": []
     },
     {
@@ -507,15 +510,6 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "6 Advertisement for the engagement of one Junior Consultant / Consultant / Senior Consultant (Scientific/Technical – Non-Medical) – Information Technology (IT) at ICMR-NIRWoH, Mumbai ICMR-NIRWoH, Mumbai Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 614.46 KB) View Download"
-    },
-    {
-      "id": "9c57664d5e3c9e6ed966",
-      "title": "Advertisement (English) ( 3.21 MB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797325383_document435.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "7 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Dec. 31, 2026 Advertisement (English) ( 3.21 MB) View Download"
     },
     {
       "id": "cb1b6a1741c1d66d975e",
@@ -977,411 +971,427 @@
       "context": ""
     },
     {
+      "id": "9372e83f7c92d0d2d430",
+      "title": "1 Deputy Secretary (PWD) Vacancy Notice: Appointment of Superintending Engineer in Andaman Public Works Department (APWD) on Deputation Basis as per notice 24-12-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-904-pwd.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Deputy Secretary (PWD) Vacancy Notice: Appointment of Superintending Engineer in Andaman Public Works Department (APWD) on Deputation Basis as per notice 24-12-2026 .pdf",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "41699bbb74fc5969b8fd",
-      "title": "1 Directorate of RD,PRIs,ULBs Vacancy Notice for Mission Manager (State Level) under Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY) Scheme as per notice 18-12-2026 .pdf",
+      "title": "2 Directorate of RD,PRIs,ULBs Vacancy Notice for Mission Manager (State Level) under Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY) Scheme as per notice 18-12-2026 .pdf",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-903-Vacancy%20Notice%20under%20DDUGKY%20Scheme.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Directorate of RD,PRIs,ULBs Vacancy Notice for Mission Manager (State Level) under Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY) Scheme as per notice 18-12-2026 .pdf",
+      "context": "2 Directorate of RD,PRIs,ULBs Vacancy Notice for Mission Manager (State Level) under Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY) Scheme as per notice 18-12-2026 .pdf",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "1fb481f737e423e402d5",
-      "title": "2 Directorate of Health Services Online Interview for Recruitment of Specialists on Contractual Basis- Directorate of Health Services (DHS), Andaman &amp; Nicobar Administration as per notice 18-12-2026 .pdf",
+      "title": "3 Directorate of Health Services Online Interview for Recruitment of Specialists on Contractual Basis- Directorate of Health Services (DHS), Andaman &amp; Nicobar Administration as per notice 18-12-2026 .pdf",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-902-VacancyNotice-Specialists-18122026.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Directorate of Health Services Online Interview for Recruitment of Specialists on Contractual Basis- Directorate of Health Services (DHS), Andaman &amp; Nicobar Administration as per notice 18-12-2026 .pdf",
+      "context": "3 Directorate of Health Services Online Interview for Recruitment of Specialists on Contractual Basis- Directorate of Health Services (DHS), Andaman &amp; Nicobar Administration as per notice 18-12-2026 .pdf",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "f56426bd48ff9058082b",
-      "title": "3 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 01 (one) year for the posts of Jr. Radiographer-cum-Receptionist and Laboratory Assistant under the Andaman and Nicobar Health Department",
+      "title": "4 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 01 (one) year for the posts of Jr. Radiographer-cum-Receptionist and Laboratory Assistant under the Andaman and Nicobar Health Department",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-901-VacancyNotice-JrRR-LabAsst-17122026.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "3 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 01 (one) year for the posts of Jr. Radiographer-cum-Receptionist and Laboratory Assistant under the Andaman and Nicobar Health Department as per notice 17-12-2026 .pdf",
+      "context": "4 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 01 (one) year for the posts of Jr. Radiographer-cum-Receptionist and Laboratory Assistant under the Andaman and Nicobar Health Department as per notice 17-12-2026 .pdf",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "16f186521b0647e6b922",
-      "title": "4 Directorate of Tribal Welfare Filling up of 01 (one) post of Junior Research Officer in Level 6 of the Pay Matrix (Rs. 35,400-1,12,400/-) by Promotion plus Deputation mode. as per notice 14-12-2026 .pdf",
+      "title": "5 Directorate of Tribal Welfare Filling up of 01 (one) post of Junior Research Officer in Level 6 of the Pay Matrix (Rs. 35,400-1,12,400/-) by Promotion plus Deputation mode. as per notice 14-12-2026 .pdf",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-900-vac.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Directorate of Tribal Welfare Filling up of 01 (one) post of Junior Research Officer in Level 6 of the Pay Matrix (Rs. 35,400-1,12,400/-) by Promotion plus Deputation mode. as per notice 14-12-2026 .pdf",
+      "context": "5 Directorate of Tribal Welfare Filling up of 01 (one) post of Junior Research Officer in Level 6 of the Pay Matrix (Rs. 35,400-1,12,400/-) by Promotion plus Deputation mode. as per notice 14-12-2026 .pdf",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "2db85d5602f0abb52502",
-      "title": "5 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
+      "title": "6 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-899-New%20Doc%2012-10-2026%2012.28.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
+      "context": "6 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "fa58f7e15aa75d6fb91f",
-      "title": "6 Directorate of Agriculture Filling Up of 05 Posts of Assistant Director (Agriculture) in Level - 07 on Deputation Basis - Reg as per notice 08-12-2026 .pdf",
+      "title": "7 Directorate of Agriculture Filling Up of 05 Posts of Assistant Director (Agriculture) in Level - 07 on Deputation Basis - Reg as per notice 08-12-2026 .pdf",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-898-AGRI-4010.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Directorate of Agriculture Filling Up of 05 Posts of Assistant Director (Agriculture) in Level - 07 on Deputation Basis - Reg as per notice 08-12-2026 .pdf",
+      "context": "7 Directorate of Agriculture Filling Up of 05 Posts of Assistant Director (Agriculture) in Level - 07 on Deputation Basis - Reg as per notice 08-12-2026 .pdf",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "fee8b4359a92ef890cc8",
-      "title": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf",
+      "title": "8 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf",
       "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-897-Senior%20Resident%20Advertisement.pdf",
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf",
+      "context": "8 ANIIMS ANIIMS, Sri Vijaya Puram invites application for the Hybrid Interview for the various posts (Senior Resident) as per notification 08-12-2026 .pdf"
+    },
+    {
+      "id": "62c23f12cdd86cfb8f52",
+      "title": "9 ANIIMS ANIIMS, Sri Vijaya Puram invites applications in the prescribed format from Indian Nationals for various posts under the ICMR-funded research project TARANG-AI as per notice 04-12-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-896-Advertisement_TAFinal.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "9 ANIIMS ANIIMS, Sri Vijaya Puram invites applications in the prescribed format from Indian Nationals for various posts under the ICMR-funded research project TARANG-AI as per notice 04-12-2026 .pdf"
+    },
+    {
+      "id": "46a4fd7e5fda624a40a0",
+      "title": "10 ANIIMS Recruitment to Super Specialty Faculty Posts (Group A) on Contractual/Deputation Basis in Various Departments of ANIIMS, Sri Vijaya Puram as per notice 03-12-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-895-Faculty%20Add.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "10 ANIIMS Recruitment to Super Specialty Faculty Posts (Group A) on Contractual/Deputation Basis in Various Departments of ANIIMS, Sri Vijaya Puram as per notice 03-12-2026 .pdf"
+    },
+    {
+      "id": "fdf80f1f07b238a35515",
+      "title": "11 Port Management Board Port Management Board Invites Applications for Store Keeper (Group C) Post on Deputation as per notification 01-12-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-894-1971-20261201143239_organized.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "11 Port Management Board Port Management Board Invites Applications for Store Keeper (Group C) Post on Deputation as per notification 01-12-2026 .pdf"
+    },
+    {
+      "id": "0665c8e8c496958e1d51",
+      "title": "12 District Child Protection Unit Vacancy Notice for the various post(s) in Specialized Adoption Agency (SAA) under Mission Vatsalya, NM Andaman District as per notice 26-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-893-Vacancy%20Notice%20for%20the%20verious%20post%20in%20SAA.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "12 District Child Protection Unit Vacancy Notice for the various post(s) in Specialized Adoption Agency (SAA) under Mission Vatsalya, NM Andaman District as per notice 26-11-2026 .pdf"
+    },
+    {
+      "id": "04402973b165b833936d",
+      "title": "13 District Child Protection Unit Vacancy Notice: Nurse, Doctor (Part-Time), Ayahs and Chowkidar Recruitment under Mission Vatsalya Scheme, Mayabunder as per notice 26-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-892-Publication%20of%20Vacancy%20notice....pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "13 District Child Protection Unit Vacancy Notice: Nurse, Doctor (Part-Time), Ayahs and Chowkidar Recruitment under Mission Vatsalya Scheme, Mayabunder as per notice 26-11-2026 .pdf"
+    },
+    {
+      "id": "dcc7143543abd61ee285",
+      "title": "14 Forest Department Vacancy Notice - Mazdoor Recruitment under Nicobar Division, Department of Environment and Forests, Andaman and Nicobar Administration as per notice 26-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-891-Final%20vacancy%20notice%20Mazdoor.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "14 Forest Department Vacancy Notice - Mazdoor Recruitment under Nicobar Division, Department of Environment and Forests, Andaman and Nicobar Administration as per notice 26-11-2026 .pdf"
+    },
+    {
+      "id": "3e69467e4d0c6d817af5",
+      "title": "15 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. (Hindi) as per notice 20-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-889-VELU-FOLDER_20261120_143122.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "15 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. (Hindi) as per notice 20-11-2026 .pdf"
+    },
+    {
+      "id": "04aa92f4d45ad9955285",
+      "title": "16 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . (Hindi) as per notice 20-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-888-VELU-FOLDER_20261120_142701.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "16 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . (Hindi) as per notice 20-11-2026 .pdf"
+    },
+    {
+      "id": "e112013248c0a9214d02",
+      "title": "17 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . as per notice 19-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-886-Vacancy%20Circular%20of%20Sr.%20Architect.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "17 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . as per notice 19-11-2026 .pdf"
+    },
+    {
+      "id": "9b72050a0899264fd9ac",
+      "title": "18 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. as per notice 19-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-885-Vacancy%20Circular%20of%20Architect.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "18 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. as per notice 19-11-2026 .pdf"
+    },
+    {
+      "id": "3bb6b8c99800f3ff5b69",
+      "title": "19 Deputy Secretary (PWD) Vacancy Circular for appointment of Executive Engineer (Civil) in Andaman Public Works Department, AN Administration on deputation (ISTC) basis initially for a period of 02 years. as per notice 19-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-884-vacancy%20circular.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "19 Deputy Secretary (PWD) Vacancy Circular for appointment of Executive Engineer (Civil) in Andaman Public Works Department, AN Administration on deputation (ISTC) basis initially for a period of 02 years. as per notice 19-11-2026 .pdf"
+    },
+    {
+      "id": "8d11daac7440b1f298a5",
+      "title": "20 Deputy Secretary (Shipping) Filling up of one post of Deputy Director (Shipping Services) in the Directorate of Shipping Services under Andaman &amp; Nicobar Administration on deputation basis for a period of Three (03) years. as per notice 18-11-",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-884-VACANCY%20CIRCULAR%20for%20Deputation%20of%20DDShipping%20Services.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "20 Deputy Secretary (Shipping) Filling up of one post of Deputy Director (Shipping Services) in the Directorate of Shipping Services under Andaman &amp; Nicobar Administration on deputation basis for a period of Three (03) years. as per notice 18-11-2026 .pdf"
+    },
+    {
+      "id": "a2ed664d607655f60da1",
+      "title": "21 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites applications for the One (01) vacant position of Lady Medical Officer on CONTRACT BASIS for one year as per notice 11-11-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-883-Lady%20Medical%20Officer-Add.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "21 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites applications for the One (01) vacant position of Lady Medical Officer on CONTRACT BASIS for one year as per notice 11-11-2026 .pdf"
+    },
+    {
+      "id": "529448183a6b21d96065",
+      "title": "22 ANIIDCO Applications invited for engagement of Consultant (Public Relations Officer), The Last date for submission of application extended upto 30/10/2026 as per notice 27-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-881-ANIIDCO_PRO.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "22 ANIIDCO Applications invited for engagement of Consultant (Public Relations Officer), The Last date for submission of application extended upto 30/10/2026 as per notice 27-10-2026 .pdf"
+    },
+    {
+      "id": "57342090aaec8833feb4",
+      "title": "23 Deputy Director (AYUSH) Recruitment Advertisment for the post of MO cum CHO as per notice 19-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-880-Vaccancy%20Notice.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "23 Deputy Director (AYUSH) Recruitment Advertisment for the post of MO cum CHO as per notice 19-10-2026 .pdf"
+    },
+    {
+      "id": "fc3c083364270adde0fd",
+      "title": "24 ANIIDCO Applications invited for engagement of Consultant (Public Relation Officer), Last date for submission of application 25/10/2026.(5:00 PM) as per notice 16-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-879-Application%20format%20%20Vacancy%20notice_Hindi%20English.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "24 ANIIDCO Applications invited for engagement of Consultant (Public Relation Officer), Last date for submission of application 25/10/2026.(5:00 PM) as per notice 16-10-2026 .pdf"
+    },
+    {
+      "id": "80a9c045ece3c46e06d9",
+      "title": "25 Directorate of Disaster Management Hiring of 02 Nos. District Consultant (DM) on Contract basis in the Directorate of Disaster Management, one each for each District of Andaman and Nicobar Administration. as per notice 15-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-878-vac.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "25 Directorate of Disaster Management Hiring of 02 Nos. District Consultant (DM) on Contract basis in the Directorate of Disaster Management, one each for each District of Andaman and Nicobar Administration. as per notice 15-10-2026 .pdf"
+    },
+    {
+      "id": "58e99991e760fdf53c1f",
+      "title": "26 Directorate of Health Services Online interview for the post Specialists in different specialty on contractual basis under Andaman and Nicobar Health Department as per notice 07-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-877-Advertisement-OnlineInterview-Sepcialists.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "26 Directorate of Health Services Online interview for the post Specialists in different specialty on contractual basis under Andaman and Nicobar Health Department as per notice 07-10-2026 .pdf"
+    },
+    {
+      "id": "0569a1d07eb3791df2a8",
+      "title": "27 DHS, NMA Recruitment Notice for Various Posts DHS, North and Middle Andaman as per notice 07-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-876-Details%20Recruitment%20Notice%20Portal.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "27 DHS, NMA Recruitment Notice for Various Posts DHS, North and Middle Andaman as per notice 07-10-2026 .pdf"
+    },
+    {
+      "id": "706b23ad461db684ab87",
+      "title": "28 Deputy Secretary (PWD) Vacancy Circular for appointment of Superintending Engineer in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 03 years. as per notice 06-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-875-SE%20Vacancy%20%20and%20Biodata.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "28 Deputy Secretary (PWD) Vacancy Circular for appointment of Superintending Engineer in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 03 years. as per notice 06-10-2026 .pdf"
+    },
+    {
+      "id": "e039f1fc4c0fbc7823ef",
+      "title": "29 Port Management Board Vacancy Notice for filling up of 02 Posts of Inland Vessel Surveyor on Contract of 01 (One) year as per notice 01-10-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-874-Uploading%20of%20Vacancy%20Notice%20I%20V%20Surveyor.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "29 Port Management Board Vacancy Notice for filling up of 02 Posts of Inland Vessel Surveyor on Contract of 01 (One) year as per notice 01-10-2026 .pdf"
+    },
+    {
+      "id": "f232e40f16728580bc80",
+      "title": "30 Directorate of Industries Filling up 01 post of Assistant Director (Technical) under Directorate of Industries, AN Administration on promotion/deputation basis as per notice 28-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-873-filling%20up%20of%20AD%20T%20of%20the%20directorate%20of%20industries.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "30 Directorate of Industries Filling up 01 post of Assistant Director (Technical) under Directorate of Industries, AN Administration on promotion/deputation basis as per notice 28-09-2026 .pdf"
+    },
+    {
+      "id": "0589e0ce8fe540b2ee44",
+      "title": "31 District industries Centre Vacancy Circular for appointment/filling up of 02 (two) sanctioned post of Industries Promotion Officer, under the establishment of District Industries Centre, SVP on Deputation basis. as per notice 23-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-872-vancancy%20circular.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "31 District industries Centre Vacancy Circular for appointment/filling up of 02 (two) sanctioned post of Industries Promotion Officer, under the establishment of District Industries Centre, SVP on Deputation basis. as per notice 23-09-2026 .pdf"
+    },
+    {
+      "id": "8f2b8552908fcec00af7",
+      "title": "32 ANIIDCO Applications invited for engagement of Senior Consultant (Urban Planning /Design/ Mobility Expert - Part Time). The last date for submission of application is 28/09/2026. 28/09/2026. 17-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-871-Advertisement%20of%20Sr.%20Consultant.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "32 ANIIDCO Applications invited for engagement of Senior Consultant (Urban Planning /Design/ Mobility Expert - Part Time). The last date for submission of application is 28/09/2026. 28/09/2026. 17-09-2026 .pdf"
+    },
+    {
+      "id": "b20eac9d4fb21d63297e",
+      "title": "33 NM Andaman District Vacancy notice under IRCAs, NM Andaman District as per notice 16-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-870-vac.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "33 NM Andaman District Vacancy notice under IRCAs, NM Andaman District as per notice 16-09-2026 .pdf"
+    },
+    {
+      "id": "b4cf75620da70cc89c3f",
+      "title": "34 Office of The Food Safety Commissioner Filling up of 02 (Two) post of Laboratory Assistant (Food Lab) in Level-3 of the Pay Matrix (Rs. 21700-69100) by Deputation/Promotion. as per notice 15-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-869-Deputation.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "34 Office of The Food Safety Commissioner Filling up of 02 (Two) post of Laboratory Assistant (Food Lab) in Level-3 of the Pay Matrix (Rs. 21700-69100) by Deputation/Promotion. as per notice 15-09-2026 .pdf"
+    },
+    {
+      "id": "ff3e70ee0d9625edb8e4",
+      "title": "35 Department of Fisheries (DoF), GOI Deputy Director (Civil Engineering) Recruitment on Deputation Basis CICEF Bengaluru as per notice 14-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-868-Fisheries-20260914144418.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "35 Department of Fisheries (DoF), GOI Deputy Director (Civil Engineering) Recruitment on Deputation Basis CICEF Bengaluru as per notice 14-09-2026 .pdf"
+    },
+    {
+      "id": "f0983d8a9c241ec305fa",
+      "title": "36 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites application for the Hybrid Interview for the post of Senior Resident/ Demonstrator on Contractual basis in ANIIMS, Sri Vijaya Puram. as per notice ",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-867-SR%20Advertisement.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "36 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites application for the Hybrid Interview for the post of Senior Resident/ Demonstrator on Contractual basis in ANIIMS, Sri Vijaya Puram. as per notice 14-09-2026 .pdf"
+    },
+    {
+      "id": "28adbd9f7d93babcd6c5",
+      "title": "37 ANIIMS Advertisement for Medical Superintendent posts on Contract /Deputation Basis as per notice 14-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-866-Medical%20Superintendent-Final%20Add.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "37 ANIIMS Advertisement for Medical Superintendent posts on Contract /Deputation Basis as per notice 14-09-2026 .pdf"
+    },
+    {
+      "id": "e59aad5af58b2c5137e0",
+      "title": "38 DCPU, DC OFFICE, NICOBAR DISTRICT. APPLICANTS ARE INVITED TO APPLY FOR VARIOUS VACANT POSTS AT DISTRICT CHILD PROTECTION UNIT AND SPECIALIZED ADOPTION AGENCY UNDER MISSION VATSALYA, PURELY ON A CONTRACTUAL BASIS as per notice 09-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-865-Vacancy%20Notice%2030-09-2026.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "38 DCPU, DC OFFICE, NICOBAR DISTRICT. APPLICANTS ARE INVITED TO APPLY FOR VARIOUS VACANT POSTS AT DISTRICT CHILD PROTECTION UNIT AND SPECIALIZED ADOPTION AGENCY UNDER MISSION VATSALYA, PURELY ON A CONTRACTUAL BASIS as per notice 09-09-2026 .pdf"
+    },
+    {
+      "id": "6c7f0fad75ae2170566a",
+      "title": "39 DCPU, South Andaman Vacancy Notice under Mission Vatsalya Scheme as per notice 09-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-864-DC%20Vacancy%20Notice-20260909111011.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "39 DCPU, South Andaman Vacancy Notice under Mission Vatsalya Scheme as per notice 09-09-2026 .pdf"
+    },
+    {
+      "id": "68d3f895f7cbae3dea0d",
+      "title": "40 DHS, Nicobar District APPLICATIONS INVITED FROM THE QUALIFIED CANDIDATE FOR RECRUITMENT OF BELOW MENTIONED VACANCIES PURELY ON CONTRACTUAL BASIS UNDER DHS NICOBAR (NHM) as per notice 09-09-2026 .pdf",
+      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-863-Vacancy%20Notice%20-%20NHM.pdf",
+      "organization": "Andaman and Nicobar Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "40 DHS, Nicobar District APPLICATIONS INVITED FROM THE QUALIFIED CANDIDATE FOR RECRUITMENT OF BELOW MENTIONED VACANCIES PURELY ON CONTRACTUAL BASIS UNDER DHS NICOBAR (NHM) as per notice 09-09-2026 .pdf"
+    },
+    {
+      "id": "43323ab8b771014a01e4",
+      "title": "1 Department of Social Welfare / Women and Child Development : Advertisement of the various post on short term contract basis 18/12/2026 28/12/2026 View (2 MB)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612241839128107.pdf",
+      "organization": "DNH and DD Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Department of Social Welfare / Women and Child Development : Advertisement of the various post on short term contract basis 18/12/2026 28/12/2026 View (2 MB)",
       "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "nth and will be the last date of application for monthly cycle.  Interested eligible candidates should send their application in the prescribed format (available at official website of Andaman & Nicobar Admin"
-        },
         "eligibility": {
           "page": 1,
-          "excerpt": "he following posts. Eligibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in"
-        },
-        "fee": {
-          "page": 1,
-          "excerpt": "y a non -refundable application fee of Rs. 500/ - (Rupees Five Hundred Only) Details of online Fee submission Bank: State Bank of India Name of the Department Designation: Senior Residents/ Demonstrator No. of Posts"
+          "excerpt": "na! certificates of educational qualification, experience certificates and other relevant documents along with one set of self-attested photocopies. Date :- 28112/2026, Time :- 09:30 AM onwards . _ O/o The Director cum Deputy"
         },
         "pay": {
           "page": 1,
-          "excerpt": "gibility Criteria & Remuneration: Sl.No For the Post/Design ation Essential Qualification experience Payments and Emoluments 1. Senior Resident/ Demonstrator Teachers Eligibility Qualification s in Medical Instit"
+          "excerpt": "ponent Name of Post Salary(ln Rs.) No. ofPosts Place ofVacancy 1 DNH & Daman Mission Vatsalaya Child Care lnstitutions (ccr) Counseller 23170 02 DNH (01) &Daman (01) Daman MissionVatsalaya Child Carelnstitu"
+        },
+        "age": {
+          "page": 2,
+          "excerpt": "- 1 . The desirable age limit for applicants is 18 to 40 years. However, candidates having experience of working in the social welfare and women & child Development Department may be considered up to the age o"
+        },
+        "vacancies": {
+          "page": 2,
+          "excerpt": "view. 4. The actual number of vacancies may vary as per requirement of the Department. The place of posting shall also be decided at the discretion of the Department, based on rts requirements. 5. The Department of Soci"
+        },
+        "deadline": {
+          "page": 4,
+          "excerpt": "f Birth 7 Age as on last date of Application Tick r/ in the below boxes Iica b leasa 8 Gender Q Male O Femate Q Transgender I Caste catego ry(Whether SC/ ST/ OBC O sc Csr C oBcO rws C crxeRel 10 Marital Status"
         }
       },
       "deadlineHint": null,
       "extraction": "extracted"
     },
     {
-      "id": "62c23f12cdd86cfb8f52",
-      "title": "8 ANIIMS ANIIMS, Sri Vijaya Puram invites applications in the prescribed format from Indian Nationals for various posts under the ICMR-funded research project TARANG-AI as per notice 04-12-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-896-Advertisement_TAFinal.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "8 ANIIMS ANIIMS, Sri Vijaya Puram invites applications in the prescribed format from Indian Nationals for various posts under the ICMR-funded research project TARANG-AI as per notice 04-12-2026 .pdf"
-    },
-    {
-      "id": "46a4fd7e5fda624a40a0",
-      "title": "9 ANIIMS Recruitment to Super Specialty Faculty Posts (Group A) on Contractual/Deputation Basis in Various Departments of ANIIMS, Sri Vijaya Puram as per notice 03-12-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-895-Faculty%20Add.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "9 ANIIMS Recruitment to Super Specialty Faculty Posts (Group A) on Contractual/Deputation Basis in Various Departments of ANIIMS, Sri Vijaya Puram as per notice 03-12-2026 .pdf"
-    },
-    {
-      "id": "fdf80f1f07b238a35515",
-      "title": "10 Port Management Board Port Management Board Invites Applications for Store Keeper (Group C) Post on Deputation as per notification 01-12-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-894-1971-20261201143239_organized.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "10 Port Management Board Port Management Board Invites Applications for Store Keeper (Group C) Post on Deputation as per notification 01-12-2026 .pdf"
-    },
-    {
-      "id": "0665c8e8c496958e1d51",
-      "title": "11 District Child Protection Unit Vacancy Notice for the various post(s) in Specialized Adoption Agency (SAA) under Mission Vatsalya, NM Andaman District as per notice 26-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-893-Vacancy%20Notice%20for%20the%20verious%20post%20in%20SAA.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "11 District Child Protection Unit Vacancy Notice for the various post(s) in Specialized Adoption Agency (SAA) under Mission Vatsalya, NM Andaman District as per notice 26-11-2026 .pdf"
-    },
-    {
-      "id": "04402973b165b833936d",
-      "title": "12 District Child Protection Unit Vacancy Notice: Nurse, Doctor (Part-Time), Ayahs and Chowkidar Recruitment under Mission Vatsalya Scheme, Mayabunder as per notice 26-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-892-Publication%20of%20Vacancy%20notice....pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "12 District Child Protection Unit Vacancy Notice: Nurse, Doctor (Part-Time), Ayahs and Chowkidar Recruitment under Mission Vatsalya Scheme, Mayabunder as per notice 26-11-2026 .pdf"
-    },
-    {
-      "id": "dcc7143543abd61ee285",
-      "title": "13 Forest Department Vacancy Notice - Mazdoor Recruitment under Nicobar Division, Department of Environment and Forests, Andaman and Nicobar Administration as per notice 26-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-891-Final%20vacancy%20notice%20Mazdoor.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "13 Forest Department Vacancy Notice - Mazdoor Recruitment under Nicobar Division, Department of Environment and Forests, Andaman and Nicobar Administration as per notice 26-11-2026 .pdf"
-    },
-    {
-      "id": "3e69467e4d0c6d817af5",
-      "title": "14 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. (Hindi) as per notice 20-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-889-VELU-FOLDER_20261120_143122.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "14 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. (Hindi) as per notice 20-11-2026 .pdf"
-    },
-    {
-      "id": "04aa92f4d45ad9955285",
-      "title": "15 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . (Hindi) as per notice 20-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-888-VELU-FOLDER_20261120_142701.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "15 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . (Hindi) as per notice 20-11-2026 .pdf"
-    },
-    {
-      "id": "e112013248c0a9214d02",
-      "title": "16 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . as per notice 19-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-886-Vacancy%20Circular%20of%20Sr.%20Architect.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "16 Deputy Secretary (PWD) Vacancy Circular for appointment of Sr. Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis . as per notice 19-11-2026 .pdf"
-    },
-    {
-      "id": "9b72050a0899264fd9ac",
-      "title": "17 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. as per notice 19-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-885-Vacancy%20Circular%20of%20Architect.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "17 Deputy Secretary (PWD) Vacancy Circular for appointment of Architect in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 02 years. as per notice 19-11-2026 .pdf"
-    },
-    {
-      "id": "3bb6b8c99800f3ff5b69",
-      "title": "18 Deputy Secretary (PWD) Vacancy Circular for appointment of Executive Engineer (Civil) in Andaman Public Works Department, AN Administration on deputation (ISTC) basis initially for a period of 02 years. as per notice 19-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-884-vacancy%20circular.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "18 Deputy Secretary (PWD) Vacancy Circular for appointment of Executive Engineer (Civil) in Andaman Public Works Department, AN Administration on deputation (ISTC) basis initially for a period of 02 years. as per notice 19-11-2026 .pdf"
-    },
-    {
-      "id": "8d11daac7440b1f298a5",
-      "title": "19 Deputy Secretary (Shipping) Filling up of one post of Deputy Director (Shipping Services) in the Directorate of Shipping Services under Andaman &amp; Nicobar Administration on deputation basis for a period of Three (03) years. as per notice 18-11-",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-884-VACANCY%20CIRCULAR%20for%20Deputation%20of%20DDShipping%20Services.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "19 Deputy Secretary (Shipping) Filling up of one post of Deputy Director (Shipping Services) in the Directorate of Shipping Services under Andaman &amp; Nicobar Administration on deputation basis for a period of Three (03) years. as per notice 18-11-2026 .pdf"
-    },
-    {
-      "id": "a2ed664d607655f60da1",
-      "title": "20 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites applications for the One (01) vacant position of Lady Medical Officer on CONTRACT BASIS for one year as per notice 11-11-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-883-Lady%20Medical%20Officer-Add.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "20 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites applications for the One (01) vacant position of Lady Medical Officer on CONTRACT BASIS for one year as per notice 11-11-2026 .pdf"
-    },
-    {
-      "id": "529448183a6b21d96065",
-      "title": "21 ANIIDCO Applications invited for engagement of Consultant (Public Relations Officer), The Last date for submission of application extended upto 30/10/2026 as per notice 27-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-881-ANIIDCO_PRO.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "21 ANIIDCO Applications invited for engagement of Consultant (Public Relations Officer), The Last date for submission of application extended upto 30/10/2026 as per notice 27-10-2026 .pdf"
-    },
-    {
-      "id": "57342090aaec8833feb4",
-      "title": "22 Deputy Director (AYUSH) Recruitment Advertisment for the post of MO cum CHO as per notice 19-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-880-Vaccancy%20Notice.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "22 Deputy Director (AYUSH) Recruitment Advertisment for the post of MO cum CHO as per notice 19-10-2026 .pdf"
-    },
-    {
-      "id": "fc3c083364270adde0fd",
-      "title": "23 ANIIDCO Applications invited for engagement of Consultant (Public Relation Officer), Last date for submission of application 25/10/2026.(5:00 PM) as per notice 16-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-879-Application%20format%20%20Vacancy%20notice_Hindi%20English.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "23 ANIIDCO Applications invited for engagement of Consultant (Public Relation Officer), Last date for submission of application 25/10/2026.(5:00 PM) as per notice 16-10-2026 .pdf"
-    },
-    {
-      "id": "80a9c045ece3c46e06d9",
-      "title": "24 Directorate of Disaster Management Hiring of 02 Nos. District Consultant (DM) on Contract basis in the Directorate of Disaster Management, one each for each District of Andaman and Nicobar Administration. as per notice 15-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-878-vac.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "24 Directorate of Disaster Management Hiring of 02 Nos. District Consultant (DM) on Contract basis in the Directorate of Disaster Management, one each for each District of Andaman and Nicobar Administration. as per notice 15-10-2026 .pdf"
-    },
-    {
-      "id": "58e99991e760fdf53c1f",
-      "title": "25 Directorate of Health Services Online interview for the post Specialists in different specialty on contractual basis under Andaman and Nicobar Health Department as per notice 07-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-877-Advertisement-OnlineInterview-Sepcialists.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "25 Directorate of Health Services Online interview for the post Specialists in different specialty on contractual basis under Andaman and Nicobar Health Department as per notice 07-10-2026 .pdf"
-    },
-    {
-      "id": "0569a1d07eb3791df2a8",
-      "title": "26 DHS, NMA Recruitment Notice for Various Posts DHS, North and Middle Andaman as per notice 07-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-876-Details%20Recruitment%20Notice%20Portal.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "26 DHS, NMA Recruitment Notice for Various Posts DHS, North and Middle Andaman as per notice 07-10-2026 .pdf"
-    },
-    {
-      "id": "706b23ad461db684ab87",
-      "title": "27 Deputy Secretary (PWD) Vacancy Circular for appointment of Superintending Engineer in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 03 years. as per notice 06-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-875-SE%20Vacancy%20%20and%20Biodata.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "27 Deputy Secretary (PWD) Vacancy Circular for appointment of Superintending Engineer in Andaman Public Works Department, AN Administration on deputation (ISTC) basis for a period of 03 years. as per notice 06-10-2026 .pdf"
-    },
-    {
-      "id": "e039f1fc4c0fbc7823ef",
-      "title": "28 Port Management Board Vacancy Notice for filling up of 02 Posts of Inland Vessel Surveyor on Contract of 01 (One) year as per notice 01-10-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-874-Uploading%20of%20Vacancy%20Notice%20I%20V%20Surveyor.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "28 Port Management Board Vacancy Notice for filling up of 02 Posts of Inland Vessel Surveyor on Contract of 01 (One) year as per notice 01-10-2026 .pdf"
-    },
-    {
-      "id": "f232e40f16728580bc80",
-      "title": "29 Directorate of Industries Filling up 01 post of Assistant Director (Technical) under Directorate of Industries, AN Administration on promotion/deputation basis as per notice 28-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-873-filling%20up%20of%20AD%20T%20of%20the%20directorate%20of%20industries.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "29 Directorate of Industries Filling up 01 post of Assistant Director (Technical) under Directorate of Industries, AN Administration on promotion/deputation basis as per notice 28-09-2026 .pdf"
-    },
-    {
-      "id": "0589e0ce8fe540b2ee44",
-      "title": "30 District industries Centre Vacancy Circular for appointment/filling up of 02 (two) sanctioned post of Industries Promotion Officer, under the establishment of District Industries Centre, SVP on Deputation basis. as per notice 23-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-872-vancancy%20circular.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "30 District industries Centre Vacancy Circular for appointment/filling up of 02 (two) sanctioned post of Industries Promotion Officer, under the establishment of District Industries Centre, SVP on Deputation basis. as per notice 23-09-2026 .pdf"
-    },
-    {
-      "id": "8f2b8552908fcec00af7",
-      "title": "31 ANIIDCO Applications invited for engagement of Senior Consultant (Urban Planning /Design/ Mobility Expert - Part Time). The last date for submission of application is 28/09/2026. 28/09/2026. 17-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-871-Advertisement%20of%20Sr.%20Consultant.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "31 ANIIDCO Applications invited for engagement of Senior Consultant (Urban Planning /Design/ Mobility Expert - Part Time). The last date for submission of application is 28/09/2026. 28/09/2026. 17-09-2026 .pdf"
-    },
-    {
-      "id": "b20eac9d4fb21d63297e",
-      "title": "32 NM Andaman District Vacancy notice under IRCAs, NM Andaman District as per notice 16-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-870-vac.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "32 NM Andaman District Vacancy notice under IRCAs, NM Andaman District as per notice 16-09-2026 .pdf"
-    },
-    {
-      "id": "b4cf75620da70cc89c3f",
-      "title": "33 Office of The Food Safety Commissioner Filling up of 02 (Two) post of Laboratory Assistant (Food Lab) in Level-3 of the Pay Matrix (Rs. 21700-69100) by Deputation/Promotion. as per notice 15-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-869-Deputation.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "33 Office of The Food Safety Commissioner Filling up of 02 (Two) post of Laboratory Assistant (Food Lab) in Level-3 of the Pay Matrix (Rs. 21700-69100) by Deputation/Promotion. as per notice 15-09-2026 .pdf"
-    },
-    {
-      "id": "ff3e70ee0d9625edb8e4",
-      "title": "34 Department of Fisheries (DoF), GOI Deputy Director (Civil Engineering) Recruitment on Deputation Basis CICEF Bengaluru as per notice 14-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-868-Fisheries-20260914144418.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "34 Department of Fisheries (DoF), GOI Deputy Director (Civil Engineering) Recruitment on Deputation Basis CICEF Bengaluru as per notice 14-09-2026 .pdf"
-    },
-    {
-      "id": "f0983d8a9c241ec305fa",
-      "title": "35 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites application for the Hybrid Interview for the post of Senior Resident/ Demonstrator on Contractual basis in ANIIMS, Sri Vijaya Puram. as per notice ",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-867-SR%20Advertisement.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "35 ANIIMS Andaman and Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram invites application for the Hybrid Interview for the post of Senior Resident/ Demonstrator on Contractual basis in ANIIMS, Sri Vijaya Puram. as per notice 14-09-2026 .pdf"
-    },
-    {
-      "id": "28adbd9f7d93babcd6c5",
-      "title": "36 ANIIMS Advertisement for Medical Superintendent posts on Contract /Deputation Basis as per notice 14-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-866-Medical%20Superintendent-Final%20Add.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "36 ANIIMS Advertisement for Medical Superintendent posts on Contract /Deputation Basis as per notice 14-09-2026 .pdf"
-    },
-    {
-      "id": "e59aad5af58b2c5137e0",
-      "title": "37 DCPU, DC OFFICE, NICOBAR DISTRICT. APPLICANTS ARE INVITED TO APPLY FOR VARIOUS VACANT POSTS AT DISTRICT CHILD PROTECTION UNIT AND SPECIALIZED ADOPTION AGENCY UNDER MISSION VATSALYA, PURELY ON A CONTRACTUAL BASIS as per notice 09-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-865-Vacancy%20Notice%2030-09-2026.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "37 DCPU, DC OFFICE, NICOBAR DISTRICT. APPLICANTS ARE INVITED TO APPLY FOR VARIOUS VACANT POSTS AT DISTRICT CHILD PROTECTION UNIT AND SPECIALIZED ADOPTION AGENCY UNDER MISSION VATSALYA, PURELY ON A CONTRACTUAL BASIS as per notice 09-09-2026 .pdf"
-    },
-    {
-      "id": "6c7f0fad75ae2170566a",
-      "title": "38 DCPU, South Andaman Vacancy Notice under Mission Vatsalya Scheme as per notice 09-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-864-DC%20Vacancy%20Notice-20260909111011.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "38 DCPU, South Andaman Vacancy Notice under Mission Vatsalya Scheme as per notice 09-09-2026 .pdf"
-    },
-    {
-      "id": "68d3f895f7cbae3dea0d",
-      "title": "39 DHS, Nicobar District APPLICATIONS INVITED FROM THE QUALIFIED CANDIDATE FOR RECRUITMENT OF BELOW MENTIONED VACANCIES PURELY ON CONTRACTUAL BASIS UNDER DHS NICOBAR (NHM) as per notice 09-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-863-Vacancy%20Notice%20-%20NHM.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "39 DHS, Nicobar District APPLICATIONS INVITED FROM THE QUALIFIED CANDIDATE FOR RECRUITMENT OF BELOW MENTIONED VACANCIES PURELY ON CONTRACTUAL BASIS UNDER DHS NICOBAR (NHM) as per notice 09-09-2026 .pdf"
-    },
-    {
-      "id": "3a014e4136fa25365af8",
-      "title": "40 Directorate of RD,PRIs,ULBs Applications are invited for the post of Young Professional under DDUGKY Scheme for State level at Directorate under DDUGKY scheme. as per notice 08-09-2026 .pdf",
-      "url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-862-Vacancy%20Notice%20with%20Covering%20letter.pdf",
-      "organization": "Andaman and Nicobar Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "40 Directorate of RD,PRIs,ULBs Applications are invited for the post of Young Professional under DDUGKY Scheme for State level at Directorate under DDUGKY scheme. as per notice 08-09-2026 .pdf"
-    },
-    {
       "id": "86315d4ab82d82b021c5",
-      "title": "1 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "title": "3 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261221866264750.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "context": "3 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "evidence": {
         "eligibility": {
           "page": 1,
@@ -1401,12 +1411,12 @@
     },
     {
       "id": "06c3a1731e3347109728",
-      "title": "2 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
+      "title": "4 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612211382091362.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
+      "context": "4 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
       "evidence": {
         "deadline": {
           "page": 1,
@@ -1535,6 +1545,24 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
+    },
+    {
+      "id": "9c57664d5e3c9e6ed966",
+      "title": "Advertisement (English) ( 3.21 MB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797325383_document435.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "7 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Closed Temporary Posts Advertisement (English) ( 3.21 MB) View Download Notice of Cancellation ( 202.63 KB) View Download"
+    },
+    {
+      "id": "139fb34e3de472103ccd",
+      "title": "Notice of Cancellation ( 202.63 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798115618_docscanner24dec20264-20pm.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "7 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Closed Temporary Posts Advertisement (English) ( 3.21 MB) View Download Notice of Cancellation ( 202.63 KB) View Download"
     },
     {
       "id": "750defb7b69bff9d5d43",
@@ -1676,33 +1704,6 @@
       "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
       "url": "https://www.ibps.in/index.php/services",
       "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "5eaa15ee3fff82dde017",
-      "title": "Vacancies Vacancies",
-      "url": "https://www.indiapost.gov.in/vacancies",
-      "organization": "IndiaPost",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "b4d5ce3e5595ee351027",
-      "title": "Gazette Notifications Gazette Notifications",
-      "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
-      "organization": "IndiaPost",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "51e99996ef2ff18d5db5",
-      "title": "Recruitment Rules Recruitment Rules",
-      "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
-      "organization": "IndiaPost",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
@@ -2002,15 +2003,7 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {
-        "eligibility": {
-          "page": 3,
-          "excerpt": " to be enclosed) 7. Educational Qualification : 8. Details of knowledge in Computer : 9. Brief Particulars of Experience with : nature of duties performed (starting from last appointment) Sl.No. Name of the Ministry / Dept. P"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
+      "context": ""
     },
     {
       "id": "80fc84d59bd236906ad9",
