@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-25T08:56:13.965105+00:00",
-  "noticeCount": 174,
+  "checked": "2026-12-26T08:34:53.743878+00:00",
+  "noticeCount": 182,
   "sources": [
     {
       "name": "UPSC",
@@ -120,18 +120,18 @@
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
-      "count": 2,
-      "errors": []
+      "count": 7,
+      "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>",
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      ]
     },
     {
       "name": "IndiaPost",
       "url": "https://www.indiapost.gov.in/",
-      "status": "fetch failed",
-      "count": 0,
-      "errors": [
-        "HTTPError: HTTP Error 503: Backend fetch failed",
-        "TimeoutError: The read operation timed out"
-      ]
+      "status": "review required",
+      "count": 3,
+      "errors": []
     },
     {
       "name": "Andhra Pradesh PSC",
@@ -139,7 +139,7 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
         "URLError: <urlopen error timed out>"
       ]
     },
@@ -209,8 +209,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -497,10 +497,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Advertisement No NIRDH/15(01)/2026 (eoffice no 286635) for the positions of Consultant (Scientific-Non Medical) and Consultant (Scientific Non Medical) - IT at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 5, 2027 Advertisement (English) ( 418.50 KB) View Download",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "5 Advertisement No NIRDH/15(01)/2026 (eoffice no 286635) for the positions of Consultant (Scientific-Non Medical) and Consultant (Scientific Non Medical) - IT at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 5, 2027 Advertisement (English) ( 418.50 KB) View Download"
     },
     {
       "id": "379cb635b9969ed0679f",
@@ -809,6 +806,72 @@
       "context": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More"
     },
     {
+      "id": "1ac7930fbb8685e302f2",
+      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "evidence": {
+        "fee": {
+          "page": 1,
+          "excerpt": "-07-2026 Payment of Application Fees/Intimation Charges (Online) 01-07-2026 to 21-07-2026 Edit window for Modification of Application by Candidates (will be notified on Official IBPS website) For 2 days after closin"
+        },
+        "eligibility": {
+          "page": 2,
+          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 5 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
+        },
+        "deadline": {
+          "page": 6,
+          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
+        },
+        "age": {
+          "page": 6,
+          "excerpt": "sive) Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non-Creamy Layer) 3 years 3 Persons With Benchmark Disabilities as define"
+        },
+        "selection": {
+          "page": 11,
+          "excerpt": "at any stage of the selection process, candidature for C RP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- PO/MT XVI process. If violation of the s"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
+      "id": "afd974ae9bb47333356b",
+      "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- SPL-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "evidence": {
+        "fee": {
+          "page": 1,
+          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 Edit window for Modification of Application by Candidates. (will be notified on Official IBPS website) For 2 days after closi"
+        },
+        "eligibility": {
+          "page": 2,
+          "excerpt": "CIPATING BANKS 2 B. ELIGIBILITY CRITERIA 2 B. I NATIONALITY / CITIZENSHIP 3 B. II AGE 3 B. III RESERVATION FOR PERSONS WITH BENCHMARK DISABILITIES 4 B. III (i) GUIDELINES FOR PERSONS WITH BENCHMARK DISABILITIES/SPECIFIED"
+        },
+        "deadline": {
+          "page": 6,
+          "excerpt": "n one year from the last date of receipt of application i.e., 20.07.2027) otherwise than by way of dismissal or discharge on account of misconduct or inefficiency or physical disability attributable to militar"
+        },
+        "age": {
+          "page": 6,
+          "excerpt": "ive). Relaxation of Upper age limit Sr. No. Category Age relaxation 1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years 3 Persons With Benchmark Disability as defined"
+        },
+        "selection": {
+          "page": 11,
+          "excerpt": "at any stage of the selection process, candidature for CRP of both the candidate and the scribe will be cancelled.  A scribe can act as Scribe only for one candidate for CRP- SPL XVI process. If violation of the same"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
       "id": "0643b4ca5330d78948c8",
       "title": "Press release regarding Recruitment of Forest Range Officer and Assistant Conservator of Forest (Advt.No.-04/2024 and 03/2024) Dtd.10-08-2026",
       "url": "https://www.jpsc.gov.in/data/Press_Release_03_24_dated_10_08_2026.pdf",
@@ -1037,10 +1100,7 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "6 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf"
     },
     {
       "id": "fa58f7e15aa75d6fb91f",
@@ -1049,10 +1109,7 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 Directorate of Agriculture Filling Up of 05 Posts of Assistant Director (Agriculture) in Level - 07 on Deputation Basis - Reg as per notice 08-12-2026 .pdf",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "7 Directorate of Agriculture Filling Up of 05 Posts of Assistant Director (Agriculture) in Level - 07 on Deputation Basis - Reg as per notice 08-12-2026 .pdf"
     },
     {
       "id": "fee8b4359a92ef890cc8",
@@ -1481,6 +1538,18 @@
       "context": "Advt. No. IPRC/RMT/2026/01 dated 12.09.2026 The last date of submission of online application is revised to 24.10.2026 (up to 5 pm). The last date of remittance of online application fee is extended up to 29.10.2026 (till 5 pm). The candidates, who already submitted their online applications and cou"
     },
     {
+      "id": "6ca6ce03479b3b82eff6",
+      "title": "23 Dec 26 Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "amendment",
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "01c46136a5f9e361d9ed",
       "title": "CORRIGENDUM/NOTIFICATION No.NPSC/EXAM-21/2023 dt. 27.11.2026 (CESE 2026)",
       "url": "https://npsc.nagaland.gov.in/results/179577187228084",
@@ -1691,6 +1760,39 @@
       "context": ""
     },
     {
+      "id": "38897f9fb119ab3fa908",
+      "title": "30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI",
+      "url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": " fulfil the minimum eligibility criteria on the stipulated dates b efore registering online. Candidates must follow the instructions mentioned in each detailed Notification. Mumbai DIRECTOR Date: 01.07.2026 CRP PO/MT-XVI"
+        },
+        "fee": {
+          "page": 1,
+          "excerpt": ".07.2026 Payment of Application Fees/Intimation Charges (Online) 01.07.2026 to 21.07.2026 01.07.2026 to 21.07.2026 Edit Window for Candidates to Modify/ Correct Application Form (including online payment for Edit) A"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
+      "id": "d4f4d6c5d7a9b2c815d6",
+      "title": "03 Feb 26 Notification Regarding Revised Advisory and Standard Operating Procedure (SOP) to handle the cases of PwBD",
+      "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
+      "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "94448cd3e4172bdcd43b",
       "title": "RECRUITMENT EXAMS",
       "url": "https://www.ibps.in/index.php/recruitment/",
@@ -1704,6 +1806,33 @@
       "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
       "url": "https://www.ibps.in/index.php/services",
       "organization": "IBPS",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "5eaa15ee3fff82dde017",
+      "title": "Vacancies Vacancies",
+      "url": "https://www.indiapost.gov.in/vacancies",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "b4d5ce3e5595ee351027",
+      "title": "Gazette Notifications Gazette Notifications",
+      "url": "https://www.indiapost.gov.in/documents/gazzettenotifications",
+      "organization": "IndiaPost",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "51e99996ef2ff18d5db5",
+      "title": "Recruitment Rules Recruitment Rules",
+      "url": "https://www.indiapost.gov.in/documents/recruitmentrules",
+      "organization": "IndiaPost",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
@@ -1751,10 +1880,7 @@
       "organization": "Manipur PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": ""
     },
     {
       "id": "fab0926e6bd08712686c",
@@ -1991,10 +2117,7 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": ""
     },
     {
       "id": "acc863cb5ac51fe80c26",
