@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-28T09:43:14.653664+00:00",
-  "noticeCount": 178,
+  "checked": "2026-12-29T09:26:17.078999+00:00",
+  "noticeCount": 183,
   "sources": [
     {
       "name": "UPSC",
@@ -23,7 +23,7 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities",
       "status": "review required",
-      "count": 16,
+      "count": 17,
       "errors": []
     },
     {
@@ -86,14 +86,9 @@
     {
       "name": "RPSC",
       "url": "https://recruitment.rajasthan.gov.in/",
-      "status": "fetch failed",
-      "count": 0,
-      "errors": [
-        "HTTPError: HTTP Error 503: Service Unavailable",
-        "HTTPError: HTTP Error 503: Service Unavailable",
-        "URLError: <urlopen error [Errno 101] Network is unreachable>",
-        "URLError: <urlopen error [Errno 101] Network is unreachable>"
-      ]
+      "status": "review required",
+      "count": 5,
+      "errors": []
     },
     {
       "name": "ISRO",
@@ -121,7 +116,9 @@
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
       "count": 2,
-      "errors": []
+      "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      ]
     },
     {
       "name": "IndiaPost",
@@ -136,7 +133,7 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error timed out>",
         "URLError: <urlopen error timed out>"
       ]
     },
@@ -206,8 +203,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error timed out>"
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
       ]
     },
     {
@@ -373,7 +370,7 @@
       "name": "DNH and DD Administration",
       "url": "https://ddd.gov.in/notice-category/recruitments/",
       "status": "review required",
-      "count": 4,
+      "count": 3,
       "errors": []
     },
     {
@@ -403,13 +400,59 @@
   ],
   "notices": [
     {
+      "id": "8cab626678690f23846d",
+      "title": "Advertisement (English) ( 334.20 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-english.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement (Advt. No. Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25) for Engagement of Project Research Scientist -III (Medical) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Jan. 12, 2027 Advertisement (English) ( 334.20 KB) View Download Advertisement (Hindi) ( 370.0",
+      "evidence": {
+        "eligibility": {
+          "page": 1,
+          "excerpt": " of Vacancy 1 (One) Essential Qualifications and Experience 1. MBBS / BDS (+) Post Graduate Degree MD / MDS / MPH, including the integrated PG degrees with three years’ post qualification experience. (OR) 2. MBBS / BDS (+) M"
+        },
+        "age": {
+          "page": 1,
+          "excerpt": "HRA (As Applicable) Age Limit 45 Years Tenure 1 year or likely to be continue till completion of the project, whichever is earlier Place of work ICMR Hqrs, New Delhi"
+        },
+        "deadline": {
+          "page": 2,
+          "excerpt": "e as on the date of last date for submission of applications. 5. Age relaxation will be as per the guidelines of ICMR. 6. Reserved category candidates must produce their latest Caste Validity Certificate. OBC "
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
+    },
+    {
+      "id": "477cc042c2fc5028e62b",
+      "title": "Advertisement (Hindi) ( 370.05 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-hindi.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement (Advt. No. Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25) for Engagement of Project Research Scientist -III (Medical) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Jan. 12, 2027 Advertisement (English) ( 334.20 KB) View Download Advertisement (Hindi) ( 370.0",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "5f92dd6bb16c49e5ee87",
+      "title": "Application Form (English & Hindi) ( 28.50 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455178_icmr_bio-data_application_formenglishhindi.docx",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Advertisement (Advt. No. Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25) for Engagement of Project Research Scientist -III (Medical) at ICMR Hqrs, New Delhi ICMR-Hqrs New Delhi Open Temporary Posts Jan. 12, 2027 Advertisement (English) ( 334.20 KB) View Download Advertisement (Hindi) ( 370.0"
+    },
+    {
       "id": "6f41acf5c404a1bc6a4d",
       "title": "Advertisement (English) ( 283.28 KB) View",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07english.PDF",
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Advertisement (Advt. No. 07/2026-27) for Engagement of various project positions at ICMR-NITHR, Jabalpur ICMR-NITHR, Jabalpur Open Temporary Posts Jan. 9, 2027 Advertisement (English) ( 283.28 KB) View Download Advertisement (Hindi) ( 288.67 KB) View Download",
+      "context": "2 Advertisement (Advt. No. 07/2026-27) for Engagement of various project positions at ICMR-NITHR, Jabalpur ICMR-NITHR, Jabalpur Open Temporary Posts Jan. 9, 2027 Advertisement (English) ( 283.28 KB) View Download Advertisement (Hindi) ( 288.67 KB) View Download",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -421,7 +464,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Advertisement (Advt. No. 07/2026-27) for Engagement of various project positions at ICMR-NITHR, Jabalpur ICMR-NITHR, Jabalpur Open Temporary Posts Jan. 9, 2027 Advertisement (English) ( 283.28 KB) View Download Advertisement (Hindi) ( 288.67 KB) View Download",
+      "context": "2 Advertisement (Advt. No. 07/2026-27) for Engagement of various project positions at ICMR-NITHR, Jabalpur ICMR-NITHR, Jabalpur Open Temporary Posts Jan. 9, 2027 Advertisement (English) ( 283.28 KB) View Download Advertisement (Hindi) ( 288.67 KB) View Download",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -433,7 +476,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Application Form (English) ( 445.35 KB) View Download",
+      "context": "3 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Application Form (English) ( 445.35 KB) View Download",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -445,7 +488,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "2 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Application Form (English) ( 445.35 KB) View Download",
+      "context": "3 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Application Form (English) ( 445.35 KB) View Download",
       "evidence": {
         "deadline": {
           "page": 1,
@@ -470,7 +513,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "3 Advertisement (F.No. 19/12/2025-Estt./281354/3305) for the position of Consultant (Scientific-medical) at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 11, 2027 Advertisement (English) ( 2.02 MB) View Download",
+      "context": "4 Advertisement (F.No. 19/12/2025-Estt./281354/3305) for the position of Consultant (Scientific-medical) at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 11, 2027 Advertisement (English) ( 2.02 MB) View Download",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -482,8 +525,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download Application Form (English) ( 445.35 KB) View Download",
-      "extraction": "unavailable: URLError"
+      "context": "5 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download Application Form (English) ( 445.35 KB) View Download"
     },
     {
       "id": "1418bc87d2460b72e4cf",
@@ -492,10 +534,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Advertisement No NIRDH/15(01)/2026 (eoffice no 286635) for the positions of Consultant (Scientific-Non Medical) and Consultant (Scientific Non Medical) - IT at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 5, 2027 Advertisement (English) ( 418.50 KB) View Download",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "6 Advertisement No NIRDH/15(01)/2026 (eoffice no 286635) for the positions of Consultant (Scientific-Non Medical) and Consultant (Scientific Non Medical) - IT at ICMR-NIRDH, New Delhi ICMR-NIRDH, New Delhi Open Temporary Posts Jan. 5, 2027 Advertisement (English) ( 418.50 KB) View Download"
     },
     {
       "id": "379cb635b9969ed0679f",
@@ -504,7 +543,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Advertisement for the engagement of one Junior Consultant / Consultant / Senior Consultant (Scientific/Technical – Non-Medical) – Information Technology (IT) at ICMR-NIRWoH, Mumbai ICMR-NIRWoH, Mumbai Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 614.46 KB) View Download"
+      "context": "7 Advertisement for the engagement of one Junior Consultant / Consultant / Senior Consultant (Scientific/Technical – Non-Medical) – Information Technology (IT) at ICMR-NIRWoH, Mumbai ICMR-NIRWoH, Mumbai Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 614.46 KB) View Download"
     },
     {
       "id": "cb1b6a1741c1d66d975e",
@@ -513,7 +552,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "8 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan"
+      "context": "9 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan"
     },
     {
       "id": "72f73f82bd731ab879c3",
@@ -522,7 +561,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "8 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan"
+      "context": "9 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Jan"
     },
     {
       "id": "0deece27be5c825e15e9",
@@ -531,7 +570,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "9 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
+      "context": "10 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 A"
     },
     {
       "id": "9fe1ac35efc4a02350f8",
@@ -540,7 +579,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "9 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 Ad"
+      "context": "10 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 A"
     },
     {
       "id": "4d5ebed7ff014822b144",
@@ -714,6 +753,15 @@
       "extraction": "no evidence found"
     },
     {
+      "id": "027e6b845c47a84bfdef",
+      "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More",
+      "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+      "organization": "ISRO",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Electronics Discipline - No candidates are qualified as per the guidelines stipulated in the advertisement. Read More"
+    },
+    {
       "id": "b4c9d6ecdc9c30a44bcc",
       "title": "Selection Panel for the post of Scientist/ Engineer- 'SC' (Industrial Engineering) against Advertisement No. URSC:01:2026 dated 21.03.2026 Read More",
       "url": "https://www.isro.gov.in/URSCRecruitment2026_1.html",
@@ -739,15 +787,6 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "Advt No. NESAC/RMT-TEMP/WI-03/2026 Dated: 15.12.2026: Recruitment to the temporary positions of Project Scientist-C, Research Scientist, Junior Research Fellow, Project Assocaite-II and Project Associate-I. Read More"
-    },
-    {
-      "id": "027e6b845c47a84bfdef",
-      "title": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received Read More",
-      "url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
-      "organization": "ISRO",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Final/Revised Response Sheets for the CBT Held on 29-10-2026 for Scientist/Engineers 'SC' (EMC) and Redressal of Objections Received Read More"
     },
     {
       "id": "3ab90b393ed540066119",
@@ -1044,7 +1083,10 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf"
+      "context": "7 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
     },
     {
       "id": "fa58f7e15aa75d6fb91f",
@@ -1356,46 +1398,13 @@
       "extraction": "no evidence found"
     },
     {
-      "id": "43323ab8b771014a01e4",
-      "title": "3 Department of Social Welfare / Women and Child Development : Advertisement of the various post on short term contract basis 18/12/2026 28/12/2026 View (2 MB)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612241839128107.pdf",
-      "organization": "DNH and DD Administration",
-      "status": "unreviewed",
-      "freshness": "current-year reference",
-      "context": "3 Department of Social Welfare / Women and Child Development : Advertisement of the various post on short term contract basis 18/12/2026 28/12/2026 View (2 MB)",
-      "evidence": {
-        "eligibility": {
-          "page": 1,
-          "excerpt": "na! certificates of educational qualification, experience certificates and other relevant documents along with one set of self-attested photocopies. Date :- 28112/2026, Time :- 09:30 AM onwards . _ O/o The Director cum Deputy"
-        },
-        "pay": {
-          "page": 1,
-          "excerpt": "ponent Name of Post Salary(ln Rs.) No. ofPosts Place ofVacancy 1 DNH & Daman Mission Vatsalaya Child Care lnstitutions (ccr) Counseller 23170 02 DNH (01) &Daman (01) Daman MissionVatsalaya Child Carelnstitu"
-        },
-        "age": {
-          "page": 2,
-          "excerpt": "- 1 . The desirable age limit for applicants is 18 to 40 years. However, candidates having experience of working in the social welfare and women & child Development Department may be considered up to the age o"
-        },
-        "vacancies": {
-          "page": 2,
-          "excerpt": "view. 4. The actual number of vacancies may vary as per requirement of the Department. The place of posting shall also be decided at the discretion of the Department, based on rts requirements. 5. The Department of Soci"
-        },
-        "deadline": {
-          "page": 4,
-          "excerpt": "f Birth 7 Age as on last date of Application Tick r/ in the below boxes Iica b leasa 8 Gender Q Male O Femate Q Transgender I Caste catego ry(Whether SC/ ST/ OBC O sc Csr C oBcO rws C crxeRel 10 Marital Status"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
       "id": "86315d4ab82d82b021c5",
-      "title": "5 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "title": "3 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261221866264750.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "5 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "context": "3 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "evidence": {
         "eligibility": {
           "page": 1,
@@ -1415,12 +1424,12 @@
     },
     {
       "id": "06c3a1731e3347109728",
-      "title": "6 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
+      "title": "4 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612211382091362.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
+      "context": "4 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
       "evidence": {
         "deadline": {
           "page": 1,
@@ -1557,7 +1566,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "7 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Closed Temporary Posts Advertisement (English) ( 3.21 MB) View Download Notice of Cancellation ( 202.63 KB) View Download"
+      "context": "8 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Closed Temporary Posts Advertisement (English) ( 3.21 MB) View Download Notice of Cancellation ( 202.63 KB) View Download"
     },
     {
       "id": "139fb34e3de472103ccd",
@@ -1566,25 +1575,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "7 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Closed Temporary Posts Advertisement (English) ( 3.21 MB) View Download Notice of Cancellation ( 202.63 KB) View Download"
-    },
-    {
-      "id": "750defb7b69bff9d5d43",
-      "title": "Advertisement & Application Form (English) ( 1.68 MB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1792669555_advertisementforadgaondeputationbasis.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "10 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) Vie"
-    },
-    {
-      "id": "094e84224a5b7536e70c",
-      "title": "Advertisement & Application Form (Hindi) ( 819.24 KB) View",
-      "url": "https://www.icmr.gov.in/icmrobject/uploads/Circular/1792755237_recruitmentofassistantdirectorgeneraladmin-hindipdf.pdf",
-      "organization": "ICMR",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "10 Recruitment (No. ICMR/R&PCell/ Deputation /ADG(A)) of Assistant Director General (Admin) (Pay Level-12) on Deputation Basis (including short term contract) at ICMR Headquarters ICMR-Hqrs New Delhi Open Permanent Posts (on deputation basis) Advertisement & Application Form (English) ( 1.68 MB) Vie"
+      "context": "8 Advertisement for the positions for Young Professionals at ICMR-NIRDHDS, Delhi ICMR-NIRDH, New Delhi Closed Temporary Posts Advertisement (English) ( 3.21 MB) View Download Notice of Cancellation ( 202.63 KB) View Download"
     },
     {
       "id": "0f368fbdb46ef02ece61",
@@ -1690,6 +1681,51 @@
       "title": "{{'DownloadExamDistSlip_HM' | translate }}",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
       "organization": "UPPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "656a90c800a1ade77167",
+      "title": "Please click here to read the Frequently Asked Question about Recruitment portal.",
+      "url": "https://recruitment.rajasthan.gov.in/frequentlyaskedquestions",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "16a4495b9af2e478e9d9",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=ogNyB0Eus7l3Y4lvBCIFrw%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "d0c7983fe063cf27937d",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=JJL9G29GUtsjxupy3bgnnQ%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "584e8928d61cb533db0e",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=VdZmi65lDdEtn%2BvYKVNGkw%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "68676e520777d5364847",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=iL088UmNk8t9Jbsvh9cy8w%3D%3D",
+      "organization": "RPSC",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
@@ -1833,6 +1869,15 @@
       "context": ""
     },
     {
+      "id": "fc3dc6f3393969972456",
+      "title": "notifications_active Notifications NEW View Notifications chevron_right",
+      "url": "https://opsc.gov.in/notifications",
+      "organization": "Odisha PSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
       "id": "26deb223c64c2f7c59f8",
       "title": "campaign Advertisement Check Advertisement chevron_right",
       "url": "https://opsc.gov.in/advertisement",
@@ -1845,15 +1890,6 @@
       "id": "b4d406ff624365db2b10",
       "title": "calendar_month Recruitment Calendar View recruitment schedule chevron_right",
       "url": "https://opsc.gov.in/recruitment_calendar",
-      "organization": "Odisha PSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "fc3dc6f3393969972456",
-      "title": "notifications_active Notifications",
-      "url": "https://opsc.gov.in/notifications",
       "organization": "Odisha PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
@@ -1930,6 +1966,27 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
+    },
+    {
+      "id": "72f7c107f7b96b54de13",
+      "title": "Notification / Application",
+      "url": "https://py.gov.in/sites/default/files/pbcwwb24122026rect.pdf",
+      "organization": "Puducherry Administration",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": "",
+      "evidence": {
+        "eligibility": {
+          "page": 2,
+          "excerpt": "ired Last Pay drawn Educational Qualification Details of Knowledge in Computer Brief particulars of experience vvith nature of duties performed (starting from the last appointment) Name of Ministry/ Department Period From To "
+        },
+        "deadline": {
+          "page": 4,
+          "excerpt": "oi'thc post 1 1 The last date or receipt application is DECLARATION I hereby declare that the particulars furnished above are true and correct to the best of n1y knovvledge nne! belief. I further declare that "
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "5c8ba1c81dc39f308e54",
@@ -2022,10 +2079,7 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": ""
     },
     {
       "id": "acc863cb5ac51fe80c26",
@@ -2175,15 +2229,6 @@
       "id": "31e314b5cd123728f947",
       "title": "Notification / Application",
       "url": "https://py.gov.in/sites/default/files/pajancoa08052026rect.pdf",
-      "organization": "Puducherry Administration",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "e606eea3f934d239aa9c",
-      "title": "Notification & Annexures",
-      "url": "https://py.gov.in/sites/default/files/centac03032026.pdf",
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
