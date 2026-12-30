@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-29T09:26:17.078999+00:00",
-  "noticeCount": 183,
+  "checked": "2026-12-30T09:15:35.576315+00:00",
+  "noticeCount": 178,
   "sources": [
     {
       "name": "UPSC",
@@ -86,9 +86,14 @@
     {
       "name": "RPSC",
       "url": "https://recruitment.rajasthan.gov.in/",
-      "status": "review required",
-      "count": 5,
-      "errors": []
+      "status": "fetch failed",
+      "count": 0,
+      "errors": [
+        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "URLError: <urlopen error [Errno 101] Network is unreachable>"
+      ]
     },
     {
       "name": "ISRO",
@@ -116,9 +121,7 @@
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
       "count": 2,
-      "errors": [
-        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
-      ]
+      "errors": []
     },
     {
       "name": "IndiaPost",
@@ -256,7 +259,9 @@
       "url": "https://npsc.nagaland.gov.in/",
       "status": "review required",
       "count": 5,
-      "errors": []
+      "errors": [
+        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      ]
     },
     {
       "name": "Odisha PSC",
@@ -1681,51 +1686,6 @@
       "title": "{{'DownloadExamDistSlip_HM' | translate }}",
       "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
       "organization": "UPPSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "656a90c800a1ade77167",
-      "title": "Please click here to read the Frequently Asked Question about Recruitment portal.",
-      "url": "https://recruitment.rajasthan.gov.in/frequentlyaskedquestions",
-      "organization": "RPSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "16a4495b9af2e478e9d9",
-      "title": "View Document",
-      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=ogNyB0Eus7l3Y4lvBCIFrw%3D%3D",
-      "organization": "RPSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "d0c7983fe063cf27937d",
-      "title": "View Document",
-      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=JJL9G29GUtsjxupy3bgnnQ%3D%3D",
-      "organization": "RPSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "584e8928d61cb533db0e",
-      "title": "View Document",
-      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=VdZmi65lDdEtn%2BvYKVNGkw%3D%3D",
-      "organization": "RPSC",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": ""
-    },
-    {
-      "id": "68676e520777d5364847",
-      "title": "View Document",
-      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=iL088UmNk8t9Jbsvh9cy8w%3D%3D",
-      "organization": "RPSC",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
