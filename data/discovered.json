@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-30T09:15:35.576315+00:00",
-  "noticeCount": 178,
+  "checked": "2026-12-31T09:19:24.541397+00:00",
+  "noticeCount": 187,
   "sources": [
     {
       "name": "UPSC",
@@ -42,7 +42,7 @@
       "name": "KeralaPSC",
       "url": "https://keralapsc.gov.in/index.php/notifications",
       "status": "review required",
-      "count": 18,
+      "count": 19,
       "errors": []
     },
     {
@@ -86,14 +86,9 @@
     {
       "name": "RPSC",
       "url": "https://recruitment.rajasthan.gov.in/",
-      "status": "fetch failed",
-      "count": 0,
-      "errors": [
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>",
-        "URLError: <urlopen error timed out>",
-        "URLError: <urlopen error [Errno 101] Network is unreachable>",
-        "URLError: <urlopen error [Errno 101] Network is unreachable>"
-      ]
+      "status": "review required",
+      "count": 5,
+      "errors": []
     },
     {
       "name": "ISRO",
@@ -121,7 +116,9 @@
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
       "count": 2,
-      "errors": []
+      "errors": [
+        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      ]
     },
     {
       "name": "IndiaPost",
@@ -206,8 +203,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -231,7 +228,7 @@
       "name": "Manipur PSC",
       "url": "https://mpscmanipur.gov.in/",
       "status": "review required",
-      "count": 8,
+      "count": 9,
       "errors": []
     },
     {
@@ -259,9 +256,7 @@
       "url": "https://npsc.nagaland.gov.in/",
       "status": "review required",
       "count": 5,
-      "errors": [
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
-      ]
+      "errors": []
     },
     {
       "name": "Odisha PSC",
@@ -375,7 +370,7 @@
       "name": "DNH and DD Administration",
       "url": "https://ddd.gov.in/notice-category/recruitments/",
       "status": "review required",
-      "count": 3,
+      "count": 5,
       "errors": []
     },
     {
@@ -585,6 +580,15 @@
       "status": "unreviewed",
       "freshness": "current-year reference",
       "context": "10 Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be live shortly.) Last Date: December 31, 2026 ICMR-Hqrs New Delhi Open Permanent Posts Dec. 31, 2026 A"
+    },
+    {
+      "id": "81585f0a83eee9f535dc",
+      "title": "EXTRA ORDINARY GAZETTE DATE 30/12/2026",
+      "url": "https://keralapsc.gov.in/index.php/extra-ordinary-gazette-date-30122026",
+      "organization": "KeralaPSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "EXTRA ORDINARY GAZETTE DATE 30/12/2026 CAT.NO.255/2026 TO CAT.NO.302/2026 03-02-2027"
     },
     {
       "id": "4d5ebed7ff014822b144",
@@ -956,6 +960,18 @@
       "context": ""
     },
     {
+      "id": "c3cebe9ba677c9702b53",
+      "title": "Notification Regarding the Schedule of Written Examination for Recruitment to the Post of Dental Surgeon (MHS Grade-IV) in the Health Department New Updated: 30/12/2026",
+      "url": "https://mpscmanipur.gov.in/files/MPSC_26123017110.pdf",
+      "organization": "Manipur PSC",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "4a5580f7828cda9e094d",
       "title": "Rescheduling of the written examination for recruitment of Assistant Engineer/ Manager (Civil/ Electrical). Updated: 02/11/2026",
       "url": "https://mpscmanipur.gov.in/files/Reschedule%20of%20AE_%20Examination.pdf",
@@ -1088,10 +1104,7 @@
       "organization": "Andaman and Nicobar Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "7 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": "7 Directorate of Health Services A Walk-in Interview for engagement on short-term contract basis for a period of 06 (six) months for the posts of Ophthalmic Assistant under the Andaman and Nicobar Health Department as per notice 10-12-2026 .pdf"
     },
     {
       "id": "fa58f7e15aa75d6fb91f",
@@ -1391,25 +1404,37 @@
       "context": "40 DCPU, South Andaman Vacancy Notice under Mission Vatsalya Scheme as per notice 09-09-2026 .pdf"
     },
     {
+      "id": "71a00dbc4b402bc645fd",
+      "title": "1 Office of the Child Development Project Officer : Advertisement for the Posts of Palna Cum Crèche Worker and Palna Cum Crèche Helper 29/12/2026 12/01/2027 View (235 KB)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261231129256580.pdf",
+      "organization": "DNH and DD Administration",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "1 Office of the Child Development Project Officer : Advertisement for the Posts of Palna Cum Crèche Worker and Palna Cum Crèche Helper 29/12/2026 12/01/2027 View (235 KB)",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
       "id": "08890899332d7d15e2b4",
-      "title": "1 Office ofthe Child Development Project Officer : Advertisement of Anganwadi Worker and Anganwadi Helper 22/12/2026 12/01/2027 View (336 KB)",
+      "title": "2 Office ofthe Child Development Project Officer : Advertisement of Anganwadi Worker and Anganwadi Helper 22/12/2026 12/01/2027 View (336 KB)",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612281008733982.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "1 Office ofthe Child Development Project Officer : Advertisement of Anganwadi Worker and Anganwadi Helper 22/12/2026 12/01/2027 View (336 KB)",
+      "context": "2 Office ofthe Child Development Project Officer : Advertisement of Anganwadi Worker and Anganwadi Helper 22/12/2026 12/01/2027 View (336 KB)",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
     },
     {
       "id": "86315d4ab82d82b021c5",
-      "title": "3 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "title": "4 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261221866264750.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "3 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
+      "context": "4 Department of Health & Family Welfare : Advertisement for the post of Bio Medical Engineer on Short Term contract Basis 19/12/2026 02/01/2027 View (1 MB)",
       "evidence": {
         "eligibility": {
           "page": 1,
@@ -1429,12 +1454,12 @@
     },
     {
       "id": "06c3a1731e3347109728",
-      "title": "4 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
+      "title": "5 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Cont",
       "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/202612211382091362.pdf",
       "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
+      "context": "5 Directorate of Education: Kindly refer to the advertisement No. DNHDD/EDN/SS/PSUPS/STC/Recruitment/2025/8957 dated 07/12/2026 to engage 101 posts of Assistant Teachers, Primary School and 120 Post of Upper Primary School Teachers on Short Term Contract for UT of Dadra & Nagar Haveli and Daman & Di",
       "evidence": {
         "deadline": {
           "page": 1,
@@ -1691,6 +1716,51 @@
       "context": ""
     },
     {
+      "id": "656a90c800a1ade77167",
+      "title": "Please click here to read the Frequently Asked Question about Recruitment portal.",
+      "url": "https://recruitment.rajasthan.gov.in/frequentlyaskedquestions",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "16a4495b9af2e478e9d9",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=ogNyB0Eus7l3Y4lvBCIFrw%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "d0c7983fe063cf27937d",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=JJL9G29GUtsjxupy3bgnnQ%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "584e8928d61cb533db0e",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=VdZmi65lDdEtn%2BvYKVNGkw%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "68676e520777d5364847",
+      "title": "View Document",
+      "url": "https://recruitment.rajasthan.gov.in/notificationdocview?ID=iL088UmNk8t9Jbsvh9cy8w%3D%3D",
+      "organization": "RPSC",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
       "id": "94448cd3e4172bdcd43b",
       "title": "RECRUITMENT EXAMS",
       "url": "https://www.ibps.in/index.php/recruitment/",
@@ -1778,10 +1848,7 @@
       "organization": "Manipur PSC",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": "",
-      "evidence": {},
-      "deadlineHint": null,
-      "extraction": "no evidence found"
+      "context": ""
     },
     {
       "id": "fab0926e6bd08712686c",
@@ -1896,6 +1963,15 @@
       "title": "Recruitments",
       "url": "https://dsssb.delhi.gov.in/recruitment",
       "organization": "Delhi DSSSB",
+      "status": "unreviewed",
+      "freshness": "date unknown",
+      "context": ""
+    },
+    {
+      "id": "990492ed4365fdbbea3c",
+      "title": "Labour & Employment",
+      "url": "https://ddd.gov.in/labour/",
+      "organization": "DNH and DD Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
