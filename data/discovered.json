@@ -1,6 +1,6 @@
 {
-  "checked": "2027-01-01T09:41:03.728640+00:00",
-  "noticeCount": 107,
+  "checked": "2027-01-02T09:01:30.853684+00:00",
+  "noticeCount": 108,
   "sources": [
     {
       "name": "UPSC",
@@ -23,7 +23,7 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/employment-opportunities",
       "status": "review required",
-      "count": 17,
+      "count": 22,
       "errors": []
     },
     {
@@ -115,9 +115,8 @@
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
       "status": "review required",
-      "count": 6,
+      "count": 2,
       "errors": [
-        "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>",
         "URLError: <urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
       ]
     },
@@ -204,8 +203,8 @@
       "status": "fetch failed",
       "count": 0,
       "errors": [
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
-        "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+        "URLError: <urlopen error timed out>",
+        "URLError: <urlopen error timed out>"
       ]
     },
     {
@@ -257,9 +256,7 @@
       "url": "https://npsc.nagaland.gov.in/",
       "status": "review required",
       "count": 3,
-      "errors": [
-        "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
-      ]
+      "errors": []
     },
     {
       "name": "Odisha PSC",
@@ -525,7 +522,19 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Application Form (English) ( 445.35 KB) View Download",
+      "context": "4 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Advertisement (Hindi) ( 762.29 KB) View Download Application Form (Eng",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
+    },
+    {
+      "id": "33f1148ce8501b217d25",
+      "title": "Advertisement (Hindi) ( 762.29 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801539_advertisementforengagementofyoungprofessionalsintsa-hybridcell-hindiversion.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "4 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Advertisement (Hindi) ( 762.29 KB) View Download Application Form (Eng",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
@@ -537,7 +546,7 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "4 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Application Form (English) ( 445.35 KB) View Download",
+      "context": "4 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Advertisement (Hindi) ( 762.29 KB) View Download Application Form (Eng",
       "evidence": {
         "deadline": {
           "page": 1,
@@ -554,6 +563,18 @@
       },
       "deadlineHint": null,
       "extraction": "extracted"
+    },
+    {
+      "id": "f6ba23092c3edb0839fc",
+      "title": "Application Form (Hindi) ( 688.77 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801560_applicationform-hindiversion3.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "4 Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 7, 2027 Advertisement (English) ( 4.93 MB) View Download Advertisement (Hindi) ( 762.29 KB) View Download Application Form (Eng",
+      "evidence": {},
+      "deadlineHint": null,
+      "extraction": "no evidence found"
     },
     {
       "id": "30021b25c5bdc956c8ef",
@@ -574,10 +595,28 @@
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
-      "context": "6 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download Application Form (English) ( 445.35 KB) View Download",
+      "context": "6 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download Application Form (English) ( 445.35 KB) View Download Advertisement (Hindi) ",
       "evidence": {},
       "deadlineHint": null,
       "extraction": "no evidence found"
+    },
+    {
+      "id": "d39571b908afd939dce5",
+      "title": "Advertisement (Hindi) ( 822.27 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801099_advertisementforengagementofconsultantsintsa-hybridcell-hindiversion.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "6 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download Application Form (English) ( 445.35 KB) View Download Advertisement (Hindi) "
+    },
+    {
+      "id": "07bd360d648855970c2f",
+      "title": "Application Form (Hindi) ( 688.77 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801138_applicationform-hindiversion1.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "6 Advertisement for Engagement of Consultants in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443) ICMR-Hqrs New Delhi Open Temporary Posts Jan. 6, 2027 Advertisement (English) ( 965.60 KB) View Download Application Form (English) ( 445.35 KB) View Download Advertisement (Hindi) "
     },
     {
       "id": "1418bc87d2460b72e4cf",
@@ -610,6 +649,15 @@
       "id": "72f73f82bd731ab879c3",
       "title": "Advertisement (Hindi) ( 940.01 KB) View",
       "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796623930_icmr-champkeylongadvertisementpdf.pdf",
+      "organization": "ICMR",
+      "status": "unreviewed",
+      "freshness": "current-year reference",
+      "context": "10 Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP) Last Date: Jan 4, 2027 ICMR-CHAMP, Keylong Open Permanent Posts Ja"
+    },
+    {
+      "id": "755cbed5b698f729708f",
+      "title": "Application Form (Hindi) ( 688.77 KB) View",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798801214_applicationform-hindiversion2.pdf",
       "organization": "ICMR",
       "status": "unreviewed",
       "freshness": "current-year reference",
@@ -1012,77 +1060,6 @@
       "status": "unreviewed",
       "freshness": "date unknown",
       "context": ""
-    },
-    {
-      "id": "1fe67ac7d6418f1582d5",
-      "title": "01 Jan 27 Advertisement for Direct Recruitment of Professor & Deputy Manager - AI Application Developer on Regular Basis in IBPS",
-      "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "",
-      "extraction": "unavailable: URLError"
-    },
-    {
-      "id": "875de06821cfcfe483ed",
-      "title": "01 Jan 27 Advertisement for appointment of Executive Secretary to Director & Chief Hindi Officer on Fixed-term Full-time Contract basis",
-      "url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "",
-      "evidence": {
-        "deadline": {
-          "page": 1,
-          "excerpt": "ibps.in. 01.01.2027 Last date of On-line Submission of Applications with Fee through website www.ibps.in. 14.01.2027 Selection process (Personal Interview) January/February 2027 C. ELIGIBILITY CRITERIA I. Cand"
-        },
-        "eligibility": {
-          "page": 1,
-          "excerpt": "ills the prescribed eligibility criteria and aspires to join IBPS in any of the aforementioned posts is required to register Online for the Selection Process by visiting our website www.ibps.in. B. THE TENTATIVE SCHEDULE"
-        },
-        "age": {
-          "page": 1,
-          "excerpt": "equired experience, Age Limit etc., as specified by IBPS in this advertisement. Please note that the eligibility criteria specified herein are the basic criteria for applying for the post. Candidates must nece"
-        },
-        "selection": {
-          "page": 1,
-          "excerpt": "A. DETAILS OF POST/ SELECTION PROCESS / PLACE OF POSTING Sr. No. Post Name Employment Type Selection process Place of Posting 01. Executive Secretary to Director Fixed -Term, Full- Time Contract Basis Shortlisting & I"
-        },
-        "pay": {
-          "page": 4,
-          "excerpt": "MS OF APPOINTMENT & REMUNERATION : Post Monthly Compensation (& Annual CTC) Duration of the contract Executive Secretary to Director (on Contract) Rs.90,000/- (Rs.20.21 lakhs) The candidate shall be appointed on "
-        },
-        "fee": {
-          "page": 8,
-          "excerpt": "Page 8 of 15 J. APPLICATION FEE There is no application fee prescribed. K. PROCEDURE FOR APPLYING ONLINE 1. Candidates are first required to go to the official IBPS website www.ibps.in and click on the Home Page"
-        },
-        "vacancies": {
-          "page": 9,
-          "excerpt": " selection process, number of vacancies, qualifications and other eligibility norms, and any other matter relating to this selection process will be final and binding on the candidate. No correspondence or personal enqu"
-        }
-      },
-      "deadlineHint": null,
-      "extraction": "extracted"
-    },
-    {
-      "id": "38897f9fb119ab3fa908",
-      "title": "30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI",
-      "url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "",
-      "extraction": "unavailable: URLError"
-    },
-    {
-      "id": "d4f4d6c5d7a9b2c815d6",
-      "title": "03 Feb 26 Notification Regarding Revised Advisory and Standard Operating Procedure (SOP) to handle the cases of PwBD",
-      "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
-      "organization": "IBPS",
-      "status": "unreviewed",
-      "freshness": "date unknown",
-      "context": "",
-      "extraction": "unavailable: URLError"
     },
     {
       "id": "94448cd3e4172bdcd43b",
@@ -1521,7 +1498,15 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": ""
+      "context": "",
+      "evidence": {
+        "pay": {
+          "page": 1,
+          "excerpt": "TION No honorarium/ remuneration will be paid. Application and other terms and conditions may be referre https://wcd.py.qov.in and https //www pv oov in. Applications of candidates shall be sent to the Office at "
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "03ba608ed4ab27a1964f",
@@ -1530,7 +1515,19 @@
       "organization": "Puducherry Administration",
       "status": "unreviewed",
       "freshness": "date unknown",
-      "context": ""
+      "context": "",
+      "evidence": {
+        "age": {
+          "page": 1,
+          "excerpt": "with official work, Age limit : Not exceeding 65 years. Retired Officer : Assistant,UDC with 5 years 2 Consultant 2 I I Experience: Conversant with official work, Age limit :Not exceeding 65 years. The duly fi"
+        },
+        "eligibility": {
+          "page": 2,
+          "excerpt": "PPO to be Enclosed) Educational Qualification Details of knowledge in computer Brief particulars of experience with nature of duties perfonned(starting from last appointment) Recent passport size photo to be pasted here 9. Br"
+        }
+      },
+      "deadlineHint": null,
+      "extraction": "extracted"
     },
     {
       "id": "186573099b76ce7eeed1",
